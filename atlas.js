@@ -387,9 +387,28 @@ const figData={
   'S7_sampling':['lifetimes',{s:'R2_NEt4',sampling:'gamma',sigma:5},'Compare phonon sampling',['seed_sampling_convergence.tab','t1_vs_sigma_paper.tab']],
   'S8_communication':['campaign',{},'Explore the campaign activity',['delegations_by_day.tab','science_tool_calls.tab']]
 };
+function figurePreview(url,label,description){
+ return '<a href="'+h(url)+'" data-figure-view="'+h(label)+'" class="figure-expander"><img class="article-img" src="'+h(url)+'" alt="'+h(description)+'"><span class="enlarge-hint">Enlarge figure</span></a>';
+}
 function figures(){
- const idx=A.figs.findIndex(f=>f.stem===params.get('fig'));if(idx!==-1){const f=A.figs[idx],d=figData[f.stem];body(alink(u('figures'),'← All 14 figures','breadcrumb')+title(figLabel(f),chem(figName(f)),'')+'<div class="actions">'+(idx?alink(u('figures',{fig:A.figs[idx-1].stem}),'← Previous','btn'):'')+(idx<A.figs.length-1?alink(u('figures',{fig:A.figs[idx+1].stem}),'Next →','btn'):'')+['svg','pdf','png'].map(x=>'<a class="btn" href="figures/'+f.stem+'.'+x+'">'+x.toUpperCase()+'</a>').join('')+'</div><div class="section"><img class="article-img" src="figures/'+f.stem+'.svg" alt="'+h(figLabel(f)+' — '+figName(f))+'"></div><p class="figcaption">'+chem(f.caption)+'</p><div class="actions">'+alink(u(d[0],d[1]),h(d[2]),'btn')+d[3].map(name=>fileLink(byName[name].id,name.replace(/\.(tab|md|json)$/,'').replaceAll('_',' '))).join(' ')+(f.stem==='04_fold'?alink(u('fold'),'Explore the fold scan →','btn'):'')+'</div>');return}
- const cards=(fs)=>'<div class="gallery">'+fs.map(f=>alink(u('figures',{fig:f.stem}),'<img loading="lazy" src="figures/'+f.stem+'.png" alt=""><small>'+figLabel(f)+'</small><b>'+chem(figName(f))+'</b>','figcard')).join('')+'</div>';
+ const idx=A.figs.findIndex(f=>f.stem===params.get('fig'));
+ if(idx!==-1){
+   const f=A.figs[idx],d=figData[f.stem],base='figures/'+f.stem;
+   const label=figLabel(f),caption=figName(f);
+   const previous=idx?alink(u('figures',{fig:A.figs[idx-1].stem}),'← Previous','btn'):'';
+   const next=idx<A.figs.length-1?alink(u('figures',{fig:A.figs[idx+1].stem}),'Next →','btn'):'';
+   const formats=['pdf','svg','png'].map(x=>'<a class="btn" href="'+base+'.'+x+'">'+x.toUpperCase()+'</a>').join('');
+   const image=figurePreview(base+'.png',label,label+' — '+caption);
+   const evidence=d[3].map(name=>fileLink(byName[name].id,name.replace(/\.(tab|md|json)$/,'').replaceAll('_',' '))).join(' ');
+   body(alink(u('figures'),'← All 14 figures','breadcrumb')+title(label,chem(caption),'')+
+     '<div class="actions">'+previous+next+formats+'</div><div class="section">'+image+'</div>'+
+     '<p class="figcaption">'+chem(f.caption)+'</p><div class="actions">'+alink(u(d[0],d[1]),h(d[2]),'btn')+evidence+
+     (f.stem==='04_fold'?alink(u('fold'),'Explore the fold scan →','btn'):'')+'</div>');
+   return;
+ }
+ const cards=fs=>'<div class="gallery">'+fs.map(f=>alink(u('figures',{fig:f.stem}),
+   '<picture><source type="image/webp" srcset="figures/thumbs/'+f.stem+'.webp"><img loading="lazy" src="figures/'+f.stem+'.png" alt=""></picture>'+
+   '<small>'+figLabel(f)+'</small><b>'+chem(figName(f))+'</b>','figcard')).join('')+'</div>';
  body(title('Manuscript & supplement','Paper figures','Open a figure at full resolution, read its caption and explore the associated data.')+'<h2>Main figures</h2>'+cards(A.figs.slice(0,6))+'<section class="section"><h2>Supplementary figures</h2>'+cards(A.figs.slice(6))+'</section>');
 }
 async function campaign(token){
@@ -412,7 +431,11 @@ async function fileView(token){
  const back=val('back','');const l=alink(/^#files(?:\?|$)/.test(back)?back:u('files',f.s?{s:f.s}:{}),'← File library','breadcrumb');const downloadText='Download '+f.x.toUpperCase()+(f.file.endsWith('.gz')?' (.gz)':'');const controls='<div class="actions">'+download(f,downloadText)+(f.borealis?alink('https://borealisdata.ca/api/access/datafile/'+f.borealis+'?format=original','Borealis original ↗','btn'):'')+'</div>';
  let preview='';const modelFile=['xyz','extxyz','cif','cube'].includes(f.x);
  if(modelFile)preview=visual(chem(names[f.s]||f.s||'Coordinates'),f.x.toUpperCase());else if(f.x==='tab')preview=searchField('Search table','Search all rows')+'<div id="rawtable"></div>';
- else if(['png','svg'].includes(f.x))preview='<img class="article-img" src="raw/'+encodeURIComponent(f.file)+'" alt="'+h(f.n)+'">';
+ else if(['png','svg'].includes(f.x)){
+   const raster=f.x==='svg'?byName[f.n.replace(/\.svg$/i,'.png')]:f;
+   const src='raw/'+encodeURIComponent((raster||f).file);
+   preview=figurePreview(src,f.n,'Deposited figure '+f.n);
+ }
  else if(f.x==='pdf')preview='<object width="100%" height="600" type="application/pdf" data="raw/'+encodeURIComponent(f.file)+'"><a href="raw/'+encodeURIComponent(f.file)+'">Open PDF</a></object>';
  else if(f.preview)preview='<pre id="source"></pre>';else preview='<p class="note">Use the download to open this binary file.</p>';
  body(l+title(f.g,'<span style="overflow-wrap:anywhere">'+h(f.n)+'</span>',[f.s?chem(names[f.s]||f.s):'',f.x.toUpperCase(),size(f.bytes)].filter(Boolean).join(' · '))+controls+'<section class="section">'+preview+'</section><details class="section"><summary>File details and provenance</summary><p class="source">'+f.path.map(h).join('<br>')+'</p><p class="source">SHA-256 '+h(f.sha)+'</p></details>');

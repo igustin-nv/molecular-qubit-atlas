@@ -34,7 +34,7 @@
       </g>
      </g>
      <g id="text_1">
-      <text x="40.629921" y="176.940876" transform="rotate(-0 40.629921 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">2</text>
+      <text x="40.629921" y="176.940876" transform="rotate(-0 40.629921 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">2</text>
      </g>
     </g>
     <g id="xtick_2">
@@ -44,7 +44,7 @@
       </g>
      </g>
      <g id="text_2">
-      <text x="70.866142" y="176.940876" transform="rotate(-0 70.866142 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">10</text>
+      <text x="70.866142" y="176.940876" transform="rotate(-0 70.866142 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">10</text>
      </g>
     </g>
     <g id="xtick_3">
@@ -54,7 +54,7 @@
       </g>
      </g>
      <g id="text_3">
-      <text x="108.661417" y="176.940876" transform="rotate(-0 108.661417 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">20</text>
+      <text x="108.661417" y="176.940876" transform="rotate(-0 108.661417 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">20</text>
      </g>
     </g>
     <g id="xtick_4">
@@ -64,11 +64,11 @@
       </g>
      </g>
      <g id="text_4">
-      <text x="146.456693" y="176.940876" transform="rotate(-0 146.456693 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">30</text>
+      <text x="146.456693" y="176.940876" transform="rotate(-0 146.456693 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">30</text>
      </g>
     </g>
     <g id="text_5">
-     <text x="93.543307" y="188.089782" transform="rotate(-0 93.543307 188.089782)" fill="#14263d" font="7.8px 'Arial', 'DejaVu Sans'" text-anchor="middle">Linewidth (cm⁻¹)</text>
+     <text x="93.543307" y="188.089782" transform="rotate(-0 93.543307 188.089782)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal" text-anchor="middle">Linewidth (cm⁻¹)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -82,7 +82,7 @@
       </g>
      </g>
      <g id="text_6">
-      <text x="32.450394" y="166.051997" transform="rotate(-0 32.450394 166.051997)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">1.6</text>
+      <text x="32.450394" y="166.051997" transform="rotate(-0 32.450394 166.051997)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">1.6</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -92,7 +92,7 @@
       </g>
      </g>
      <g id="text_7">
-      <text x="32.450394" y="127.647121" transform="rotate(-0 32.450394 127.647121)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">2.0</text>
+      <text x="32.450394" y="127.647121" transform="rotate(-0 32.450394 127.647121)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">2.0</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -102,7 +102,7 @@
       </g>
      </g>
      <g id="text_8">
-      <text x="32.450394" y="89.242244" transform="rotate(-0 32.450394 89.242244)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">2.4</text>
+      <text x="32.450394" y="89.242244" transform="rotate(-0 32.450394 89.242244)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">2.4</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -112,11 +112,11 @@
       </g>
      </g>
      <g id="text_9">
-      <text x="32.450394" y="50.837367" transform="rotate(-0 32.450394 50.837367)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">2.8</text>
+      <text x="32.450394" y="50.837367" transform="rotate(-0 32.450394 50.837367)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">2.8</text>
      </g>
     </g>
     <g id="text_10">
-     <text x="16.522737" y="107.716535" transform="rotate(-90 16.522737 107.716535)" fill="#14263d" font="7.8px 'Arial', 'DejaVu Sans'" text-anchor="middle">Spin lifetime (µs)</text>
+     <text x="16.522737" y="107.716535" transform="rotate(-90 16.522737 107.716535)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal" text-anchor="middle">Spin lifetime (µs)</text>
     </g>
    </g>
    <g id="Centre only">
@@ -165,7 +165,7 @@
      </g>
     </g>
     <g id="text_11">
-     <text x="49.906949" y="215.538591" transform="rotate(-0 49.906949 215.538591)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">Centre only</text>
+     <text x="49.906949" y="215.538591" transform="rotate(-0 49.906949 215.538591)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">Centre only</text>
     </g>
     <g id="line2d_10">
      <path d="M 92.483699 213.018591  L 97.523699 213.018591  L 102.563699 213.018591  " fill="none" stroke="#397fa5" stroke-width="0.9" stroke-linecap="square" />
@@ -174,15 +174,15 @@
      </g>
     </g>
     <g id="text_12">
-     <text x="105.443699" y="215.538591" transform="rotate(-0 105.443699 215.538591)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">2 × 2 × 2 grid</text>
+     <text x="105.443699" y="215.538591" transform="rotate(-0 105.443699 215.538591)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">2 × 2 × 2 grid</text>
     </g>
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="4.393701" y="11.096125" transform="rotate(-0 4.393701 11.096125)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">a</text>
+   <text x="4.393701" y="11.096125" transform="rotate(-0 4.393701 11.096125)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">a</text>
   </g>
   <g>
-   <text x="18.425197" y="10.777843" transform="rotate(-0 18.425197 10.777843)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Phonon sampling in the parent</text>
+   <text x="18.425197" y="10.777843" transform="rotate(-0 18.425197 10.777843)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Phonon sampling in the parent</text>
   </g>
   </g></g><g id="b · Doubling the parent force cell"><g id="Plot"><g>
    <g id="patch_5">
@@ -196,7 +196,7 @@
       </g>
      </g>
      <g id="text_13">
-      <text x="216.094488" y="176.940876" transform="rotate(-0 216.094488 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">2</text>
+      <text x="216.094488" y="176.940876" transform="rotate(-0 216.094488 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">2</text>
      </g>
     </g>
     <g id="xtick_6">
@@ -206,7 +206,7 @@
       </g>
      </g>
      <g id="text_14">
-      <text x="244.062992" y="176.940876" transform="rotate(-0 244.062992 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">10</text>
+      <text x="244.062992" y="176.940876" transform="rotate(-0 244.062992 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">10</text>
      </g>
     </g>
     <g id="xtick_7">
@@ -216,7 +216,7 @@
       </g>
      </g>
      <g id="text_15">
-      <text x="279.023622" y="176.940876" transform="rotate(-0 279.023622 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">20</text>
+      <text x="279.023622" y="176.940876" transform="rotate(-0 279.023622 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">20</text>
      </g>
     </g>
     <g id="xtick_8">
@@ -226,11 +226,11 @@
       </g>
      </g>
      <g id="text_16">
-      <text x="313.984252" y="176.940876" transform="rotate(-0 313.984252 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">30</text>
+      <text x="313.984252" y="176.940876" transform="rotate(-0 313.984252 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">30</text>
      </g>
     </g>
     <g id="text_17">
-     <text x="265.03937" y="188.089782" transform="rotate(-0 265.03937 188.089782)" fill="#14263d" font="7.8px 'Arial', 'DejaVu Sans'" text-anchor="middle">Linewidth (cm⁻¹)</text>
+     <text x="265.03937" y="188.089782" transform="rotate(-0 265.03937 188.089782)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal" text-anchor="middle">Linewidth (cm⁻¹)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
@@ -241,7 +241,7 @@
       </g>
      </g>
      <g id="text_18">
-      <text x="208.198425" y="165.7394" transform="rotate(-0 208.198425 165.7394)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">−0.4</text>
+      <text x="208.198425" y="165.7394" transform="rotate(-0 208.198425 165.7394)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">−0.4</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -251,7 +251,7 @@
       </g>
      </g>
      <g id="text_19">
-      <text x="208.198425" y="110.364926" transform="rotate(-0 208.198425 110.364926)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">0.0</text>
+      <text x="208.198425" y="110.364926" transform="rotate(-0 208.198425 110.364926)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">0.0</text>
      </g>
     </g>
     <g id="ytick_7">
@@ -261,16 +261,16 @@
       </g>
      </g>
      <g id="text_20">
-      <text x="208.198425" y="54.990453" transform="rotate(-0 208.198425 54.990453)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">0.4</text>
+      <text x="208.198425" y="54.990453" transform="rotate(-0 208.198425 54.990453)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">0.4</text>
      </g>
     </g>
     <g id="text_21">
      
      <g transform="translate(187.250363 137.824535) rotate(-90)" fill="#14263d">
       <text>
-       <tspan x="0 5.596802 9.906982 14.217163 18.527344 22.837524 27.147705 29.300903 31.022705 35.332886 45.625513 47.778711 50.359522 57.250513" y="-0.171875" font="7.8px 'Arial'">Change in  (%)</tspan>
-       <tspan x="37.486084" y="-0.171875" font="italic 7.8px 'Arial'">T</tspan>
-       <tspan x="42.220093" y="2.157887500000001" font="5.46px 'Arial'">1</tspan>
+       <tspan x="0 5.596802 9.906982 14.217163 18.527344 22.837524 27.147705 29.300903 31.022705 35.332886 45.625513 47.778711 50.359522 57.250513" y="-0.171875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal">Change in  (%)</tspan>
+       <tspan x="37.486084" y="-0.171875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.8px" font-style="italic" font-weight="normal">T</tspan>
+       <tspan x="42.220093" y="2.157887500000001" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="5.46px" font-style="normal" font-weight="normal">1</tspan>
       </text>
      </g>
     </g>
@@ -311,10 +311,10 @@
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="177.307087" y="11.096125" transform="rotate(-0 177.307087 11.096125)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">b</text>
+   <text x="177.307087" y="11.096125" transform="rotate(-0 177.307087 11.096125)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">b</text>
   </g>
   <g>
-   <text x="191.338583" y="10.832687" transform="rotate(-0 191.338583 10.832687)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Doubling the parent force cell</text>
+   <text x="191.338583" y="10.832687" transform="rotate(-0 191.338583 10.832687)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Doubling the parent force cell</text>
   </g>
   </g></g><g id="c · Sampling at linewidth 5 cm⁻¹"><g id="Plot"><g>
    <g id="patch_8">
@@ -328,7 +328,7 @@
       </g>
      </g>
      <g id="text_22">
-      <text x="389.812653" y="177.031063" transform="rotate(-0 389.812653 177.031063)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">Centre only</text>
+      <text x="389.812653" y="177.031063" transform="rotate(-0 389.812653 177.031063)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">Centre only</text>
      </g>
     </g>
     <g id="xtick_10">
@@ -338,7 +338,7 @@
       </g>
      </g>
      <g id="text_23">
-      <text x="443.573174" y="176.940876" transform="rotate(-0 443.573174 176.940876)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">Matched grid</text>
+      <text x="443.573174" y="176.940876" transform="rotate(-0 443.573174 176.940876)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">Matched grid</text>
      </g>
     </g>
    </g>
@@ -350,7 +350,7 @@
       </g>
      </g>
      <g id="text_24">
-      <text x="381.111811" y="149.105084" transform="rotate(-0 381.111811 149.105084)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">1.0</text>
+      <text x="381.111811" y="149.105084" transform="rotate(-0 381.111811 149.105084)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">1.0</text>
      </g>
     </g>
     <g id="ytick_9">
@@ -360,7 +360,7 @@
       </g>
      </g>
      <g id="text_25">
-      <text x="381.111811" y="111.309808" transform="rotate(-0 381.111811 111.309808)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">1.2</text>
+      <text x="381.111811" y="111.309808" transform="rotate(-0 381.111811 111.309808)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">1.2</text>
      </g>
     </g>
     <g id="ytick_10">
@@ -370,16 +370,16 @@
       </g>
      </g>
      <g id="text_26">
-      <text x="381.111811" y="73.514532" transform="rotate(-0 381.111811 73.514532)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">1.4</text>
+      <text x="381.111811" y="73.514532" transform="rotate(-0 381.111811 73.514532)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">1.4</text>
      </g>
     </g>
     <g id="text_27">
      
      <g transform="translate(364.485811 131.311535) rotate(-90)" fill="#14263d">
       <text>
-       <tspan x="0 38.726953" y="-0.171875" font="italic 7.8px 'Arial'">TT</tspan>
-       <tspan x="4.734009 43.460962" y="2.157887500000001" font="5.46px 'Arial'">11</tspan>
-       <tspan x="8.139429 10.292627 12.445825 14.599024 18.909204 23.219385 25.800196 30.110376 34.420557 36.573755" y="-0.171875" font="7.8px 'Arial'"> / parent </tspan>
+       <tspan x="0 38.726953" y="-0.171875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.8px" font-style="italic" font-weight="normal">TT</tspan>
+       <tspan x="4.734009 43.460962" y="2.157887500000001" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="5.46px" font-style="normal" font-weight="normal">11</tspan>
+       <tspan x="8.139429 10.292627 12.445825 14.599024 18.909204 23.219385 25.800196 30.110376 34.420557 36.573755" y="-0.171875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal"> / parent </tspan>
       </text>
      </g>
     </g>
@@ -427,8 +427,8 @@
     
     <g transform="translate(446.573174 64.503465)" fill="#14263d">
      <text>
-      <tspan x="0 3.893066 7.786133 10.117188" y="-0.96875" font="italic 7px 'Arial'">para</tspan>
-      <tspan x="14.010254 16.341309 18.286133 20.230957 22.175781 26.068848 28.013672 31.906738" y="-0.96875" font="7px 'Arial'">-I  1.44</tspan>
+      <tspan x="0 3.893066 7.786133 10.117188" y="-0.96875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7px" font-style="italic" font-weight="normal">para</tspan>
+      <tspan x="14.010254 16.341309 18.286133 20.230957 22.175781 26.068848 28.013672 31.906738" y="-0.96875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7px" font-style="normal" font-weight="normal">-I  1.44</tspan>
      </text>
     </g>
    </g>
@@ -436,23 +436,23 @@
     
     <g transform="translate(446.573174 87.105039)" fill="#14263d">
      <text>
-      <tspan x="0 3.893066 7.786133 10.117188" y="-0.96875" font="italic 7px 'Arial'">para</tspan>
-      <tspan x="14.010254 16.341309 20.617188 22.562012 24.506836 28.399902 30.344727 34.237793" y="-0.96875" font="7px 'Arial'">-F  1.32</tspan>
+      <tspan x="0 3.893066 7.786133 10.117188" y="-0.96875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7px" font-style="italic" font-weight="normal">para</tspan>
+      <tspan x="14.010254 16.341309 20.617188 22.562012 24.506836 28.399902 30.344727 34.237793" y="-0.96875" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7px" font-style="normal" font-weight="normal">-F  1.32</tspan>
      </text>
     </g>
    </g>
    <g id="text_30">
-    <text x="446.573174" y="156.52457" transform="rotate(-0 446.573174 156.52457)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">NEt₄  0.96</text>
+    <text x="446.573174" y="156.52457" transform="rotate(-0 446.573174 156.52457)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7px" font-style="normal" font-weight="normal" text-anchor="start">NEt₄  0.96</text>
    </g>
    <g id="text_31">
-    <text x="391.812653" y="98.829222" transform="rotate(-0 391.812653 98.829222)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">1.22</text>
+    <text x="391.812653" y="98.829222" transform="rotate(-0 391.812653 98.829222)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7px" font-style="normal" font-weight="normal" text-anchor="start">1.22</text>
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="353.055118" y="11.096125" transform="rotate(-0 353.055118 11.096125)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">c</text>
+   <text x="353.055118" y="11.096125" transform="rotate(-0 353.055118 11.096125)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">c</text>
   </g>
   <g>
-   <text x="367.086614" y="10.832687" transform="rotate(-0 367.086614 10.832687)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Sampling at linewidth 5 cm⁻¹</text>
+   <text x="367.086614" y="10.832687" transform="rotate(-0 367.086614 10.832687)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Sampling at linewidth 5 cm⁻¹</text>
   </g>
  </g></g></g>
  <defs>

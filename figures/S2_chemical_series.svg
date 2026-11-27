@@ -31,8 +31,8 @@
    
    <g transform="translate(36.537913 123.774764)" fill="#14263d">
     <text>
-     <tspan x="0 4.032104 8.064209 10.478516" y="-0.984375" font="italic 7.25px 'Arial'">para</tspan>
-     <tspan x="14.51062 16.924927 18.939209 20.953491 24.578491 28.610596 30.624878 32.235596 36.2677" y="-0.984375" font="7.25px 'Arial'">-I cation</tspan>
+     <tspan x="0 4.032104 8.064209 10.478516" y="-0.984375" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.25px" font-style="italic" font-weight="normal">para</tspan>
+     <tspan x="14.51062 16.924927 18.939209 20.953491 24.578491 28.610596 30.624878 32.235596 36.2677" y="-0.984375" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal">-I cation</tspan>
     </text>
    </g>
   </g>
@@ -45,7 +45,7 @@
    <path d="M 127.559055 25.511811  L 127.559055 113.385827  " fill="none" stroke="#b8c4c7" stroke-width="0.5" stroke-linecap="square" />
   </g>
   </g><g id="Labels"><g>
-   <text x="175.03937" y="123.765701" transform="rotate(-0 175.03937 123.765701)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">H (parent)</text>
+   <text x="175.03937" y="123.765701" transform="rotate(-0 175.03937 123.765701)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">H (parent)</text>
   </g>
   </g></g><g id="Fluorinated ring"><g id="Molecular view"><g>
    <g clip-path="url(#p9ede6d1279)">
@@ -53,7 +53,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="248.740157" y="123.764002" transform="rotate(-0 248.740157 123.764002)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">F</text>
+   <text x="248.740157" y="123.764002" transform="rotate(-0 248.740157 123.764002)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">F</text>
   </g>
   </g></g><g id="Chlorinated ring"><g id="Molecular view"><g>
    <g clip-path="url(#p59234dff8f)">
@@ -61,7 +61,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="322.440945" y="123.764002" transform="rotate(-0 322.440945 123.764002)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">Cl</text>
+   <text x="322.440945" y="123.764002" transform="rotate(-0 322.440945 123.764002)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">Cl</text>
   </g>
   </g></g><g id="Brominated ring"><g id="Molecular view"><g>
    <g clip-path="url(#pfab09dfeaa)">
@@ -69,7 +69,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="396.141732" y="123.764002" transform="rotate(-0 396.141732 123.764002)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">Br</text>
+   <text x="396.141732" y="123.764002" transform="rotate(-0 396.141732 123.764002)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">Br</text>
   </g>
   </g></g><g id="Iodinated ring"><g id="Molecular view"><g>
    <g clip-path="url(#p0acd52619c)">
@@ -77,13 +77,13 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="469.84252" y="123.764002" transform="rotate(-0 469.84252 123.764002)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">I</text>
+   <text x="469.84252" y="123.764002" transform="rotate(-0 469.84252 123.764002)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">I</text>
   </g>
   </g></g><g id="Heading"><g>
-   <text x="4.393701" y="11.096125" transform="rotate(-0 4.393701 11.096125)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">a</text>
+   <text x="4.393701" y="11.096125" transform="rotate(-0 4.393701 11.096125)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">a</text>
   </g>
   <g>
-   <text x="18.425197" y="10.832687" transform="rotate(-0 18.425197 10.832687)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Substitution at one ring site on the counterion</text>
+   <text x="18.425197" y="10.832687" transform="rotate(-0 18.425197 10.832687)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Substitution at one ring site on the counterion</text>
   </g>
   </g></g><g id="b · Three edits to the spin-bearing anion"><g id="Parent dmit"><g id="Molecular view"><g>
    <g clip-path="url(#p4d69dc25da)">
@@ -97,7 +97,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="63.779528" y="228.647591" transform="rotate(-0 63.779528 228.647591)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">dmit (parent)</text>
+   <text x="63.779528" y="228.647591" transform="rotate(-0 63.779528 228.647591)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">dmit (parent)</text>
   </g>
   </g></g><g id="dmid"><g id="Molecular view"><g>
    <g clip-path="url(#p68d619491c)">
@@ -111,7 +111,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="191.338583" y="228.649857" transform="rotate(-0 191.338583 228.649857)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">dmid (S → O)</text>
+   <text x="191.338583" y="228.649857" transform="rotate(-0 191.338583 228.649857)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">dmid (S → O)</text>
   </g>
   </g></g><g id="C₃S₅ isomer"><g id="Molecular view"><g>
    <g clip-path="url(#p4a8238b06c)">
@@ -119,7 +119,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="318.897638" y="228.645892" transform="rotate(-0 318.897638 228.645892)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">C₃S₅ isomer</text>
+   <text x="318.897638" y="228.645892" transform="rotate(-0 318.897638 228.645892)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">C₃S₅ isomer</text>
   </g>
   </g></g><g id="C₅H₆S₄"><g id="Molecular view"><g>
    <g clip-path="url(#p2755462e59)">
@@ -127,7 +127,7 @@
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="446.456693" y="228.645892" transform="rotate(-0 446.456693 228.645892)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">C₅H₆S₄</text>
+   <text x="446.456693" y="228.645892" transform="rotate(-0 446.456693 228.645892)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">C₅H₆S₄</text>
   </g>
   </g></g><g id="Marks and guides"><g>
    <defs>
@@ -210,43 +210,43 @@
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="4.393701" y="147.159117" transform="rotate(-0 4.393701 147.159117)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">b</text>
+   <text x="4.393701" y="147.159117" transform="rotate(-0 4.393701 147.159117)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">b</text>
   </g>
   <g>
-   <text x="18.425197" y="146.840835" transform="rotate(-0 18.425197 146.840835)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Three edits to the spin-bearing anion</text>
+   <text x="18.425197" y="146.840835" transform="rotate(-0 18.425197 146.840835)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Three edits to the spin-bearing anion</text>
   </g>
   </g><g id="Labels"><g>
-   <text x="8.503937" y="273.992359" transform="rotate(-0 8.503937 273.992359)" fill="#14263d" font="700 7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">Atoms</text>
+   <text x="8.503937" y="273.992359" transform="rotate(-0 8.503937 273.992359)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="700" text-anchor="start">Atoms</text>
   </g>
   <g>
-   <text x="60.094488" y="273.987297" transform="rotate(-0 60.094488 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">C</text>
+   <text x="60.094488" y="273.987297" transform="rotate(-0 60.094488 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">C</text>
   </g>
   <g>
-   <text x="94.110236" y="273.987297" transform="rotate(-0 94.110236 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">H</text>
+   <text x="94.110236" y="273.987297" transform="rotate(-0 94.110236 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">H</text>
   </g>
   <g>
-   <text x="128.125984" y="273.987297" transform="rotate(-0 128.125984 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">O</text>
+   <text x="128.125984" y="273.987297" transform="rotate(-0 128.125984 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">O</text>
   </g>
   <g>
-   <text x="162.141732" y="273.987297" transform="rotate(-0 162.141732 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">S</text>
+   <text x="162.141732" y="273.987297" transform="rotate(-0 162.141732 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">S</text>
   </g>
   <g>
-   <text x="196.15748" y="273.987297" transform="rotate(-0 196.15748 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">P</text>
+   <text x="196.15748" y="273.987297" transform="rotate(-0 196.15748 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">P</text>
   </g>
   <g>
-   <text x="230.173228" y="273.987297" transform="rotate(-0 230.173228 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">V</text>
+   <text x="230.173228" y="273.987297" transform="rotate(-0 230.173228 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">V</text>
   </g>
   <g>
-   <text x="264.188976" y="273.987297" transform="rotate(-0 264.188976 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">F</text>
+   <text x="264.188976" y="273.987297" transform="rotate(-0 264.188976 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">F</text>
   </g>
   <g>
-   <text x="298.204724" y="273.987297" transform="rotate(-0 298.204724 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">Cl</text>
+   <text x="298.204724" y="273.987297" transform="rotate(-0 298.204724 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">Cl</text>
   </g>
   <g>
-   <text x="332.220472" y="273.987297" transform="rotate(-0 332.220472 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">Br</text>
+   <text x="332.220472" y="273.987297" transform="rotate(-0 332.220472 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">Br</text>
   </g>
   <g>
-   <text x="366.23622" y="273.987297" transform="rotate(-0 366.23622 273.987297)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">I</text>
+   <text x="366.23622" y="273.987297" transform="rotate(-0 366.23622 273.987297)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">I</text>
   </g>
  </g></g></g>
  <defs>

@@ -33,17 +33,17 @@
     <path d="M 112.339846 73.524979  C 114.35484 73.524979 116.287576 72.724413 117.712391 71.299597  C 119.137207 69.874782 119.937773 67.942045 119.937773 65.927052  C 119.937773 63.912058 119.137207 61.979322 117.712391 60.554506  C 116.287576 59.12969 114.35484 58.329125 112.339846 58.329125  C 110.324852 58.329125 108.392116 59.12969 106.9673 60.554506  C 105.542485 61.979322 104.741919 63.912058 104.741919 65.927052  C 104.741919 67.942045 105.542485 69.874782 106.9673 71.299597  C 108.392116 72.724413 110.324852 73.524979 112.339846 73.524979  L 112.339846 73.524979  z " clip-path="url(#pd187d4485c)" fill="none" stroke="#14263d" stroke-width="0.75" stroke-linejoin="miter" />
    </g>
    <g id="text_1">
-    <text x="56.179892" y="59.535802" transform="rotate(-0 56.179892 59.535802)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="end">I</text>
+    <text x="56.179892" y="59.535802" transform="rotate(-0 56.179892 59.535802)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7px" font-style="normal" font-weight="normal" text-anchor="end">I</text>
    </g>
    <g id="text_2">
-    <text x="123.83536" y="128.947956" transform="rotate(-0 123.83536 128.947956)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="end">V</text>
+    <text x="123.83536" y="128.947956" transform="rotate(-0 123.83536 128.947956)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7px" font-style="normal" font-weight="normal" text-anchor="end">V</text>
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="4.393701" y="11.946518" transform="rotate(-0 4.393701 11.946518)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">a</text>
+   <text x="4.393701" y="11.946518" transform="rotate(-0 4.393701 11.946518)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">a</text>
   </g>
   <g>
-   <text x="18.425197" y="11.683081" transform="rotate(-0 18.425197 11.683081)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Iodine faces an outer-ring sulfur</text>
+   <text x="18.425197" y="11.683081" transform="rotate(-0 18.425197 11.683081)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Iodine faces an outer-ring sulfur</text>
   </g>
   </g></g><g id="b · Ligand fold in the parent and iodine salts"><g id="Parent"><g id="Molecular view"><g>
    <g id="line2d_2">
@@ -65,11 +65,11 @@
     <path d="M 324.607757 117.398659  C 324.607757 113.946186 324.37567 110.497614 323.913064 107.076275  C 323.450459 103.654935 322.758381 100.26856 321.841514 96.940058  " clip-path="url(#p3d50a8fb99)" fill="none" stroke="#14263d" stroke-width="0.86" stroke-linejoin="miter" />
    </g>
    <g id="text_3">
-    <text x="328.12091" y="108.321856" transform="rotate(-0 328.12091 108.321856)" fill="#14263d" font="700 7px 'Arial', 'DejaVu Sans'" text-anchor="start">15.4°</text>
+    <text x="328.12091" y="108.321856" transform="rotate(-0 328.12091 108.321856)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7px" font-style="normal" font-weight="700" text-anchor="start">15.4°</text>
    </g>
   </g>
   </g><g id="Labels"><g>
-   <text x="280.629921" y="36.193186" transform="rotate(-0 280.629921 36.193186)" fill="#14263d" font="700 8.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">Parent</text>
+   <text x="280.629921" y="36.193186" transform="rotate(-0 280.629921 36.193186)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.4px" font-style="normal" font-weight="700" text-anchor="middle">Parent</text>
   </g>
   </g></g><g id="para-I"><g id="Molecular view"><g>
    <g id="line2d_6">
@@ -94,23 +94,23 @@
     <path d="M 474.843978 117.398659  C 474.843978 108.508957 473.305235 99.685966 470.296008 91.321078  C 467.286781 82.95619 462.852235 75.17495 457.189088 68.322538  " clip-path="url(#pc04c5d5fa4)" fill="none" stroke="#14263d" stroke-width="0.86" stroke-linejoin="miter" />
    </g>
    <g id="text_4">
-    <text x="474.291469" y="91.698263" transform="rotate(-0 474.291469 91.698263)" fill="#14263d" font="700 7px 'Arial', 'DejaVu Sans'" text-anchor="start">39.6°</text>
+    <text x="474.291469" y="91.698263" transform="rotate(-0 474.291469 91.698263)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7px" font-style="normal" font-weight="700" text-anchor="start">39.6°</text>
    </g>
   </g>
   </g><g id="Marks and guides"><g>
    <path d="M 411.023622 132.661417  L 423.779528 132.661417  " fill="none" stroke-dasharray="1.7,1.7" stroke-dashoffset="0" stroke="#b85f87" stroke-width="0.85" />
   </g>
   </g><g id="Labels"><g>
-   <text x="430.866142" y="36.193186" transform="rotate(-0 430.866142 36.193186)" fill="#14263d" font="700 8.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">Iodine salt</text>
+   <text x="430.866142" y="36.193186" transform="rotate(-0 430.866142 36.193186)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="8.4px" font-style="normal" font-weight="700" text-anchor="middle">Iodine salt</text>
   </g>
   <g>
-   <text x="428.031496" y="134.548581" transform="rotate(-0 428.031496 134.548581)" fill="#14263d" font="7.3px 'Arial', 'DejaVu Sans'" text-anchor="start">Forecast ≥25°</text>
+   <text x="428.031496" y="134.548581" transform="rotate(-0 428.031496 134.548581)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.3px" font-style="normal" font-weight="normal" text-anchor="start">Forecast ≥25°</text>
   </g>
   </g></g><g id="Heading"><g>
-   <text x="208.488189" y="11.946518" transform="rotate(-0 208.488189 11.946518)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">b</text>
+   <text x="208.488189" y="11.946518" transform="rotate(-0 208.488189 11.946518)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">b</text>
   </g>
   <g>
-   <text x="222.519685" y="11.683081" transform="rotate(-0 222.519685 11.683081)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Ligand fold in the parent and iodine salts</text>
+   <text x="222.519685" y="11.683081" transform="rotate(-0 222.519685 11.683081)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Ligand fold in the parent and iodine salts</text>
   </g>
   </g></g><g id="c · Calculated iodine spin lifetime vs parent"><g id="Plot"><g>
    <g id="patch_6">
@@ -123,23 +123,23 @@
     <g id="xtick_1">
      <g id="line2d_12" />
      <g id="text_5">
-      <text x="83.053368" y="271.018828" transform="rotate(-0 83.053368 271.018828)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">5</text>
+      <text x="83.053368" y="271.018828" transform="rotate(-0 83.053368 271.018828)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">5</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_13" />
      <g id="text_6">
-      <text x="143.858268" y="271.018828" transform="rotate(-0 143.858268 271.018828)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">10</text>
+      <text x="143.858268" y="271.018828" transform="rotate(-0 143.858268 271.018828)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_14" />
      <g id="text_7">
-      <text x="204.663167" y="271.018828" transform="rotate(-0 204.663167 271.018828)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">20</text>
+      <text x="204.663167" y="271.018828" transform="rotate(-0 204.663167 271.018828)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">20</text>
      </g>
     </g>
     <g id="text_8">
-     <text x="143.858268" y="282.167735" transform="rotate(-0 143.858268 282.167735)" fill="#14263d" font="7.8px 'Arial', 'DejaVu Sans'" text-anchor="middle">Vibrational linewidth (cm⁻¹)</text>
+     <text x="143.858268" y="282.167735" transform="rotate(-0 143.858268 282.167735)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal" text-anchor="middle">Vibrational linewidth (cm⁻¹)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -153,7 +153,7 @@
       </g>
      </g>
      <g id="text_9">
-      <text x="40.954331" y="247.388418" transform="rotate(-0 40.954331 247.388418)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">−20</text>
+      <text x="40.954331" y="247.388418" transform="rotate(-0 40.954331 247.388418)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">−20</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -163,7 +163,7 @@
       </g>
      </g>
      <g id="text_10">
-      <text x="40.954331" y="232.863787" transform="rotate(-0 40.954331 232.863787)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">0</text>
+      <text x="40.954331" y="232.863787" transform="rotate(-0 40.954331 232.863787)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">0</text>
      </g>
     </g>
     <g id="ytick_3">
@@ -173,7 +173,7 @@
       </g>
      </g>
      <g id="text_11">
-      <text x="40.954331" y="218.339157" transform="rotate(-0 40.954331 218.339157)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">+20</text>
+      <text x="40.954331" y="218.339157" transform="rotate(-0 40.954331 218.339157)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">+20</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -183,11 +183,11 @@
       </g>
      </g>
      <g id="text_12">
-      <text x="40.954331" y="203.814526" transform="rotate(-0 40.954331 203.814526)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">+40</text>
+      <text x="40.954331" y="203.814526" transform="rotate(-0 40.954331 203.814526)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="end">+40</text>
      </g>
     </g>
     <g id="text_13">
-     <text x="22.760424" y="219.685039" transform="rotate(-90 22.760424 219.685039)" fill="#14263d" font="7.8px 'Arial', 'DejaVu Sans'" text-anchor="middle">Lifetime change (%)</text>
+     <text x="22.760424" y="219.685039" transform="rotate(-90 22.760424 219.685039)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal" text-anchor="middle">Lifetime change (%)</text>
     </g>
    </g>
    <g id="patch_7">
@@ -203,15 +203,15 @@
     <path d="M 45.354331 263.622047  L 45.354331 175.748031  " fill="none" stroke="#263c54" stroke-width="0.62" stroke-linejoin="miter" stroke-linecap="square" />
    </g>
    <g id="text_14">
-    <text transform="translate(53.848806 185.419386)" fill="#14263d" font="700 7.3px 'Arial', 'DejaVu Sans'">Unexpected gain</text>
-    <text transform="translate(73.616407 192.964792)" fill="#14263d" font="700 7.3px 'Arial', 'DejaVu Sans'">+46%</text>
+    <text transform="translate(53.848806 185.419386)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.3px" font-style="normal" font-weight="700">Unexpected gain</text>
+    <text transform="translate(73.616407 192.964792)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.3px" font-style="normal" font-weight="700">+46%</text>
    </g>
    <g id="text_15">
-    <text x="143.858268" y="238.995881" transform="rotate(-0 143.858268 238.995881)" fill="#14263d" font="700 7.3px 'Arial', 'DejaVu Sans'" text-anchor="middle">−1%</text>
+    <text x="143.858268" y="238.995881" transform="rotate(-0 143.858268 238.995881)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.3px" font-style="normal" font-weight="700" text-anchor="middle">−1%</text>
    </g>
    <g id="text_16">
-    <text transform="translate(195.226206 252.140671)" fill="#14263d" font="700 7.3px 'Arial', 'DejaVu Sans'">−19%</text>
-    <text transform="translate(175.857823 259.590264)" fill="#14263d" font="700 7.3px 'Arial', 'DejaVu Sans'">Loss as forecast</text>
+    <text transform="translate(195.226206 252.140671)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.3px" font-style="normal" font-weight="700">−19%</text>
+    <text transform="translate(175.857823 259.590264)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.3px" font-style="normal" font-weight="700">Loss as forecast</text>
    </g>
   </g>
   </g><g id="Marks and guides"><g>
@@ -255,28 +255,28 @@
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="4.393701" y="154.245731" transform="rotate(-0 4.393701 154.245731)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">c</text>
+   <text x="4.393701" y="154.245731" transform="rotate(-0 4.393701 154.245731)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">c</text>
   </g>
   <g>
-   <text x="18.425197" y="154.041356" transform="rotate(-0 18.425197 154.041356)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Calculated iodine spin lifetime vs parent</text>
+   <text x="18.425197" y="154.041356" transform="rotate(-0 18.425197 154.041356)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Calculated iodine spin lifetime vs parent</text>
   </g>
   </g><g id="Labels"><g>
-   <text x="8.503937" y="305.173462" transform="rotate(-0 8.503937 305.173462)" fill="#14263d" font="700 7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">Atoms</text>
+   <text x="8.503937" y="305.173462" transform="rotate(-0 8.503937 305.173462)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="700" text-anchor="start">Atoms</text>
   </g>
   <g>
-   <text x="60.094488" y="305.168399" transform="rotate(-0 60.094488 305.168399)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">C</text>
+   <text x="60.094488" y="305.168399" transform="rotate(-0 60.094488 305.168399)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">C</text>
   </g>
   <g>
-   <text x="94.110236" y="305.168399" transform="rotate(-0 94.110236 305.168399)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">O</text>
+   <text x="94.110236" y="305.168399" transform="rotate(-0 94.110236 305.168399)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">O</text>
   </g>
   <g>
-   <text x="128.125984" y="305.168399" transform="rotate(-0 128.125984 305.168399)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">S</text>
+   <text x="128.125984" y="305.168399" transform="rotate(-0 128.125984 305.168399)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">S</text>
   </g>
   <g>
-   <text x="162.141732" y="305.168399" transform="rotate(-0 162.141732 305.168399)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">V</text>
+   <text x="162.141732" y="305.168399" transform="rotate(-0 162.141732 305.168399)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">V</text>
   </g>
   <g>
-   <text x="196.15748" y="305.168399" transform="rotate(-0 196.15748 305.168399)" fill="#14263d" font="7.2px 'Arial', 'DejaVu Sans'" text-anchor="start">I</text>
+   <text x="196.15748" y="305.168399" transform="rotate(-0 196.15748 305.168399)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.2px" font-style="normal" font-weight="normal" text-anchor="start">I</text>
   </g>
  </g></g><g id="d · Extra chlorine failed to keep the ligands flat"><g id="Plot"><g>
    <g id="patch_11">
@@ -296,7 +296,7 @@
       </g>
      </g>
      <g id="text_17">
-      <text x="318.614173" y="264.814891" transform="rotate(-0 318.614173 264.814891)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">0</text>
+      <text x="318.614173" y="264.814891" transform="rotate(-0 318.614173 264.814891)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">0</text>
      </g>
     </g>
     <g id="xtick_5">
@@ -306,7 +306,7 @@
       </g>
      </g>
      <g id="text_18">
-      <text x="352.866142" y="264.814891" transform="rotate(-0 352.866142 264.814891)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">10</text>
+      <text x="352.866142" y="264.814891" transform="rotate(-0 352.866142 264.814891)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">10</text>
      </g>
     </g>
     <g id="xtick_6">
@@ -316,7 +316,7 @@
       </g>
      </g>
      <g id="text_19">
-      <text x="387.11811" y="264.814891" transform="rotate(-0 387.11811 264.814891)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">20</text>
+      <text x="387.11811" y="264.814891" transform="rotate(-0 387.11811 264.814891)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">20</text>
      </g>
     </g>
     <g id="xtick_7">
@@ -326,7 +326,7 @@
       </g>
      </g>
      <g id="text_20">
-      <text x="421.370079" y="264.814891" transform="rotate(-0 421.370079 264.814891)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">30</text>
+      <text x="421.370079" y="264.814891" transform="rotate(-0 421.370079 264.814891)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">30</text>
      </g>
     </g>
     <g id="xtick_8">
@@ -336,11 +336,11 @@
       </g>
      </g>
      <g id="text_21">
-      <text x="455.622047" y="264.814891" transform="rotate(-0 455.622047 264.814891)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">40</text>
+      <text x="455.622047" y="264.814891" transform="rotate(-0 455.622047 264.814891)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal" text-anchor="middle">40</text>
      </g>
     </g>
     <g id="text_22">
-     <text x="400.818898" y="275.963798" transform="rotate(-0 400.818898 275.963798)" fill="#14263d" font="7.8px 'Arial', 'DejaVu Sans'" text-anchor="middle">Largest calculated ligand fold (°)</text>
+     <text x="400.818898" y="275.963798" transform="rotate(-0 400.818898 275.963798)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.8px" font-style="normal" font-weight="normal" text-anchor="middle">Largest calculated ligand fold (°)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
@@ -350,8 +350,8 @@
       
       <g transform="translate(290.342173 201.857718)" fill="#14263d">
        <text>
-        <tspan x="0 4.101624 8.203247 10.65918" y="-0.90625" font="italic 7.4px 'Arial'">para</tspan>
-        <tspan x="14.760803 17.216736 22.542725" y="-0.90625" font="7.4px 'Arial'">-Cl</tspan>
+        <tspan x="0 4.101624 8.203247 10.65918" y="-0.90625" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.4px" font-style="italic" font-weight="normal">para</tspan>
+        <tspan x="14.760803 17.216736 22.542725" y="-0.90625" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal">-Cl</tspan>
        </text>
       </g>
      </g>
@@ -362,9 +362,9 @@
       
       <g transform="translate(286.938173 223.803362)" fill="#14263d">
        <text>
-        <tspan x="0 4.101624 8.203247 10.65918" y="-0.90625" font="italic 7.4px 'Arial'">para</tspan>
-        <tspan x="14.760803 17.216736 22.542725" y="-0.90625" font="7.4px 'Arial'">-Cl</tspan>
-        <tspan x="24.310147" y="1.3040374999999997" font="5.18px 'Arial'">2</tspan>
+        <tspan x="0 4.101624 8.203247 10.65918" y="-0.90625" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.4px" font-style="italic" font-weight="normal">para</tspan>
+        <tspan x="14.760803 17.216736 22.542725" y="-0.90625" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal">-Cl</tspan>
+        <tspan x="24.310147" y="1.3040374999999997" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="5.18px" font-style="normal" font-weight="normal">2</tspan>
        </text>
       </g>
      </g>
@@ -375,9 +375,9 @@
       
       <g transform="translate(286.938173 245.749006)" fill="#14263d">
        <text>
-        <tspan x="0 4.101624 8.203247 10.65918" y="-0.90625" font="italic 7.4px 'Arial'">para</tspan>
-        <tspan x="14.760803 17.216736 22.542725" y="-0.90625" font="7.4px 'Arial'">-Cl</tspan>
-        <tspan x="24.310147" y="1.3040374999999997" font="5.18px 'Arial'">4</tspan>
+        <tspan x="0 4.101624 8.203247 10.65918" y="-0.90625" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.4px" font-style="italic" font-weight="normal">para</tspan>
+        <tspan x="14.760803 17.216736 22.542725" y="-0.90625" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="7.4px" font-style="normal" font-weight="normal">-Cl</tspan>
+        <tspan x="24.310147" y="1.3040374999999997" font-family="'Arial', 'Liberation Sans', sans-serif" font-size="5.18px" font-style="normal" font-weight="normal">4</tspan>
        </text>
       </g>
      </g>
@@ -408,23 +408,23 @@
     <path d="M 318.614173 255.11811  L 483.023622 255.11811  " fill="none" stroke="#263c54" stroke-width="0.62" stroke-linejoin="miter" stroke-linecap="square" />
    </g>
    <g id="text_26">
-    <text x="362.251969" y="201.139742" transform="rotate(-0 362.251969 201.139742)" fill="#14263d" font="700 7.65px 'Arial', 'DejaVu Sans'" text-anchor="end">14.2°</text>
+    <text x="362.251969" y="201.139742" transform="rotate(-0 362.251969 201.139742)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.65px" font-style="normal" font-weight="700" text-anchor="end">14.2°</text>
    </g>
    <g id="text_27">
-    <text x="455.141732" y="223.085386" transform="rotate(-0 455.141732 223.085386)" fill="#14263d" font="700 7.65px 'Arial', 'DejaVu Sans'" text-anchor="start">38.4°</text>
+    <text x="455.141732" y="223.085386" transform="rotate(-0 455.141732 223.085386)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.65px" font-style="normal" font-weight="700" text-anchor="start">38.4°</text>
    </g>
    <g id="text_28">
-    <text x="426.027559" y="245.03103" transform="rotate(-0 426.027559 245.03103)" fill="#14263d" font="700 7.65px 'Arial', 'DejaVu Sans'" text-anchor="start">29.9°</text>
+    <text x="426.027559" y="245.03103" transform="rotate(-0 426.027559 245.03103)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.65px" font-style="normal" font-weight="700" text-anchor="start">29.9°</text>
    </g>
   </g>
   </g><g id="Heading"><g>
-   <text x="265.181102" y="154.245731" transform="rotate(-0 265.181102 154.245731)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">d</text>
+   <text x="265.181102" y="154.245731" transform="rotate(-0 265.181102 154.245731)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="10px" font-style="normal" font-weight="700" text-anchor="start">d</text>
   </g>
   <g>
-   <text x="279.212598" y="153.982293" transform="rotate(-0 279.212598 153.982293)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Extra chlorine failed to keep the ligands flat</text>
+   <text x="279.212598" y="153.982293" transform="rotate(-0 279.212598 153.982293)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="9px" font-style="normal" font-weight="700" text-anchor="start">Extra chlorine failed to keep the ligands flat</text>
   </g>
   </g><g id="Labels"><g>
-   <text x="387.11811" y="176.204947" transform="rotate(-0 387.11811 176.204947)" fill="#14263d" font="7.25px 'Arial', 'DejaVu Sans'" text-anchor="middle">Forecast ≤20° for Cl₂ and Cl₄</text>
+   <text x="387.11811" y="176.204947" transform="rotate(-0 387.11811 176.204947)" fill="#14263d" font-family="'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="7.25px" font-style="normal" font-weight="normal" text-anchor="middle">Forecast ≤20° for Cl₂ and Cl₄</text>
   </g>
   </g></g></g>
  <defs>

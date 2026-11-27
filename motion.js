@@ -23,7 +23,7 @@ function installMotion(stage, count, serial, display, playRequested=false) {
   };
   function schedule() {
     clearTimeout(timer);
-    if (!playing || !visible || document.hidden || serial !== glSerial) return;
+    if (!playing || !visible || document.hidden || document.documentElement.classList.contains('showing-film') || serial !== glSerial) return;
     timer = setTimeout(() => show((current + 1) % count).then(schedule), 85);
   }
   function setPlaying(value) {
@@ -38,12 +38,14 @@ function installMotion(stage, count, serial, display, playRequested=false) {
   const preferenceChanged = () => { if (preference.matches) setPlaying(false); };
   watch.observe(stage);
   document.addEventListener('visibilitychange', schedule);
+  document.addEventListener('atlas-film-change',schedule);
   preference.addEventListener('change', preferenceChanged);
   clearMotion = () => {
     playing = false;
     clearTimeout(timer);
     watch.disconnect();
     document.removeEventListener('visibilitychange', schedule);
+    document.removeEventListener('atlas-film-change',schedule);
     preference.removeEventListener('change', preferenceChanged);
   };
   show(0);
