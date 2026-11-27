@@ -1,0 +1,2069 @@
+{
+ "exporter_version": "1.0.0",
+ "checks": [
+  {
+   "name": "deposited tests/test_parent_iodine.py",
+   "passed": true,
+   "output": [
+    "gamma  SEED   sigma  5: 2.003551 us  (validator 2.003551)  rel diff 0.0e+00",
+    "gamma  SEED   sigma 10: 1.757689 us  (validator 1.757689)  rel diff 0.0e+00",
+    "gamma  SEED   sigma 20: 1.799398 us  (validator 1.799398)  rel diff 1.1e-16",
+    "gamma  R5_pI  sigma  5: 2.930809 us  (validator 2.930809)  rel diff 0.0e+00",
+    "gamma  R5_pI  sigma 10: 1.739409 us  (validator 1.739409)  rel diff 0.0e+00",
+    "gamma  R5_pI  sigma 20: 1.455039 us  (validator 1.455039)  rel diff 1.1e-16",
+    "gamma  ratio para-I / seed: {'5': 1.4628, '10': 0.9896, '20': 0.8086}",
+    "dense  SEED   sigma 3: 2.4323 us  (paper 2.4323)  grid [2, 2, 2], 1552 modes  [63 s]",
+    "dense  SEED   sigma 5: 1.9921 us  (paper 1.9921)  grid [2, 2, 2], 1552 modes  [63 s]",
+    "dense  SEED   sigma 7: 1.7979 us  (paper 1.7979)  grid [2, 2, 2], 1552 modes  [63 s]",
+    "dense  R5_pI  sigma 3: 3.7218 us  (paper 3.7218)  grid [3, 2, 2], 1237 modes  [41 s]",
+    "dense  R5_pI  sigma 5: 2.8752 us  (paper 2.8752)  grid [3, 2, 2], 1237 modes  [41 s]",
+    "dense  R5_pI  sigma 7: 2.1915 us  (paper 2.1915)  grid [3, 2, 2], 1237 modes  [41 s]",
+    "dense  ratio para-I / seed: {'3': 1.53, '5': 1.443, '7': 1.219}",
+    "ALL CHECKS PASSED",
+    "",
+    "real\t1m45.633s",
+    "user\t1m33.521s",
+    "sys\t0m26.431s"
+   ],
+   "environment": "python 3.12.13, numpy 2.4.6, phonopy 4.4.0 (elagente_QECT env); deposited ENVIRONMENT.txt matches"
+  },
+  {
+   "name": "deposited tests/check_all_gamma.py",
+   "passed": true,
+   "output": [
+    "HOST_MOO     T1 (us) sigma 5/10/20: 2.4799 / 1.8026 / 1.6667   max rel diff vs validator 2.2e-16",
+    "R1_C3S5_m1   T1 (us) sigma 5/10/20: 2.1766 / 1.4637 / 1.1172   max rel diff vs validator 0.0e+00",
+    "R1_C5H6S4    T1 (us) sigma 5/10/20: 1.7357 / 1.4619 / 1.2884   max rel diff vs validator 0.0e+00",
+    "R1_DMID_m1   T1 (us) sigma 5/10/20: 1.9352 / 1.4765 / 1.1649   max rel diff vs validator 0.0e+00",
+    "R2_AsPh4     T1 (us) sigma 5/10/20: 1.9534 / 1.3734 / 1.0689   max rel diff vs validator 0.0e+00",
+    "R2_NEt4      T1 (us) sigma 5/10/20: 2.4515 / 1.8399 / 1.4858   max rel diff vs validator 2.2e-16",
+    "R3_CN        T1 (us) sigma 5/10/20: 2.3129 / 1.5485 / 1.1238   max rel diff vs validator 2.2e-16",
+    "R3_F         T1 (us) sigma 5/10/20: 2.8657 / 1.8551 / 1.2471   max rel diff vs validator 0.0e+00",
+    "R4_mF        T1 (us) sigma 5/10/20: 1.7026 / 1.5808 / 1.1954   max rel diff vs validator 0.0e+00",
+    "R4_pBr       T1 (us) sigma 5/10/20: 2.0013 / 1.1296 / 0.8578   max rel diff vs validator 2.2e-16",
+    "R4_pCl       T1 (us) sigma 5/10/20: 1.7948 / 2.0295 / 1.9664   max rel diff vs validator 2.2e-16",
+    "R5_pI        T1 (us) sigma 5/10/20: 2.9308 / 1.7394 / 1.4550   max rel diff vs validator 1.1e-16",
+    "R6_4CCH      T1 (us) sigma 5/10/20: 1.5593 / 1.8150 / 1.7418   max rel diff vs validator 1.1e-16",
+    "R6_mBr       T1 (us) sigma 5/10/20: 1.7696 / 2.0768 / 1.5661   max rel diff vs validator 2.2e-16",
+    "SEED         T1 (us) sigma 5/10/20: 2.0036 / 1.7577 / 1.7994   max rel diff vs validator 1.1e-16",
+    "ALL VALIDATED SALTS REPRODUCED"
+   ],
+   "environment": "python 3.12.13, numpy 2.4.6, phonopy 4.4.0 (elagente_QECT env); deposited ENVIRONMENT.txt matches"
+  },
+  {
+   "name": "SEED|gamma|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|gamma|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "194"
+   ],
+   "exported": [
+    "1x1x1",
+    "194"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "SEED|dense|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1552"
+   ],
+   "exported": [
+    "2x2x2",
+    "1552"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|gamma|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "100"
+   ],
+   "exported": [
+    "1x1x1",
+    "100"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R3_F|dense|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x3x2",
+    "1816"
+   ],
+   "exported": [
+    "3x3x2",
+    "1816"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|gamma|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "417"
+   ],
+   "exported": [
+    "1x1x1",
+    "417"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pCl|dense|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "3343"
+   ],
+   "exported": [
+    "2x2x2",
+    "3343"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|gamma|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "205"
+   ],
+   "exported": [
+    "1x1x1",
+    "205"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R4_pBr|dense|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "2x2x2",
+    "1652"
+   ],
+   "exported": [
+    "2x2x2",
+    "1652"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|gamma|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "1x1x1",
+    "101"
+   ],
+   "exported": [
+    "1x1x1",
+    "101"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s2: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s3: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s5: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s7: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s10: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s15: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s20: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "R5_pI|dense|main|s30: grid and mode count match the deposited table",
+   "passed": true,
+   "table": [
+    "3x2x2",
+    "1237"
+   ],
+   "exported": [
+    "3x2x2",
+    "1237"
+   ]
+  },
+  {
+   "name": "exported T1 vs deposited t1_vs_sigma.csv (all main-set conditions, 5 salts x 2 samplings x 8 sigma)",
+   "passed": true,
+   "n": 80,
+   "tolerance_us": 5.0000001000000005e-05,
+   "max_abs_dev_us": 4.898422107713074e-05,
+   "at": "SEED|gamma|main|s5",
+   "rule": "table values are rounded to 4 decimals"
+  },
+  {
+   "name": "exported parent-matched ratio vs deposited T1_over_seed (deposited rule: ratio of 4-decimal T1s, rounded to 4 decimals)",
+   "passed": true,
+   "n": 80,
+   "max_abs_dev_rule_applied": 0.0,
+   "max_abs_dev_full_precision": 8.414706113879511e-05,
+   "at_full_precision": "R4_pBr|dense|main|s15",
+   "note": "full-precision ratios differ from the deposited 4-decimal ratios by up to 8.4e-5 because the deposit divided already-rounded lifetimes"
+  },
+  {
+   "name": "exported Gamma T1 vs validator receipts (sigma 5/10/20, the validator's coupling set)",
+   "passed": true,
+   "n": 15,
+   "tolerance_rel": 1e-09,
+   "max_rel_dev": 4.440892098500626e-16,
+   "at": "SEED|gamma|main|s5"
+  },
+  {
+   "name": "Lebedev-14 weights (deposited lebedev14): 6 x 1/15 + 8 x 3/40 = 1",
+   "passed": true,
+   "weights": [
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.06666666666666667,
+    0.075,
+    0.075,
+    0.075,
+    0.075,
+    0.075,
+    0.075,
+    0.075,
+    0.075
+   ],
+   "note": "T1 = 1 / sum_i w_i W_i (rate averaged, then inverted); the exported total rate is that average"
+  },
+  {
+   "name": "top ordered pairs + omitted remainder = total rate (every condition)",
+   "passed": true,
+   "max_rel_dev": 1.2958477214122276e-16,
+   "note": "exported rates are full-precision decimal strings"
+  },
+  {
+   "name": "down + up = total rate (every condition)",
+   "passed": true,
+   "max_rel_dev": 4.24375510312238e-16
+  },
+  {
+   "name": "mode marginals: sum over modes of absorbed (and of emitted) rate = total rate",
+   "passed": true,
+   "max_rel_dev": 8.429729550785473e-16
+  },
+  {
+   "name": "heatmap kept cells + dropped remainder = total rate",
+   "passed": true,
+   "max_rel_dev": 4.24375510312238e-16
+  },
+  {
+   "name": "cumulative mismatch histogram reaches 1 in the overflow bin",
+   "passed": true,
+   "max_abs_dev": 4.718447854656915e-14
+  },
+  {
+   "name": "Bloch-group pair table sums to its declared captured fraction",
+   "passed": true,
+   "max_abs_dev": 0.0
+  },
+  {
+   "name": "pair exports reproduce the deposited pair_mismatch_decomposition.csv (mismatch shares <= 1/3/10 cm-1 and listed top pairs)",
+   "passed": true,
+   "n_rows": 27,
+   "max_share_dev": 0.0004986409826974736,
+   "max_top_pair_dev": 0.049726944965698294,
+   "tolerance": "deposited values rounded to 3 decimals (shares) / 1 decimal (cm-1); ties in the top list may swap order"
+  },
+  {
+   "name": "SEED: every pair's mode IDs exist in mode_index.csv",
+   "passed": true,
+   "n_missing": 0
+  },
+  {
+   "name": "SEED: mode frequencies finite and positive (imaginary/acoustic excluded)",
+   "passed": true
+  },
+  {
+   "name": "modes/SEED/selected_modes_dense_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 58,
+   "max_norm_dev": 1.9984014443252818e-15
+  },
+  {
+   "name": "modes/SEED/selected_modes_dense_main.json: structure = deposited SEED.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0651128951044697e-08,
+   "n_atoms_shifted": 0
+  },
+  {
+   "name": "modes/SEED/selected_modes_gamma_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 48,
+   "max_norm_dev": 1.9984014443252818e-15
+  },
+  {
+   "name": "modes/SEED/selected_modes_gamma_main.json: structure = deposited SEED.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0651128951044697e-08,
+   "n_atoms_shifted": 0
+  },
+  {
+   "name": "modes/SEED/cluster_vectors_dense_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited SEED_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.4771559792877724e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.991562718714704e-13,
+   "max_translation_component": 5.204170427930421e-17,
+   "n_modes": 1552
+  },
+  {
+   "name": "modes/SEED/cluster_vectors_gamma_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited SEED_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.4771559792877724e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.991562718714704e-13,
+   "max_translation_component": 1.0148132334464322e-16,
+   "n_modes": 194
+  },
+  {
+   "name": "R3_F: every pair's mode IDs exist in mode_index.csv",
+   "passed": true,
+   "n_missing": 0
+  },
+  {
+   "name": "R3_F: mode frequencies finite and positive (imaginary/acoustic excluded)",
+   "passed": true
+  },
+  {
+   "name": "modes/R3_F/selected_modes_dense_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 67,
+   "max_norm_dev": 1.5543122344752192e-15
+  },
+  {
+   "name": "modes/R3_F/selected_modes_dense_main.json: structure = deposited R3_F.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0658141036401503e-14,
+   "n_atoms_shifted": 2
+  },
+  {
+   "name": "modes/R3_F/selected_modes_gamma_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 53,
+   "max_norm_dev": 1.7763568394002505e-15
+  },
+  {
+   "name": "modes/R3_F/selected_modes_gamma_main.json: structure = deposited R3_F.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0658141036401503e-14,
+   "n_atoms_shifted": 2
+  },
+  {
+   "name": "modes/R3_F/cluster_vectors_dense_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R3_F_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 3.751029709064824e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.978240042419202e-13,
+   "max_translation_component": 5.724587470723463e-17,
+   "n_modes": 1816
+  },
+  {
+   "name": "modes/R3_F/cluster_vectors_gamma_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R3_F_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 3.751029709064824e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.978240042419202e-13,
+   "max_translation_component": 1.1449174941446927e-16,
+   "n_modes": 100
+  },
+  {
+   "name": "R4_pCl: every pair's mode IDs exist in mode_index.csv",
+   "passed": true,
+   "n_missing": 0
+  },
+  {
+   "name": "R4_pCl: mode frequencies finite and positive (imaginary/acoustic excluded)",
+   "passed": true
+  },
+  {
+   "name": "modes/R4_pCl/selected_modes_dense_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 35,
+   "max_norm_dev": 9.992007221626409e-16
+  },
+  {
+   "name": "modes/R4_pCl/selected_modes_dense_main.json: structure = deposited R4_pCl.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.4210854715202004e-14,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R4_pCl/selected_modes_gamma_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 36,
+   "max_norm_dev": 7.771561172376096e-16
+  },
+  {
+   "name": "modes/R4_pCl/selected_modes_gamma_main.json: structure = deposited R4_pCl.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.4210854715202004e-14,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R4_pCl/selected_modes_gamma_validator_cut800.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 36,
+   "max_norm_dev": 7.771561172376096e-16
+  },
+  {
+   "name": "modes/R4_pCl/selected_modes_gamma_validator_cut800.json: structure = deposited R4_pCl.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.4210854715202004e-14,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R4_pCl/cluster_vectors_dense_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R4_pCl_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.187564073276917e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.902744876744691e-13,
+   "max_translation_component": 5.594483210025203e-17,
+   "n_modes": 3343
+  },
+  {
+   "name": "modes/R4_pCl/cluster_vectors_gamma_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R4_pCl_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.187564073276917e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.902744876744691e-13,
+   "max_translation_component": 9.71445146547012e-17,
+   "n_modes": 417
+  },
+  {
+   "name": "modes/R4_pCl/cluster_vectors_gamma_validator_cut800.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R4_pCl_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.187564073276917e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.902744876744691e-13,
+   "max_translation_component": 9.71445146547012e-17,
+   "n_modes": 585
+  },
+  {
+   "name": "R4_pBr: every pair's mode IDs exist in mode_index.csv",
+   "passed": true,
+   "n_missing": 0
+  },
+  {
+   "name": "R4_pBr: mode frequencies finite and positive (imaginary/acoustic excluded)",
+   "passed": true
+  },
+  {
+   "name": "modes/R4_pBr/selected_modes_dense_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 57,
+   "max_norm_dev": 1.5543122344752192e-15
+  },
+  {
+   "name": "modes/R4_pBr/selected_modes_dense_main.json: structure = deposited R4_pBr.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0658141036401503e-14,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R4_pBr/selected_modes_gamma_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 64,
+   "max_norm_dev": 1.3322676295501878e-15
+  },
+  {
+   "name": "modes/R4_pBr/selected_modes_gamma_main.json: structure = deposited R4_pBr.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0658141036401503e-14,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R4_pBr/selected_modes_gamma_validator_cut800.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 64,
+   "max_norm_dev": 1.3322676295501878e-15
+  },
+  {
+   "name": "modes/R4_pBr/selected_modes_gamma_validator_cut800.json: structure = deposited R4_pBr.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 1.0658141036401503e-14,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R4_pBr/cluster_vectors_dense_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R4_pBr_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 5.276151959776598e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.976019596369952e-13,
+   "max_translation_component": 5.5077470362263625e-17,
+   "n_modes": 1652
+  },
+  {
+   "name": "modes/R4_pBr/cluster_vectors_gamma_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R4_pBr_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 5.276151959776598e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.976019596369952e-13,
+   "max_translation_component": 1.5612511283791264e-16,
+   "n_modes": 205
+  },
+  {
+   "name": "modes/R4_pBr/cluster_vectors_gamma_validator_cut800.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R4_pBr_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 5.276151959776598e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.976019596369952e-13,
+   "max_translation_component": 1.5612511283791264e-16,
+   "n_modes": 289
+  },
+  {
+   "name": "R5_pI: every pair's mode IDs exist in mode_index.csv",
+   "passed": true,
+   "n_missing": 0
+  },
+  {
+   "name": "R5_pI: mode frequencies finite and positive (imaginary/acoustic excluded)",
+   "passed": true
+  },
+  {
+   "name": "modes/R5_pI/selected_modes_dense_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 78,
+   "max_norm_dev": 1.5543122344752192e-15
+  },
+  {
+   "name": "modes/R5_pI/selected_modes_dense_main.json: structure = deposited R5_pI.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 8.881784197001252e-15,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R5_pI/selected_modes_gamma_main.json: eigenvectors (n_atoms x 3, finite, unit norm, ID in mode_index)",
+   "passed": true,
+   "n_modes": 49,
+   "max_norm_dev": 1.887379141862766e-15
+  },
+  {
+   "name": "modes/R5_pI/selected_modes_gamma_main.json: structure = deposited R5_pI.extxyz (same order, symbols and Cartesian frame; positions equal after the per-atom integer lattice shift)",
+   "passed": true,
+   "max_abs_dev_angstrom": 8.881784197001252e-15,
+   "n_atoms_shifted": 6
+  },
+  {
+   "name": "modes/R5_pI/cluster_vectors_dense_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R5_pI_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.575241518978146e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.996003610813204e-13,
+   "max_translation_component": 5.0306980803327406e-17,
+   "n_modes": 1237
+  },
+  {
+   "name": "modes/R5_pI/cluster_vectors_gamma_main.json: cluster->cell mapping + frame transform reproduce the cluster; cluster = deposited R5_pI_anion_embedded_cluster.xyz; vectors finite with rigid translations removed",
+   "passed": true,
+   "max_mapping_dev_angstrom": 4.575241518978146e-09,
+   "max_dev_vs_deposited_cluster_angstrom": 4.996003610813204e-13,
+   "max_translation_component": 9.71445146547012e-17,
+   "n_modes": 101
+  },
+  {
+   "name": "mode_index: (mode_id, sampling, coupling_set) unique",
+   "passed": true,
+   "duplicates": 0
+  },
+  {
+   "name": "SEED/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 3.410605131648481e-13,
+   "max_abs_dV_cm1": 2355.696341776498
+  },
+  {
+   "name": "SEED|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.18302736918874e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "SEED|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.5374608111017968e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "SEED|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.5167218915258067e-16,
+   "rel_total_diff": 4.440892098500626e-16
+  },
+  {
+   "name": "SEED|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.4772418267157244e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "SEED|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.3103471004685685e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "SEED|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.024671247825508e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "SEED|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.7986008162890553e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "SEED|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.4843294614558237e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "SEED/dense: enumerated modes identical to t1_recompute.cluster_modes",
+   "passed": true,
+   "n_modes": 1552
+  },
+  {
+   "name": "SEED|dense|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.716415990981672e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R3_F/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 4.547473508864641e-13,
+   "max_abs_dV_cm1": 2787.271927635418
+  },
+  {
+   "name": "R3_F|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.8605183917469032e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R3_F|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.2711894708125914e-16,
+   "rel_total_diff": 1.1102230246251565e-16
+  },
+  {
+   "name": "R3_F|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.0387496747553628e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R3_F|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 6.270718579229566e-17,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R3_F|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.144425359016428e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R3_F|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.6215829646691985e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R3_F|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.4032185842003983e-16,
+   "rel_total_diff": 1.1102230246251565e-16
+  },
+  {
+   "name": "R3_F|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.0732828461953575e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R3_F/dense: enumerated modes identical to t1_recompute.cluster_modes",
+   "passed": true,
+   "n_modes": 1816
+  },
+  {
+   "name": "R3_F|dense|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.7348122802433922e-16,
+   "rel_total_diff": 1.1102230246251565e-16
+  },
+  {
+   "name": "R4_pCl/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 6.821210263296962e-13,
+   "max_abs_dV_cm1": 1935.905682291619
+  },
+  {
+   "name": "R4_pCl|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.8737028519238446e-16,
+   "rel_total_diff": 1.1102230246251565e-16
+  },
+  {
+   "name": "R4_pCl|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.1005655474596626e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.727214446708413e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.2045728466978826e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.7174225140673e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.2213900249882655e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pCl|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.3974527050540542e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pCl|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.9090171254510373e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pCl/dense: enumerated modes identical to t1_recompute.cluster_modes",
+   "passed": true,
+   "n_modes": 3343
+  },
+  {
+   "name": "R4_pCl|dense|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.0710362484540776e-16,
+   "rel_total_diff": 4.440892098500626e-16
+  },
+  {
+   "name": "R4_pCl/gamma/validator_cut800: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 4.547473508864641e-13,
+   "max_abs_dV_cm1": 1936.907803234964
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.876168972779065e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.1023680165897882e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.593044709983268e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.411212818089719e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.7188961068516025e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.2128516902853093e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.784162684334755e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pCl|gamma|validator_cut800|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.9049982148962468e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 6.821210263296962e-13,
+   "max_abs_dV_cm1": 3644.1762826694385
+  },
+  {
+   "name": "R4_pBr|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.66395949523625e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pBr|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.1400610036205838e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.007182208052857e-16,
+   "rel_total_diff": 3.3306690738754696e-16
+  },
+  {
+   "name": "R4_pBr|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.7605778927220647e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.1848627515541926e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.62301936241577e-17,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.1966864239509065e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.2110163021786917e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pBr/dense: enumerated modes identical to t1_recompute.cluster_modes",
+   "passed": true,
+   "n_modes": 1652
+  },
+  {
+   "name": "R4_pBr|dense|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.555749422009197e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr/gamma/validator_cut800: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 6.821210263296962e-13,
+   "max_abs_dV_cm1": 3630.151799150461
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.66385207873115e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.279974981816697e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.509116490961663e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 4.41762076008516e-17,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.7411161698299152e-17,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.1061281894629223e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.0027121961713173e-17,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R4_pBr|gamma|validator_cut800|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.2228185765838867e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R5_pI/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+   "passed": true,
+   "max_abs_diff_cm1": 3.694822225952521e-13,
+   "max_abs_dV_cm1": 2565.364902135485
+  },
+  {
+   "name": "R5_pI|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.8426821610673646e-16,
+   "rel_total_diff": 1.1102230246251565e-16
+  },
+  {
+   "name": "R5_pI|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 1.0235380746738183e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R5_pI|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.8530337037704633e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R5_pI|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.450365882936958e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R5_pI|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.0463067137420628e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R5_pI|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.547120438617627e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R5_pI|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 3.491418769675504e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "R5_pI|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.0787271804439924e-16,
+   "rel_total_diff": 2.220446049250313e-16
+  },
+  {
+   "name": "R5_pI/dense: enumerated modes identical to t1_recompute.cluster_modes",
+   "passed": true,
+   "n_modes": 1237
+  },
+  {
+   "name": "R5_pI|dense|main|s5: pair matrix vs deposited gamma2_powder",
+   "passed": true,
+   "max_rel_pair_diff": 2.2058120936584848e-16,
+   "rel_total_diff": 0.0
+  },
+  {
+   "name": "cross-salt correspondence exported only from validator receipts (no frequency-only matching)",
+   "passed": true,
+   "salts": [
+    "R3_F",
+    "R4_pCl",
+    "R4_pBr",
+    "R5_pI"
+   ]
+  },
+  {
+   "name": "orbitals/R3_F/spin_root0.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R3_F/lf1_mo114.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R3_F/lf2_mo115.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R3_F/lf3_mo116.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R3_F/lf4_mo117.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R3_F/lf5_mo118.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pBr/spin_root0.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pBr/lf1_mo114.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pBr/lf2_mo115.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pBr/lf3_mo116.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pBr/lf4_mo117.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pBr/lf5_mo118.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pCl/spin_root0.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pCl/lf1_mo114.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pCl/lf2_mo115.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pCl/lf3_mo116.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pCl/lf4_mo117.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R4_pCl/lf5_mo118.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R5_pI/spin_root0.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R5_pI/lf1_mo114.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R5_pI/lf2_mo115.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R5_pI/lf3_mo116.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R5_pI/lf4_mo117.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/R5_pI/lf5_mo118.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/SEED/spin_root0.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/SEED/lf1_mo114.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/SEED/lf2_mo115.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/SEED/lf3_mo116.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/SEED/lf4_mo117.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "orbitals/SEED/lf5_mo118.cube: sha256 matches file",
+   "passed": true
+  },
+  {
+   "name": "cubes: |LF orbital 1|^2 equals the root-0 spin density on the grid (ground-state orbital assignment from data)",
+   "passed": true,
+   "per_salt": [
+    {
+     "salt": "R3_F",
+     "spin_integral": 1.0146946559495564,
+     "lf_norms": [
+      1.0146946334334797,
+      1.000319944813494,
+      0.9947920379678004,
+      0.9940933942481851,
+      0.9961514845635406
+     ],
+     "lf1_sq_vs_spin_max_abs": 7.894759999904633e-07,
+     "lf_slot_dev_cm1": 0.034511725749325706,
+     "same_input_as_judged": true
+    },
+    {
+     "salt": "R4_pBr",
+     "spin_integral": 1.0204063103980316,
+     "lf_norms": [
+      1.0204063499021385,
+      0.97927622302955,
+      1.0021477681348236,
+      1.0068880675967127,
+      0.9953028915295713
+     ],
+     "lf1_sq_vs_spin_max_abs": 7.893590000529471e-07,
+     "lf_slot_dev_cm1": 0.04519801190690487,
+     "same_input_as_judged": true
+    },
+    {
+     "salt": "R4_pCl",
+     "spin_integral": 1.0073885112219414,
+     "lf_norms": [
+      1.0073887393836993,
+      0.9942814849207894,
+      0.9977415308456353,
+      0.9990462544182231,
+      1.0032932311122233
+     ],
+     "lf1_sq_vs_spin_max_abs": 8.533209999994629e-07,
+     "lf_slot_dev_cm1": 0.04843887544848258,
+     "same_input_as_judged": true
+    },
+    {
+     "salt": "R5_pI",
+     "spin_integral": 1.0098989319339253,
+     "lf_norms": [
+      1.0098991456164605,
+      1.0059618858862232,
+      0.991181235163568,
+      0.9949723128520231,
+      0.9986780516004236
+     ],
+     "lf1_sq_vs_spin_max_abs": 7.818239999846099e-07,
+     "lf_slot_dev_cm1": 0.04907465706492076,
+     "same_input_as_judged": true
+    },
+    {
+     "salt": "SEED",
+     "spin_integral": 1.0454484410474891,
+     "lf_norms": [
+      1.0454485768165909,
+      1.0128869606272755,
+      0.9517630851410456,
+      1.0129242516617365,
+      0.9868550868446583
+     ],
+     "lf1_sq_vs_spin_max_abs": 9.043840000222403e-07,
+     "lf_slot_dev_cm1": 0.04382293138769455,
+     "same_input_as_judged": true
+    }
+   ],
+   "note": "grid integrals deviate from 1 by <= 5% because of the 80-point quadrature near the V nucleus; values are the orca_plot grid, not renormalised"
+  },
+  {
+   "name": "cubes: wavefunction input byte-identical to the judged reference input (geometry, basis, embedding)",
+   "passed": true
+  },
+  {
+   "name": "packings: candidate_id unique",
+   "passed": true,
+   "n": 6600
+  },
+  {
+   "name": "packings: UMA delta E per formula unit (from relaxations.csv) vs the funnel's reported uma_rel_kj_mol_per_fu of shortlisted packings",
+   "passed": true,
+   "n": 64,
+   "max_abs_dev_kJ_mol_per_fu": 0.000496028303663465,
+   "tolerance": "5e-3 kJ/mol/FU (funnel values rounded to 3 decimals)"
+  },
+  {
+   "name": "packings: structure files exist and hashes match",
+   "passed": true,
+   "n": 346
+  }
+ ],
+ "reconciliations": [
+  {
+   "name": "packings: candidate-level records vs the deposited/paper count (6,798 = 3,498 loop + 3,300 screen)",
+   "status": "mismatch",
+   "on_disk_loop": 3300,
+   "on_disk_screen": 3300,
+   "on_disk_total": 6600,
+   "reported_total": 6798,
+   "reported_loop": 3498,
+   "reported_screen": 3300,
+   "note": "Screen count matches (11 x 300). The loop count on disk is 11 funnels x 300 = 3,300, not 3,498; no record of the extra 198 was found. R6_4CCH and R6_mBr funnels are byte-identical copies of screen funnels S_4CCH and S_3Br and are counted once."
+  }
+ ],
+ "summary": {
+  "n_checks": 249,
+  "n_failed": 0,
+  "failed": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "salt": "R1_DMID_m2",
+ "files": {
+  "couplings_dense": {
+   "file": "couplings_dense.json",
+   "original": "calculations/orca_R1_DMID_m2/gamma2/sweep/excited_state_couplings.json",
+   "sha256": "c8b33f6a43efb4899e25c36c198397155ed52809a12a9357f3761ec4135916b3"
+  },
+  "displacement_manifest_dense": {
+   "file": "displacement_manifest_dense.json",
+   "original": "calculations/orca_R1_DMID_m2/gamma2/excited_state_displacements_manifest.json",
+   "sha256": "56f16c4136e7e5886965d3605ad0d7ff7ada36940a4b963373d82fc2aded73da"
+  },
+  "phonopy_params": {
+   "file": "phonopy_params.yaml",
+   "original": "calculations/periodic_dft_R1_DMID/m2/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "576db49deb789cb8e9b624cdd9b0ee9bfad1bf7242510ece793be6da1fa8aaf8"
+  },
+  "orca_embedding.pc": {
+   "file": "orca/embedding.pc",
+   "original": "calculations/orca_R1_DMID_m2/gamma2/orca/embedding.pc",
+   "sha256": "30466068fcc6eb63ff16546ffc63edee50aa5529449fc4d6269a74f9ed1b9b65"
+  },
+  "orca_start_orbitals.inp": {
+   "file": "orca/start_orbitals.inp",
+   "original": "calculations/orca_R1_DMID_m2/gamma2/orca/start_orbitals.inp",
+   "sha256": "ac16fb189f027e520cdb37eea7ca768c614d887bda5bcca8036f5198b73f7e63"
+  },
+  "orca_reference.inp": {
+   "file": "orca/reference.inp",
+   "original": "calculations/orca_R1_DMID_m2/gamma2/orca/reference.inp",
+   "sha256": "51d0d0467db266f58ad60289e082d939cead70a69572b7782b22e20658b98d81"
+  },
+  "orca_sweep_template.inp": {
+   "file": "orca/sweep_template.inp",
+   "original": "calculations/orca_R1_DMID_m2/gamma2/orca/sweep_template.inp",
+   "sha256": "719b7ea992dda427d3e36f72569f03c75356f64e2b635b49d55a5f0ce92e5b2a"
+  }
+ },
+ "validator_receipt": null
+}

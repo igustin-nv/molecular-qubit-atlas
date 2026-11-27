@@ -1,0 +1,98 @@
+{
+ "artifacts": [
+  {
+   "path": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings.json",
+   "sha256": "54787d7d2cac9b2a8c2148ddb99fa8fed1616877c40e548a0825592c1d1761db"
+  },
+  {
+   "path": "gamma2/VOdmit2_ewald/excited_state_displacements_manifest.json",
+   "sha256": "32ec207a64dfc7b95be1f2428f92743143463a322afb51c31d0f94295344b46e"
+  },
+  {
+   "path": "calculations/periodic_dft_VOdmit2/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "ff0379d8d888b4d5955c51eaf490eabace235ec9940f93650a3630100c5f4620"
+  },
+  {
+   "path": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings_step2.json",
+   "sha256": "f3925940b4637b99593b945bcf87d37502949c552aeff302b41589871be6a3ae"
+  },
+  {
+   "path": "calculations/orca_seed_rep2/sweep/excited_state_couplings.json",
+   "sha256": "1f0af288ba7abb302c075b680c0d2e187d5a4f078d637df5a04ee95a2729a22f"
+  },
+  {
+   "path": "gamma2/VOdmit2_ewald/sweep/excited_state_relaxation_VOdmit2_ewald_central_s10_0.345T.json",
+   "sha256": "a8dcf88f9c0bd215fa6bd04bce44173158c6ffb0c40e3eeeb0265163cfdb5a25"
+  }
+ ],
+ "candidate": "SEED",
+ "details": {
+  "band_s": {
+   "10": [
+    1.7444228796607285e-06,
+    1.7578235394847346e-06
+   ],
+   "20": [
+    1.790166831956353e-06,
+    1.7995403757752375e-06
+   ],
+   "5": [
+    1.9916221293213874e-06,
+    2.0037204891846524e-06
+   ]
+  },
+  "c2_manifest": "gamma2/VOdmit2_ewald/t1_loop_c2/t1_loop_check_manifest.json",
+  "c3_manifest": "gamma2/VOdmit2_ewald/t1_loop_c3/t1_loop_check_manifest.json",
+  "candidate": "SEED",
+  "coupling_sets": [
+   "main",
+   "replicate1",
+   "step2"
+  ],
+  "files": {
+   "couplings": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings.json",
+   "manifest": "gamma2/VOdmit2_ewald/excited_state_displacements_manifest.json",
+   "phonopy_params": "calculations/periodic_dft_VOdmit2/phonons_1x1x1/phonopy_params.yaml",
+   "replicate1": "calculations/orca_seed_rep2/sweep/excited_state_couplings.json",
+   "step2": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings_step2.json",
+   "t1": "gamma2/VOdmit2_ewald/sweep/excited_state_relaxation_VOdmit2_ewald_central_s10_0.345T.json"
+  },
+  "kind": "seed",
+  "snapshot": "snap-12ad61a2efeb473a",
+  "spec": {
+   "couplings": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings.json",
+   "manifest": "gamma2/VOdmit2_ewald/excited_state_displacements_manifest.json",
+   "phonon_dir": "calculations/periodic_dft_VOdmit2/phonons_1x1x1",
+   "replicates": [
+    "calculations/orca_seed_rep2/sweep/excited_state_couplings.json"
+   ],
+   "t1": "gamma2/VOdmit2_ewald/sweep/excited_state_relaxation_VOdmit2_ewald_central_s10_0.345T.json"
+  },
+  "t1_s": {
+   "10": 1.757688794307013e-06,
+   "20": 1.7993982617606458e-06,
+   "5": 2.0035510157789222e-06
+  },
+  "top_modes": [
+   157,
+   156,
+   155
+  ]
+ },
+ "gate": "loop_incumbent",
+ "id": "rcpt-72d672d9683b",
+ "kind": "validator_receipt",
+ "sig": "18ede1a44e44e181333801dfd7d03e889ecc2daffbebfba9dba6ae1639185a03",
+ "summary": "seed SEED snap-12ad61a2efeb473a: T1(300 K) 1.758e-06 s (sigma 10), band {'5': [1.992e-06, 2.004e-06], '10': [1.744e-06, 1.758e-06], '20': [1.79e-06, 1.8e-06]}",
+ "ts": "2026-10-17T01:09:13+00:00",
+ "v": 1,
+ "validator": "t1_loop_judge",
+ "values": [
+  {
+   "kind": "T1_300K_s",
+   "tol": 0.0,
+   "value": 1.757688794307013e-06
+  }
+ ],
+ "verdict": "pass"
+}

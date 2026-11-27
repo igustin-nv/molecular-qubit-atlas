@@ -1,0 +1,92 @@
+{
+ "source": "campaign ledger campaign_state.json (session t1loop_VOdmit2), exported 2026-11-21 without modification",
+ "hypotheses": {
+  "H_R5_pCl2": {
+   "family": "dithiolene-fold-preserving-cation",
+   "statement": "Two para-Cl aryls per phosphonium maintain flatter dmit and higher third dd, avoiding the folding relaxation channel.",
+   "status": "active",
+   "move": "substituent",
+   "structure_source": "clari",
+   "parent_snapshot": "snap-12ad61a2efeb473a",
+   "designed_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "candidates": [
+    "R5_pCl2"
+   ],
+   "differs_from": "User-approved multi-Cl extent; tests pre-registered fold/gap mechanism rather than arbitrary para substitution.",
+   "assumptions": "Cation substitution can preserve rather than disrupt both ligand planes; high dd3 alone is not proven sufficient for long T1.",
+   "falsifying_calculation": "Protocol P stage2 reference fold/gap screen then Gamma_II; cost from later dry runs, not yet estimated.",
+   "sota_margin": "Prediction only: sigma10/20 T1 not below SEED; no >=1.2 hit promised.",
+   "scores": {
+    "novelty": 2,
+    "testability": 3,
+    "sota_potential": 2
+   },
+   "prediction": "See hypotheses/round5_hypotheses.md: fold<=20deg,dd3>=23700; T1/SEED>=1 at sigma10/20; judge acceptance separate."
+  },
+  "H_R5_pCl4": {
+   "family": "dithiolene-fold-preserving-cation",
+   "statement": "Four para-Cl aryls per phosphonium test whether stronger steric contact coverage preserves flat dmit/high third dd without harmful folding.",
+   "status": "active",
+   "move": "substituent",
+   "structure_source": "clari",
+   "parent_snapshot": "snap-12ad61a2efeb473a",
+   "designed_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "candidates": [
+    "R5_pCl4"
+   ],
+   "differs_from": "Dose variant of same causal hypothesis, not falsely claimed as a distinct mechanism; user specified multi-Cl exception.",
+   "assumptions": "More Cl contacts do not create new folding or dominant relaxation channels; packing cannot be assumed isostructural.",
+   "falsifying_calculation": "Same fixed Protocol P fold/gap reference then full Gamma_II if passes; dry-run costs pending.",
+   "sota_margin": "Prediction only: sigma10/20 T1 not below SEED; no >=1.2 hit promised.",
+   "scores": {
+    "novelty": 2,
+    "testability": 3,
+    "sota_potential": 2
+   },
+   "prediction": "See hypotheses/round5_hypotheses.md: fold<=20deg,dd3>=23700; T1/SEED>=1 at sigma10/20; judge acceptance separate."
+  },
+  "H_R5_pI": {
+   "family": "V-bound-S-halogen-contact-fold-control",
+   "statement": "Para-I induces V-bound-S-directed contact or dmit folding, lowering the third dd and worsening broad-width T1.",
+   "status": "active",
+   "move": "substituent",
+   "structure_source": "clari",
+   "parent_snapshot": "snap-12ad61a2efeb473a",
+   "designed_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "candidates": [
+    "R5_pI"
+   ],
+   "differs_from": "Iodine analogue is a deliberate predicted-failure control, not a pre-screened hit.",
+   "assumptions": "Iodine can orient a sigma-hole toward V-bound S in a carried packing; this contact need not occur; no explicit external heavy-atom SOC included.",
+   "falsifying_calculation": "Protocol P references and Gamma_II even if screen fails; judge sigma20 ratio>=1 refutes loss. Costs pending dry-run.",
+   "sota_margin": "Predicted-failure control: sigma20 ratio below SEED; contrary result falsifies prediction.",
+   "scores": {
+    "novelty": 2,
+    "testability": 3,
+    "sota_potential": 1
+   },
+   "prediction": "Fold>=25deg OR V-bound-S contact; judge sigma20 T1/SEED<1. Full pipeline mandatory."
+  }
+ },
+ "facts": {
+  "user_decision_round5": "USER DECISION 2026-11-06 (relayed by the coordinator): continue with a CHEMICAL RATIONALE (the dithiolene fold rule, coordinator_fold_rule). Execute ROUND 5 from SEED (parent stays SEED): R5_pCl2 = bis[(4-chlorophenyl)2diphenylphosphonium][VO(dmit)2] (Cl on two aryls per cation), R5_pCl4 = bis[tetrakis(4-chlorophenyl)phosphonium][VO(dmit)2] (Cl on all four aryls), R5_pI = bis[(4-iodophenyl)triphenylphosphonium][VO(dmit)2] (predicted-failure CONTROL: sigma-hole halogen bond to a V-bound S like R4_pBr). The user explicitly approved the multi-Cl cations as a deliberate departure from loop_moves item 3 ('one peripheral substituent') for this round; record move='substituent' and note the departure. The 6-rejection / judge stop flag stays overridden (user_decision_objective_and_extension).",
+  "round5_diagnosis": "Test whether cation contacts preserve flat dithiolene ligands and a high third d-d level rather than inducing V-bound-S-directed folding that opens relaxation channels; coordinator's six-cluster association is motivation, not established causality.",
+  "coordinator_round5_gates_20261111": "COORDINATOR 2026-11-11T16:40Z: (1) R5_pI cand01 (Z=4) stage-1 frame is +23.8 kJ/mol/FU above the converged cand02 (Z=1, -555.659011 Eh) -> EXCLUDED by the 3 kJ/mol gate; its job 543924 CANCELLED (deliberate, not a failure). R5_pI representative = cand02 (Z=1, 108 atoms, stage 2 converged, folds 6.5/39.6 deg). As the CONTROL it runs the FULL pipeline regardless of the fold gate: phonons NOW (9 A supercell rule, np 48, 175G, cpunodes,cpunodes_nia), imaginary-mode rule, phonopy-frame cluster, gated sweep, judge. (2) R5_pCl2: cand00 (Z=1, converged) max fold 38.4 deg; cand01 (Z=4) latest frame +1.5 kJ/mol/FU above with folds 38-41 deg -> the fold gate fails WHICHEVER packing is lowest; cand01 job 543923 CANCELLED (deliberate). R5_pCl2 = fold-gate rejected (record like R5_pCl4; an optional NEVPT2 reference on cand00 for the record is fine), no phonons.",
+  "coordinator_fold_rule_prospective_1": "COORDINATOR 2026-11-12: first PROSPECTIVE test of the fold rule: R5_pI (control, largest fold 39.6 deg) was predicted to fall in the folded group at sigma 20 (<=0.83x). Judge rcpt-f0670a4fa30c: 1.4628/0.9896/0.8086 -> sigma20 0.81, as predicted (13 crystals now: flat <=16 deg -> 0.93-1.09; fold >=30 deg -> 0.48-0.83). Round 5 closes with R5_pCl2/R5_pCl4 gate-rejected and R5_pI rejected; round 6 (R6_mBr phonons running, R6_4CCH stage 1) continues."
+ }
+}

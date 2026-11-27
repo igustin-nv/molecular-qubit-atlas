@@ -1,0 +1,24 @@
+{
+ "nevpt2_transition_energies_cm1": [
+  22345.4,
+  22423.4,
+  23226.8,
+  34953.0
+ ],
+ "gap_gate": {
+  "threshold_cm1": 23700.0,
+  "value_cm1": 23226.8,
+  "verdict": "FAIL"
+ },
+ "fold_gate": {
+  "folds_deg": [
+   29.9,
+   13.52
+  ],
+  "max_deg": 29.9,
+  "threshold_deg": 20.0,
+  "verdict": "FAIL",
+  "file": "analysis/R5_pCl4_fold_gate/fold_angles.json"
+ },
+ "overall_prephonon_gate": "FAIL (fold and gap); not a judge T1 rejection"
+}

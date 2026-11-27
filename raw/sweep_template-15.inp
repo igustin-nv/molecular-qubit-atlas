@@ -1,0 +1,48 @@
+# Gamma_II sweep protocol (nevpt2 members): the reference's CASSCF/SC-NEVPT2 + SOC + AILFT without the guess (members MORead reference.gbw)
+! def2-SVP RIJK RI-SOMF(1X) VeryTightSCF
+%basis
+  NewGTO V "def2-TZVP" end
+  NewGTO O "def2-TZVP" end
+  NewGTO S "def2-TZVP" end
+  AuxJ  "def2/J"
+  AuxJK "def2/JK"
+  AuxC  "def2-TZVP/C"
+end
+%pointcharges "embedding.pc"
+%pal nprocs 8 end
+%maxcore 3500
+%casscf
+  nel 1
+  norb 5
+  mult 2
+  nroots 5
+  actorbs dorbs
+  etol 1e-10
+  gtol 5e-5
+  maxiter 60
+  ptmethod sc_nevpt2
+  rel
+    dosoc true
+    gtensor true
+  end
+end
+* xyz -2 2
+V        0.0000000000      0.0000000000      0.0000000000
+C        2.6454067951      1.6542924037     -0.8735330757
+C       -2.6454068024     -1.6542923983     -0.8735330643
+C       -1.6666503014     -2.6172624932     -0.9643275427
+C        1.6666502924      2.6172624985     -0.9643275470
+C       -3.9426578910     -3.8922915240     -1.4128400135
+C        3.9426578756      3.8922915392     -1.4128400232
+S        2.3098120779     -0.0313795463     -0.6049358004
+S       -2.3098120895      0.0313795460     -0.6049357977
+S        4.2813482104      2.2059409729     -1.1429413879
+S       -4.2813482133     -2.2059409633     -1.1429413695
+S        0.0306977478     -2.2596260334     -0.7898702009
+S       -0.0306977571      2.2596260454     -0.7898701978
+S       -2.2379427283     -4.2367440174     -1.3185094492
+S        2.2379427240      4.2367440183     -1.3185094550
+S       -5.1230565346     -5.0355497258     -1.7150151284
+S        5.1230565288      5.0355497392     -1.7150151366
+O        0.0000000000     -0.0000000000      1.6206235538
+*

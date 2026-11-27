@@ -1,0 +1,657 @@
+{
+ "salt_id": "R4_pBr",
+ "exporter_version": "1.0.0",
+ "method": {
+  "reference": "SA-CASSCF(1,5) over 5 doublet roots (equal weights) / SC-NEVPT2 / AILFT (actorbs dorbs) / SOC by RI-SOMF(1X) with QDPT; def2-TZVP on V,O,S, def2-SVP elsewhere; Ewald-fitted point-charge embedding (orca/embedding.pc); ORCA 6.0.1",
+  "geometry": "the embedded [VO(L)2]2- cluster of the deposited <salt>_anion_embedded_cluster.xyz / displacement manifest, metal frame (V at origin, z = V=O axis); cube atom coordinates are in bohr in the same frame"
+ },
+ "source_folder": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference",
+ "source_files": {
+  "reference.gbw": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.gbw",
+   "sha256": "17b259bca90059fa96d892e4f0f0ed003da9541785057802913c8ed910f19775",
+   "bytes": 4110584
+  },
+  "reference.densities": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.densities",
+   "sha256": "b1f0f8a723d57db966b94e89a8b12543cccfa88bb07c499858eadab7afebac0c",
+   "bytes": 31460800
+  },
+  "reference.densitiesinfo": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.densitiesinfo",
+   "sha256": "706bd085f4229466aeddca96897b915fcc28c9cded63bc36aa3105b7bd741701",
+   "bytes": 9770
+  },
+  "reference.nevpt2.lft.gbw": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.nevpt2.lft.gbw",
+   "sha256": "441689a1a6d056e29706aa9bfb945891faf4206b1f18752b7d9d2f2c9da4139b",
+   "bytes": 4110584
+  },
+  "reference.casscf.lft.gbw": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.casscf.lft.gbw",
+   "sha256": "fe70ff69054a2edc2c36f6e91e942e0963165c4ac1b3a0bf640fc9007a3688d5",
+   "bytes": 4110584
+  },
+  "reference.out": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.out",
+   "sha256": "64d717dc658b5d6f2a47f7da36ae53a1b9c847a99b12f79b02a9e9a615cd8c73",
+   "bytes": 1199422
+  },
+  "reference.inp": {
+   "original": "calculations/orca_R4_pBr_cand02_gamma2/orca/reference/reference.inp",
+   "sha256": "ddf254a3a20d958146afdc09ede65fd04a238ac411994b7977cba7039224838f",
+   "bytes": 1900
+  }
+ },
+ "wavefunction_input_identical_to_judged_reference": true,
+ "judged_reference_input": "calculations/orca_R4_pBr_cand02_gamma2_cut800/orca/reference.inp",
+ "lf_slot_check_max_dev_cm1": 0.04519801190690487,
+ "ailft_nevpt2": [
+  {
+   "lf_orbital": 1,
+   "energy_cm1": 0.0,
+   "d_coefficients": {
+    "dz2": 0.000798,
+    "dxz": -0.009678,
+    "dyz": 0.006203,
+    "dx2-y2": -0.002771,
+    "dxy": 0.99993
+   }
+  },
+  {
+   "lf_orbital": 2,
+   "energy_cm1": 21416.8,
+   "d_coefficients": {
+    "dz2": -0.027729,
+    "dxz": 0.083326,
+    "dyz": 0.249152,
+    "dx2-y2": -0.964469,
+    "dxy": -0.003389
+   }
+  },
+  {
+   "lf_orbital": 3,
+   "energy_cm1": 22557.7,
+   "d_coefficients": {
+    "dz2": -0.006514,
+    "dxz": -0.856989,
+    "dyz": -0.476179,
+    "dx2-y2": -0.196844,
+    "dxy": -0.005881
+   }
+  },
+  {
+   "lf_orbital": 4,
+   "energy_cm1": 23110.8,
+   "d_coefficients": {
+    "dz2": 0.010617,
+    "dxz": -0.508458,
+    "dyz": 0.843275,
+    "dx2-y2": 0.173644,
+    "dxy": -0.009679
+   }
+  },
+  {
+   "lf_orbital": 5,
+   "energy_cm1": 33683.2,
+   "d_coefficients": {
+    "dz2": -0.999538,
+    "dxz": -0.002135,
+    "dyz": 0.005154,
+    "dx2-y2": 0.029882,
+    "dxy": 0.000828
+   }
+  }
+ ],
+ "ailft_casscf": [
+  {
+   "lf_orbital": 1,
+   "energy_cm1": 0.0,
+   "d_coefficients": {
+    "dz2": 0.000798,
+    "dxz": -0.009678,
+    "dyz": 0.006203,
+    "dx2-y2": -0.002771,
+    "dxy": 0.99993
+   }
+  },
+  {
+   "lf_orbital": 2,
+   "energy_cm1": 15650.2,
+   "d_coefficients": {
+    "dz2": -0.027729,
+    "dxz": 0.083326,
+    "dyz": 0.249152,
+    "dx2-y2": -0.964469,
+    "dxy": -0.003389
+   }
+  },
+  {
+   "lf_orbital": 3,
+   "energy_cm1": 16111.9,
+   "d_coefficients": {
+    "dz2": -0.006514,
+    "dxz": -0.856989,
+    "dyz": -0.476179,
+    "dx2-y2": -0.196844,
+    "dxy": -0.005881
+   }
+  },
+  {
+   "lf_orbital": 4,
+   "energy_cm1": 16539.2,
+   "d_coefficients": {
+    "dz2": 0.010617,
+    "dxz": -0.508458,
+    "dyz": 0.843275,
+    "dx2-y2": 0.173644,
+    "dxy": -0.009679
+   }
+  },
+  {
+   "lf_orbital": 5,
+   "energy_cm1": 28199.0,
+   "d_coefficients": {
+    "dz2": -0.999538,
+    "dxz": -0.002135,
+    "dyz": 0.005154,
+    "dx2-y2": 0.029882,
+    "dxy": 0.000828
+   }
+  }
+ ],
+ "cubes": [
+  {
+   "kind": "spin_density_root0",
+   "quantity": "spin density rho_alpha - rho_beta (e / bohr^3)",
+   "sign": "physical sign; within CAS(1,5) with doubly occupied inactive orbitals it is non-negative up to grid/print noise (min on grid 0.000e+00)",
+   "state": "CASSCF root 0 (lowest doublet), state-specific density from the state-averaged SA-CASSCF(1,5) calculation (5 doublet roots, equal weights)",
+   "spin_orbit": "spin-free (no SOC); the SOC-mixed ground state is stored by ORCA only as an electron density (reference.root.0.cas.qdsoc.p / .pt.qdsoc.p), not as a spin density",
+   "orca_density_name": "reference.mult.2.root.0.casscf.r",
+   "grid_integral": 1.0204063103980316,
+   "suggested_isovalues": [
+    0.0652875,
+    0.0108895
+   ],
+   "isovalue_rule": "isovalues enclosing 50% and 80% of the integrated positive spin density on this grid",
+   "file": "orbitals/R4_pBr/spin_root0.cube",
+   "browser_file": "orbitals/R4_pBr/spin_root0_browser_stride2.cube",
+   "grid_points": [
+    80,
+    80,
+    80
+   ],
+   "grid_units": "bohr (cube convention: positive point counts)",
+   "origin_bohr": [
+    -16.615641,
+    -16.644609,
+    -10.745842
+   ],
+   "axis_vectors_bohr": [
+    [
+     0.422505,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.419518,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.263297
+    ]
+   ],
+   "browser_grid_points": [
+    40,
+    40,
+    40
+   ],
+   "value_precision": "5 significant digits as written by orca_plot",
+   "sha256": "de1b70a33a7c5ca98c65ab2c7dcedbeb5b0c6f07fbbcdbf287ef8b2e3babc219",
+   "browser_sha256": "260edee4670288eaa7b64161e5ba4d7b6a714617620ea080e95896f7002d6508"
+  },
+  {
+   "kind": "lf_orbital_1",
+   "quantity": "orbital amplitude (bohr^-3/2)",
+   "sign": "orbital phase is arbitrary (overall sign carries no meaning); show +/- lobes with the same |isovalue|",
+   "orbital_type": "AILFT ligand-field eigenorbital (active-space orbital rotated to diagonalise the fitted NEVPT2 ligand-field matrix); not a canonical, natural or SCF SOMO",
+   "lf_orbital_nevpt2_order": 1,
+   "mo_slot_0based": 114,
+   "nevpt2_lf_energy_cm1": 0.0,
+   "casscf_lf_orbital_same_vector": 1,
+   "casscf_lf_energy_cm1": 0.0,
+   "ideal_d_coefficients": {
+    "dz2": 0.000798,
+    "dxz": -0.009678,
+    "dyz": 0.006203,
+    "dx2-y2": -0.002771,
+    "dxy": 0.99993
+   },
+   "ideal_d_weights_sorted": [
+    [
+     "dxy",
+     0.9998600048999999
+    ],
+    [
+     "dxz",
+     9.366368400000002e-05
+    ],
+    [
+     "dyz",
+     3.8477209e-05
+    ],
+    [
+     "dx2-y2",
+     7.678441e-06
+    ],
+    [
+     "dz2",
+     6.36804e-07
+    ]
+   ],
+   "label_rule": "largest ideal-d weights from ORCA's AILFT eigenvector table (metal frame: z = V=O axis, x/y as in the AILFT d basis)",
+   "occupation_note": "CASSCF root 0 (ground doublet) maps onto LF root 0 with overlap 1.000; for d1 this is the single electron in LF orbital 1",
+   "sa_casscf_active_occupation": 0.2,
+   "grid_norm_integral": 1.0204063499021385,
+   "suggested_isovalues": [
+    0.255514,
+    0.104353
+   ],
+   "isovalue_rule": "|isovalue| enclosing 50% and 80% of the orbital's squared amplitude on this grid",
+   "check_lf1_squared_vs_spin_root0": {
+    "max_abs_diff": 7.893590000529471e-07,
+    "max_spin": 0.50405,
+    "integral_abs_diff": 2.048549138891949e-06
+   },
+   "file": "orbitals/R4_pBr/lf1_mo114.cube",
+   "browser_file": "orbitals/R4_pBr/lf1_mo114_browser_stride2.cube",
+   "grid_points": [
+    80,
+    80,
+    80
+   ],
+   "grid_units": "bohr (cube convention: positive point counts)",
+   "origin_bohr": [
+    -16.615641,
+    -16.644609,
+    -10.745842
+   ],
+   "axis_vectors_bohr": [
+    [
+     0.422505,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.419518,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.263297
+    ]
+   ],
+   "browser_grid_points": [
+    40,
+    40,
+    40
+   ],
+   "value_precision": "5 significant digits as written by orca_plot",
+   "sha256": "a432330311a4702c8e2dd0c5f49d39ff5f8cd39d4270dde6f9f704d0aec56da1",
+   "browser_sha256": "0ec7e5d467bcb1e556ba5ab2adc939ca535ab0853544c9e24fed238120727c5f"
+  },
+  {
+   "kind": "lf_orbital_2",
+   "quantity": "orbital amplitude (bohr^-3/2)",
+   "sign": "orbital phase is arbitrary (overall sign carries no meaning); show +/- lobes with the same |isovalue|",
+   "orbital_type": "AILFT ligand-field eigenorbital (active-space orbital rotated to diagonalise the fitted NEVPT2 ligand-field matrix); not a canonical, natural or SCF SOMO",
+   "lf_orbital_nevpt2_order": 2,
+   "mo_slot_0based": 115,
+   "nevpt2_lf_energy_cm1": 21416.8,
+   "casscf_lf_orbital_same_vector": 2,
+   "casscf_lf_energy_cm1": 15650.2,
+   "ideal_d_coefficients": {
+    "dz2": -0.027729,
+    "dxz": 0.083326,
+    "dyz": 0.249152,
+    "dx2-y2": -0.964469,
+    "dxy": -0.003389
+   },
+   "ideal_d_weights_sorted": [
+    [
+     "dx2-y2",
+     0.930200451961
+    ],
+    [
+     "dyz",
+     0.062076719104000005
+    ],
+    [
+     "dxz",
+     0.0069432222759999995
+    ],
+    [
+     "dz2",
+     0.000768897441
+    ],
+    [
+     "dxy",
+     1.1485321e-05
+    ]
+   ],
+   "label_rule": "largest ideal-d weights from ORCA's AILFT eigenvector table (metal frame: z = V=O axis, x/y as in the AILFT d basis)",
+   "occupation_note": "empty in CASSCF root 0; occupied in the excited doublet that AILFT maps to it",
+   "sa_casscf_active_occupation": 0.2,
+   "grid_norm_integral": 0.97927622302955,
+   "suggested_isovalues": [
+    0.229549,
+    0.04765
+   ],
+   "isovalue_rule": "|isovalue| enclosing 50% and 80% of the orbital's squared amplitude on this grid",
+   "file": "orbitals/R4_pBr/lf2_mo115.cube",
+   "browser_file": "orbitals/R4_pBr/lf2_mo115_browser_stride2.cube",
+   "grid_points": [
+    80,
+    80,
+    80
+   ],
+   "grid_units": "bohr (cube convention: positive point counts)",
+   "origin_bohr": [
+    -16.615641,
+    -16.644609,
+    -10.745842
+   ],
+   "axis_vectors_bohr": [
+    [
+     0.422505,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.419518,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.263297
+    ]
+   ],
+   "browser_grid_points": [
+    40,
+    40,
+    40
+   ],
+   "value_precision": "5 significant digits as written by orca_plot",
+   "sha256": "709580a42f7e8ea1a7318e82169132d7cf0ccbc54bbc86d6e62e44865791f053",
+   "browser_sha256": "cb009d98708a129a9920ef26654f952fa37efd59ecbee972f67426e9c8cd655c"
+  },
+  {
+   "kind": "lf_orbital_3",
+   "quantity": "orbital amplitude (bohr^-3/2)",
+   "sign": "orbital phase is arbitrary (overall sign carries no meaning); show +/- lobes with the same |isovalue|",
+   "orbital_type": "AILFT ligand-field eigenorbital (active-space orbital rotated to diagonalise the fitted NEVPT2 ligand-field matrix); not a canonical, natural or SCF SOMO",
+   "lf_orbital_nevpt2_order": 3,
+   "mo_slot_0based": 116,
+   "nevpt2_lf_energy_cm1": 22557.7,
+   "casscf_lf_orbital_same_vector": 3,
+   "casscf_lf_energy_cm1": 16111.9,
+   "ideal_d_coefficients": {
+    "dz2": -0.006514,
+    "dxz": -0.856989,
+    "dyz": -0.476179,
+    "dx2-y2": -0.196844,
+    "dxy": -0.005881
+   },
+   "ideal_d_weights_sorted": [
+    [
+     "dxz",
+     0.734430146121
+    ],
+    [
+     "dyz",
+     0.22674644004100003
+    ],
+    [
+     "dx2-y2",
+     0.038747560336
+    ],
+    [
+     "dz2",
+     4.2432196e-05
+    ],
+    [
+     "dxy",
+     3.4586161e-05
+    ]
+   ],
+   "label_rule": "largest ideal-d weights from ORCA's AILFT eigenvector table (metal frame: z = V=O axis, x/y as in the AILFT d basis)",
+   "occupation_note": "empty in CASSCF root 0; occupied in the excited doublet that AILFT maps to it",
+   "sa_casscf_active_occupation": 0.2,
+   "grid_norm_integral": 1.0021477681348236,
+   "suggested_isovalues": [
+    0.233324,
+    0.0862682
+   ],
+   "isovalue_rule": "|isovalue| enclosing 50% and 80% of the orbital's squared amplitude on this grid",
+   "file": "orbitals/R4_pBr/lf3_mo116.cube",
+   "browser_file": "orbitals/R4_pBr/lf3_mo116_browser_stride2.cube",
+   "grid_points": [
+    80,
+    80,
+    80
+   ],
+   "grid_units": "bohr (cube convention: positive point counts)",
+   "origin_bohr": [
+    -16.615641,
+    -16.644609,
+    -10.745842
+   ],
+   "axis_vectors_bohr": [
+    [
+     0.422505,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.419518,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.263297
+    ]
+   ],
+   "browser_grid_points": [
+    40,
+    40,
+    40
+   ],
+   "value_precision": "5 significant digits as written by orca_plot",
+   "sha256": "271a612aabdf1790726ec5d48dde1afc11755f0547575042a2f442703ed555bd",
+   "browser_sha256": "4e49fe87f6f5ad7a3a3bf3942e1b9ca240fcf0c76a8f8988bdf3ee8b9bfee4f1"
+  },
+  {
+   "kind": "lf_orbital_4",
+   "quantity": "orbital amplitude (bohr^-3/2)",
+   "sign": "orbital phase is arbitrary (overall sign carries no meaning); show +/- lobes with the same |isovalue|",
+   "orbital_type": "AILFT ligand-field eigenorbital (active-space orbital rotated to diagonalise the fitted NEVPT2 ligand-field matrix); not a canonical, natural or SCF SOMO",
+   "lf_orbital_nevpt2_order": 4,
+   "mo_slot_0based": 117,
+   "nevpt2_lf_energy_cm1": 23110.8,
+   "casscf_lf_orbital_same_vector": 4,
+   "casscf_lf_energy_cm1": 16539.2,
+   "ideal_d_coefficients": {
+    "dz2": 0.010617,
+    "dxz": -0.508458,
+    "dyz": 0.843275,
+    "dx2-y2": 0.173644,
+    "dxy": -0.009679
+   },
+   "ideal_d_weights_sorted": [
+    [
+     "dyz",
+     0.7111127256249999
+    ],
+    [
+     "dxz",
+     0.25852953776399995
+    ],
+    [
+     "dx2-y2",
+     0.030152238736
+    ],
+    [
+     "dz2",
+     0.00011272068899999999
+    ],
+    [
+     "dxy",
+     9.3683041e-05
+    ]
+   ],
+   "label_rule": "largest ideal-d weights from ORCA's AILFT eigenvector table (metal frame: z = V=O axis, x/y as in the AILFT d basis)",
+   "occupation_note": "empty in CASSCF root 0; occupied in the excited doublet that AILFT maps to it",
+   "sa_casscf_active_occupation": 0.2,
+   "grid_norm_integral": 1.0068880675967127,
+   "suggested_isovalues": [
+    0.234731,
+    0.0872244
+   ],
+   "isovalue_rule": "|isovalue| enclosing 50% and 80% of the orbital's squared amplitude on this grid",
+   "file": "orbitals/R4_pBr/lf4_mo117.cube",
+   "browser_file": "orbitals/R4_pBr/lf4_mo117_browser_stride2.cube",
+   "grid_points": [
+    80,
+    80,
+    80
+   ],
+   "grid_units": "bohr (cube convention: positive point counts)",
+   "origin_bohr": [
+    -16.615641,
+    -16.644609,
+    -10.745842
+   ],
+   "axis_vectors_bohr": [
+    [
+     0.422505,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.419518,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.263297
+    ]
+   ],
+   "browser_grid_points": [
+    40,
+    40,
+    40
+   ],
+   "value_precision": "5 significant digits as written by orca_plot",
+   "sha256": "bfcb6d099332e10815e112ccd359ff9f76820c873e1e8cb2baff68bc31eb6aea",
+   "browser_sha256": "f8ccac2d70b40b4a2d5fa4bd0d874a61f4804fbb9d24a720d0fcd9929c53ae71"
+  },
+  {
+   "kind": "lf_orbital_5",
+   "quantity": "orbital amplitude (bohr^-3/2)",
+   "sign": "orbital phase is arbitrary (overall sign carries no meaning); show +/- lobes with the same |isovalue|",
+   "orbital_type": "AILFT ligand-field eigenorbital (active-space orbital rotated to diagonalise the fitted NEVPT2 ligand-field matrix); not a canonical, natural or SCF SOMO",
+   "lf_orbital_nevpt2_order": 5,
+   "mo_slot_0based": 118,
+   "nevpt2_lf_energy_cm1": 33683.2,
+   "casscf_lf_orbital_same_vector": 5,
+   "casscf_lf_energy_cm1": 28199.0,
+   "ideal_d_coefficients": {
+    "dz2": -0.999538,
+    "dxz": -0.002135,
+    "dyz": 0.005154,
+    "dx2-y2": 0.029882,
+    "dxy": 0.000828
+   },
+   "ideal_d_weights_sorted": [
+    [
+     "dz2",
+     0.9990762134440001
+    ],
+    [
+     "dx2-y2",
+     0.0008929339239999999
+    ],
+    [
+     "dyz",
+     2.6563715999999998e-05
+    ],
+    [
+     "dxz",
+     4.558225000000001e-06
+    ],
+    [
+     "dxy",
+     6.855839999999999e-07
+    ]
+   ],
+   "label_rule": "largest ideal-d weights from ORCA's AILFT eigenvector table (metal frame: z = V=O axis, x/y as in the AILFT d basis)",
+   "occupation_note": "empty in CASSCF root 0; occupied in the excited doublet that AILFT maps to it",
+   "sa_casscf_active_occupation": 0.2,
+   "grid_norm_integral": 0.9953028915295713,
+   "suggested_isovalues": [
+    0.176657,
+    0.0526387
+   ],
+   "isovalue_rule": "|isovalue| enclosing 50% and 80% of the orbital's squared amplitude on this grid",
+   "file": "orbitals/R4_pBr/lf5_mo118.cube",
+   "browser_file": "orbitals/R4_pBr/lf5_mo118_browser_stride2.cube",
+   "grid_points": [
+    80,
+    80,
+    80
+   ],
+   "grid_units": "bohr (cube convention: positive point counts)",
+   "origin_bohr": [
+    -16.615641,
+    -16.644609,
+    -10.745842
+   ],
+   "axis_vectors_bohr": [
+    [
+     0.422505,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.419518,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.263297
+    ]
+   ],
+   "browser_grid_points": [
+    40,
+    40,
+    40
+   ],
+   "value_precision": "5 significant digits as written by orca_plot",
+   "sha256": "1404abe03234f63f7f1c95dab20e355b003546206e66a3a851f65af7f0cab291",
+   "browser_sha256": "6843758d8cff2c451af4e2e39f8eefe3f9f48634178b1ebb2bbb673fe169ace9"
+  }
+ ]
+}

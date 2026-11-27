@@ -1,0 +1,6 @@
+control	measurement_T_K	T1_computed	T1_measured	unit	log10_ratio_from_displayed_lifetimes	campaign_reported_log10_error_300K	measured_source	blind
+"VOPc in TiOPc"	40	0.61	0.22	"ms"	0.443	""	"doi:10.1021/jacs.5b13408"	"no"
+"VOPc in TiOPc"	100	14.1	20	"us"	-0.152	""	"doi:10.1021/jacs.5b13408"	"no"
+"VOPc in TiOPc"	300	0.84	1.1	"us"	-0.117	"-0.117"	"doi:10.1021/jacs.5b13408"	"no"
+"CuOEP in ZnOEP"				""		"+0.258 (18 points 30-300 K within 1.1-1.8x)"	"doi:10.1039/d3sc05774g"	"yes"
+"(PPh4)2[VO(dmit)2]"	293	1.76	3.37	"us"	-0.282	"-0.259"	"doi:10.1021/jacs.6b05574"	"yes"

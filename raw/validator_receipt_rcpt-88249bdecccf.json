@@ -1,0 +1,254 @@
+{
+ "artifacts": [
+  {
+   "path": "calculations/orca_R4_pCl_cand00_gamma2_cut800/sweep/excited_state_couplings.json",
+   "sha256": "4d6255fe5d90e8dc500dd9d9287cbacf0079a344edcf581cf359154db12b2e1c"
+  },
+  {
+   "path": "calculations/orca_R4_pCl_cand00_gamma2_cut800/excited_state_displacements_manifest.json",
+   "sha256": "c697f91c1ae6c713da0be2dd116010f19a5c86b81b2eaad7ab054881868ae5f7"
+  },
+  {
+   "path": "calculations/periodic_dft_R4_pCl/cand00_r2_uma0000_s000035/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "25569f5d052ee2505ffb03a00c9054e2df8434e1e0ea14c6ea54b44026ce4b0a"
+  },
+  {
+   "path": "calculations/orca_R4_pCl_cand00_gamma2_cut800/sweep/excited_state_relaxation_R4_pCl_cand00_cut800_0.345T.json",
+   "sha256": "a7a3d0e8f5a9022025f3c07c80c9689b53211ed63429b2a857e2de84159932f2"
+  }
+ ],
+ "candidate": "R4_pCl",
+ "details": {
+  "band_s": {
+   "10": [
+    2.029531790761113e-06,
+    2.029531790761113e-06
+   ],
+   "20": [
+    1.966414309124509e-06,
+    1.966414309124509e-06
+   ],
+   "5": [
+    1.7948256452045023e-06,
+    1.7948256452045023e-06
+   ]
+  },
+  "calculation_dirs": [
+   "calculations/periodic_dft_R4_pCl",
+   "calculations/orca_R4_pCl_cand00_gamma2",
+   "calculations/orca_R4_pCl_cand00_gamma2_cut800"
+  ],
+  "candidate": "R4_pCl",
+  "checks": {},
+  "coupling_sets": [
+   "main"
+  ],
+  "designed_modes": [
+   154,
+   155,
+   156,
+   157
+  ],
+  "family": {
+   "conserved": false,
+   "delta_rate_300K_s-1": {
+    "family": -83235.25925158776,
+    "total": -76204.4452954994,
+    "unmatched": 7030.813956088357
+   },
+   "equivalent_labelings": 2,
+   "gradient_fell": true,
+   "gradient_ratio": 0.9545,
+   "kabsch_rmsd_angstrom": 0.1465,
+   "local_coupling_fell": false,
+   "mechanism_claim": false,
+   "parent": {
+    "dE_dQ": 6745.010911515502,
+    "dE_dQ_over_sqrt_p": 10316.493899567293,
+    "dSOC_dQ": 60.39929884696337,
+    "dSOC_dQ_over_sqrt_p": 92.06233571316572,
+    "first_shell_participation": [
+     0.4612,
+     0.4603,
+     0.3977,
+     0.4008
+    ],
+    "frequencies_cm1": [
+     371.35,
+     371.49,
+     381.07,
+     382.25
+    ],
+    "gradient": 1704.0825372437096,
+    "gradient_over_sqrt_p": 2608.3074059903693,
+    "modes": [
+     154,
+     155,
+     156,
+     157
+    ],
+    "rate_300K_s-1": 155904.31553893845,
+    "rate_fraction": 0.274,
+    "rate_weighted_frequency_cm1": 377.43
+   },
+   "principal_cosines": [
+    0.9965,
+    0.9178,
+    0.7338,
+    0.5487
+   ],
+   "same_motion_outside_window": [
+    [
+     282,
+     277.3
+    ],
+    [
+     284,
+     278.1
+    ],
+    [
+     285,
+     278.3
+    ],
+    [
+     302,
+     316.2
+    ],
+    [
+     309,
+     326.8
+    ],
+    [
+     310,
+     327.0
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 1e-05
+   },
+   "subspace_dim": 4,
+   "variant": {
+    "dE_dQ": 4852.071143158661,
+    "dE_dQ_over_sqrt_p": 12902.633905077957,
+    "dSOC_dQ": 32.065253255137684,
+    "dSOC_dQ_over_sqrt_p": 84.36741683870893,
+    "first_shell_participation": [
+     0.0631,
+     0.0606,
+     0.0375,
+     0.322,
+     0.2955,
+     0.0081
+    ],
+    "frequencies_cm1": [
+     387.25,
+     387.53,
+     387.97,
+     388.12,
+     388.15,
+     388.38
+    ],
+    "gradient": 1626.5939281342157,
+    "gradient_over_sqrt_p": 4762.1214227507,
+    "modes": [
+     330,
+     331,
+     332,
+     333,
+     334,
+     335
+    ],
+    "rate_300K_s-1": 72669.05628735069,
+    "rate_fraction": 0.1475,
+    "rate_weighted_frequency_cm1": 387.99
+   },
+   "variant_shell_atoms": [
+    0,
+    13,
+    8,
+    12,
+    7,
+    17
+   ],
+   "window_cm1": [
+    361.4,
+    392.2
+   ]
+  },
+  "files": {
+   "couplings": "calculations/orca_R4_pCl_cand00_gamma2_cut800/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R4_pCl_cand00_gamma2_cut800/excited_state_displacements_manifest.json",
+   "phonopy_params": "calculations/periodic_dft_R4_pCl/cand00_r2_uma0000_s000035/phonons_1x1x1/phonopy_params.yaml",
+   "t1": "calculations/orca_R4_pCl_cand00_gamma2_cut800/sweep/excited_state_relaxation_R4_pCl_cand00_cut800_0.345T.json"
+  },
+  "hit": false,
+  "kind": "variant",
+  "move": "substituent",
+  "paired_ratio": {
+   "min": 0.8958,
+   "per_sigma": {
+    "10": 1.1547,
+    "20": 1.0928,
+    "5": 0.8958
+   }
+  },
+  "parent": "SEED",
+  "parent_band_s": {
+   "10": [
+    1.7444228796607285e-06,
+    1.7578235394847346e-06
+   ],
+   "20": [
+    1.790166831956353e-06,
+    1.7995403757752375e-06
+   ],
+   "5": [
+    1.9916221293213874e-06,
+    2.0037204891846524e-06
+   ]
+  },
+  "parent_snapshot": "snap-12ad61a2efeb473a",
+  "path": "total_T1_only (family not conserved: unassigned crystal/phonon-spectrum effect)",
+  "reasons": [
+   "T1 ratio 0.896 < 1.2 at some sigma {'5': 0.8958, '10': 1.1547, '20': 1.0928}"
+  ],
+  "snapshot": "snap-117b315a7c6e2129",
+  "spec": {
+   "couplings": "calculations/orca_R4_pCl_cand00_gamma2_cut800/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R4_pCl_cand00_gamma2_cut800/excited_state_displacements_manifest.json",
+   "phonon_dir": "calculations/periodic_dft_R4_pCl/cand00_r2_uma0000_s000035/phonons_1x1x1",
+   "replicates": [],
+   "t1": "calculations/orca_R4_pCl_cand00_gamma2_cut800/sweep/excited_state_relaxation_R4_pCl_cand00_cut800_0.345T.json"
+  },
+  "stale_parent": false,
+  "structure_source": "clari",
+  "t1_s": {
+   "10": 2.029531790761113e-06,
+   "20": 1.966414309124509e-06,
+   "5": 1.7948256452045023e-06
+  },
+  "top_modes": [
+   336,
+   333,
+   334
+  ],
+  "verdict": "rejected"
+ },
+ "gate": "loop_accept",
+ "id": "rcpt-88249bdecccf",
+ "kind": "validator_receipt",
+ "sig": "6e20e151bbf8a73a70449e25f2c67386b206f6827d66663fa5c3554ff5c9fa8d",
+ "summary": "R4_pCl vs SEED: rejected; paired T1 ratio min 0.896; family not conserved, gradient x0.9545; T1 ratio 0.896 < 1.2 at some sigma {'5': 0.8958, '10': 1.1547, '20': 1.0928}",
+ "ts": "2026-11-06T07:11:56+00:00",
+ "v": 1,
+ "validator": "t1_loop_judge",
+ "values": [
+  {
+   "kind": "T1_300K_s",
+   "tol": 0.0,
+   "value": 2.029531790761113e-06
+  }
+ ],
+ "verdict": "fail"
+}

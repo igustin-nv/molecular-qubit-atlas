@@ -1,0 +1,12 @@
+cation	set	UMA_lowest_packing_Z	UMA_max_fold_deg	screen_verdict_cut_24deg
+"ortho-Br"	"flat-ligand screen (no DFT)"	2	30.6	"folded"
+"ortho-Cl"	"flat-ligand screen (no DFT)"	1	43.5	"folded"
+"ortho-F"	"flat-ligand screen (no DFT)"	1	36.4	"folded"
+"2-naphthyl"	"flat-ligand screen (no DFT)"	2	40.3	"folded"
+"meta-Br"	"flat-ligand screen (no DFT)"	4	23.2	"flat"
+"meta-Cl"	"flat-ligand screen (no DFT)"	4	29.8	"folded"
+"para-ethynyl"	"flat-ligand screen (no DFT)"	4	18.8	"flat"
+"para-NO2"	"flat-ligand screen (no DFT)"	2	33.8	"folded"
+"para-phenyl"	"flat-ligand screen (no DFT)"	1	45.8	"folded"
+"PPN+ counterion"	"flat-ligand screen (no DFT)"	2	47.4	"folded"
+"para-Cl on As core"	"flat-ligand screen (no DFT)"	1	37.7	"folded"

@@ -1,0 +1,458 @@
+{
+ "compound": "VOdmit2 ewald central_s10",
+ "metal": "V",
+ "d_count": 1,
+ "field_tesla": 0.345,
+ "broadening_cm1": 10.0,
+ "phonon_source": "DFT phonopy set (no fc_provenance.json)",
+ "couplings_level": "nevpt2",
+ "couplings": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings.json",
+ "gamma_I_source": null,
+ "n_modes": 194,
+ "max_mode_cm1": 475.8,
+ "results": [
+  {
+   "T_K": 4.5,
+   "T1_II_s": 1.77928653642063,
+   "T1_I_raman_s": null,
+   "T1_total_s": 1.77928653642063,
+   "T1_II_B_par_s": 1.7652959751676995,
+   "T1_II_B_perp_s": 1.7872332480021902,
+   "anisotropy_par_over_perp": 0.9877,
+   "T1_II_curvature_only_s": 1.7798600282611188,
+   "T1_II_casscf_s": 0.9221884003920596,
+   "T1_II_mixed_scheme_s": 7.060391386593119,
+   "field_independence_rate_ratio": 0.99853
+  },
+  {
+   "T_K": 10.0,
+   "T1_II_s": 0.05768570171398014,
+   "T1_I_raman_s": null,
+   "T1_total_s": 0.05768570171398014,
+   "T1_II_B_par_s": 0.06106878826669884,
+   "T1_II_B_perp_s": 0.056201070955114736,
+   "anisotropy_par_over_perp": 1.0866,
+   "T1_II_curvature_only_s": 0.05770296672221804,
+   "T1_II_casscf_s": 0.029827452341271286,
+   "T1_II_mixed_scheme_s": 0.23161578515221004,
+   "field_independence_rate_ratio": 0.99941
+  },
+  {
+   "T_K": 20.0,
+   "T1_II_s": 0.005480173821483139,
+   "T1_I_raman_s": null,
+   "T1_total_s": 0.005480173821483139,
+   "T1_II_B_par_s": 0.005944244098407289,
+   "T1_II_B_perp_s": 0.005281625420420714,
+   "anisotropy_par_over_perp": 1.1255,
+   "T1_II_curvature_only_s": 0.005481494933680957,
+   "T1_II_casscf_s": 0.0027980878366336594,
+   "T1_II_mixed_scheme_s": 0.02161605647505142,
+   "field_independence_rate_ratio": 0.999638
+  },
+  {
+   "T_K": 40.0,
+   "T1_II_s": 0.0006614862491507324,
+   "T1_I_raman_s": null,
+   "T1_total_s": 0.0006614862491507324,
+   "T1_II_B_par_s": 0.0007256627119402372,
+   "T1_II_B_perp_s": 0.0006343579276941379,
+   "anisotropy_par_over_perp": 1.1439,
+   "T1_II_curvature_only_s": 0.0006616164105066805,
+   "T1_II_casscf_s": 0.000330965131388925,
+   "T1_II_mixed_scheme_s": 0.0024638859947600186,
+   "field_independence_rate_ratio": 0.999758
+  },
+  {
+   "T_K": 60.0,
+   "T1_II_s": 0.00018798487017392031,
+   "T1_I_raman_s": null,
+   "T1_total_s": 0.00018798487017392031,
+   "T1_II_B_par_s": 0.00020994960104218284,
+   "T1_II_B_perp_s": 0.00017891512964046406,
+   "anisotropy_par_over_perp": 1.1735,
+   "T1_II_curvature_only_s": 0.00018802570342158972,
+   "T1_II_casscf_s": 9.215274919702508e-05,
+   "T1_II_mixed_scheme_s": 0.000678256861374474,
+   "field_independence_rate_ratio": 0.999826
+  },
+  {
+   "T_K": 80.0,
+   "T1_II_s": 7.360734857798916e-05,
+   "T1_I_raman_s": null,
+   "T1_total_s": 7.360734857798916e-05,
+   "T1_II_B_par_s": 8.373624499607681e-05,
+   "T1_II_B_perp_s": 6.952791483067875e-05,
+   "anisotropy_par_over_perp": 1.2044,
+   "T1_II_curvature_only_s": 7.362668241526486e-05,
+   "T1_II_casscf_s": 3.48291187780282e-05,
+   "T1_II_mixed_scheme_s": 0.00025534597507968207,
+   "field_independence_rate_ratio": 0.999878
+  },
+  {
+   "T_K": 100.0,
+   "T1_II_s": 3.550140231765564e-05,
+   "T1_I_raman_s": null,
+   "T1_total_s": 3.550140231765564e-05,
+   "T1_II_B_par_s": 4.101070897689173e-05,
+   "T1_II_B_perp_s": 3.332840875292626e-05,
+   "anisotropy_par_over_perp": 1.2305,
+   "T1_II_curvature_only_s": 3.551229216651534e-05,
+   "T1_II_casscf_s": 1.6139110009888026e-05,
+   "T1_II_mixed_scheme_s": 0.00011784777550365215,
+   "field_independence_rate_ratio": 0.99991
+  },
+  {
+   "T_K": 150.0,
+   "T1_II_s": 1.0273234213510673e-05,
+   "T1_I_raman_s": null,
+   "T1_total_s": 1.0273234213510673e-05,
+   "T1_II_B_par_s": 1.2144412617734511e-05,
+   "T1_II_B_perp_s": 9.558034400608603e-06,
+   "anisotropy_par_over_perp": 1.2706,
+   "T1_II_curvature_only_s": 1.0277093534882608e-05,
+   "T1_II_casscf_s": 4.361020667815804e-06,
+   "T1_II_mixed_scheme_s": 3.162511078806244e-05,
+   "field_independence_rate_ratio": 0.999944
+  },
+  {
+   "T_K": 200.0,
+   "T1_II_s": 4.700406293038389e-06,
+   "T1_I_raman_s": null,
+   "T1_total_s": 4.700406293038389e-06,
+   "T1_II_B_par_s": 5.6142390431326e-06,
+   "T1_II_B_perp_s": 4.355990216472235e-06,
+   "anisotropy_par_over_perp": 1.2889,
+   "T1_II_curvature_only_s": 4.702319926982657e-06,
+   "T1_II_casscf_s": 1.931864560346165e-06,
+   "T1_II_mixed_scheme_s": 1.3966299591835193e-05,
+   "field_independence_rate_ratio": 0.999955
+  },
+  {
+   "T_K": 250.0,
+   "T1_II_s": 2.696982661418587e-06,
+   "T1_I_raman_s": null,
+   "T1_total_s": 2.696982661418587e-06,
+   "T1_II_B_par_s": 3.237916335050873e-06,
+   "T1_II_B_perp_s": 2.494525198105802e-06,
+   "anisotropy_par_over_perp": 1.298,
+   "T1_II_curvature_only_s": 2.698123491505228e-06,
+   "T1_II_casscf_s": 1.0904314830356863e-06,
+   "T1_II_mixed_scheme_s": 7.871441708736387e-06,
+   "field_independence_rate_ratio": 0.99996
+  },
+  {
+   "T_K": 293.0,
+   "T1_II_s": 1.8558600353530684e-06,
+   "T1_I_raman_s": null,
+   "T1_total_s": 1.8558600353530684e-06,
+   "T1_II_B_par_s": 2.2337819863245904e-06,
+   "T1_II_B_perp_s": 1.7149017167329018e-06,
+   "anisotropy_par_over_perp": 1.3026,
+   "T1_II_curvature_only_s": 1.8566598582779602e-06,
+   "T1_II_casscf_s": 7.442036580204371e-07,
+   "T1_II_mixed_scheme_s": 5.368229032652372e-06,
+   "field_independence_rate_ratio": 0.999962
+  },
+  {
+   "T_K": 300.0,
+   "T1_II_s": 1.757688794307013e-06,
+   "T1_I_raman_s": null,
+   "T1_total_s": 1.757688794307013e-06,
+   "T1_II_B_par_s": 2.1162914576922527e-06,
+   "T1_II_B_perp_s": 1.6239937462984188e-06,
+   "anisotropy_par_over_perp": 1.3031,
+   "T1_II_curvature_only_s": 1.7584480600642883e-06,
+   "T1_II_casscf_s": 7.041120341446847e-07,
+   "T1_II_mixed_scheme_s": 5.078574811562598e-06,
+   "field_independence_rate_ratio": 0.999962
+  }
+ ],
+ "detailed_balance_max_relative_error": 4.1664449668132875e-12,
+ "g_model_k1": [
+  1.94029,
+  1.98563,
+  1.98746
+ ],
+ "g_orca_nevpt2": [
+  1.953576,
+  1.987531,
+  1.988969
+ ],
+ "lf_levels_cm1": {
+  "casscf": [
+   1.5916157281026244e-12,
+   15933.903756487116,
+   16829.768672717626,
+   17090.58563079296,
+   28452.355590125735
+  ],
+  "nevpt2": [
+   2.7284841053187847e-12,
+   22738.7311630129,
+   23105.86982106796,
+   24017.434996519314,
+   34364.88755552028
+  ]
+ },
+ "covalency": null,
+ "top_modes_300K": [
+  {
+   "mode": 157,
+   "frequency_cm1": 382.25,
+   "share": 0.0806
+  },
+  {
+   "mode": 156,
+   "frequency_cm1": 381.07,
+   "share": 0.0803
+  },
+  {
+   "mode": 155,
+   "frequency_cm1": 371.49,
+   "share": 0.0567
+  },
+  {
+   "mode": 154,
+   "frequency_cm1": 371.35,
+   "share": 0.0564
+  },
+  {
+   "mode": 158,
+   "frequency_cm1": 387.54,
+   "share": 0.0436
+  },
+  {
+   "mode": 159,
+   "frequency_cm1": 387.88,
+   "share": 0.0377
+  },
+  {
+   "mode": 113,
+   "frequency_cm1": 241.41,
+   "share": 0.0359
+  },
+  {
+   "mode": 114,
+   "frequency_cm1": 242.05,
+   "share": 0.0306
+  }
+ ],
+ "band_shares_300K": {
+  "0-60": 0.105,
+  "60-150": 0.1232,
+  "150-300": 0.3381,
+  "300-475.819": 0.4338
+ },
+ "top_mode_pairs_300K": [
+  {
+   "absorbed_cm1": 371.49,
+   "emitted_cm1": 381.07,
+   "share": 0.0244
+  },
+  {
+   "absorbed_cm1": 381.07,
+   "emitted_cm1": 371.49,
+   "share": 0.0244
+  },
+  {
+   "absorbed_cm1": 371.35,
+   "emitted_cm1": 381.07,
+   "share": 0.0242
+  },
+  {
+   "absorbed_cm1": 381.07,
+   "emitted_cm1": 371.35,
+   "share": 0.0242
+  },
+  {
+   "absorbed_cm1": 371.49,
+   "emitted_cm1": 382.25,
+   "share": 0.023
+  },
+  {
+   "absorbed_cm1": 382.25,
+   "emitted_cm1": 371.49,
+   "share": 0.023
+  },
+  {
+   "absorbed_cm1": 371.35,
+   "emitted_cm1": 382.25,
+   "share": 0.0228
+  },
+  {
+   "absorbed_cm1": 382.25,
+   "emitted_cm1": 371.35,
+   "share": 0.0228
+  }
+ ],
+ "excited_doublets_300K": [
+  {
+   "states": [
+    2,
+    3
+   ],
+   "energy_cm1": 22718.8,
+   "character": {
+    "dyz": 0.927,
+    "dxz": 0.041
+   },
+   "rate_only_this_over_full": 69.80371,
+   "rate_without_this_over_full": 60.44047
+  },
+  {
+   "states": [
+    4,
+    5
+   ],
+   "energy_cm1": 23112.2,
+   "character": {
+    "dx2-y2": 0.953,
+    "dyz": 0.03
+   },
+   "rate_only_this_over_full": 72.84571,
+   "rate_without_this_over_full": 75.67715
+  },
+  {
+   "states": [
+    6,
+    7
+   ],
+   "energy_cm1": 24036.4,
+   "character": {
+    "dxz": 0.945,
+    "dyz": 0.044
+   },
+   "rate_only_this_over_full": 34.42077,
+   "rate_without_this_over_full": 41.88656
+  },
+  {
+   "states": [
+    8,
+    9
+   ],
+   "energy_cm1": 34370.0,
+   "character": {
+    "dz2": 0.996,
+    "dx2-y2": 0.004
+   },
+   "rate_only_this_over_full": 0.01632,
+   "rate_without_this_over_full": 1.08233
+  }
+ ],
+ "T1_II_vs_mode_cutoff_s": {
+  "150": [
+   1.77928653642063,
+   0.0576857064940437,
+   0.005485141493689736,
+   0.000711542106365777,
+   0.0002504033158065153,
+   0.00012696902935353203,
+   7.703431953712185e-05,
+   3.235101131777335e-05,
+   1.782193206245574e-05,
+   1.1294343198584808e-05,
+   8.18314350016721e-06,
+   7.801076540414705e-06
+  ],
+  "238": [
+   1.77928653642063,
+   0.057685701714339815,
+   0.005480293597779139,
+   0.0006743024512507911,
+   0.00021541922804315563,
+   0.00010157634658382593,
+   5.883224606367429e-05,
+   2.3343370604172066e-05,
+   1.2567892408950916e-05,
+   7.875715716327679e-06,
+   5.674495810683368e-06,
+   5.405797004258981e-06
+  ],
+  "357": [
+   1.77928653642063,
+   0.05768570171398014,
+   0.005480173859064698,
+   0.0006619481524396118,
+   0.00019159567245990826,
+   7.933163957894168e-05,
+   4.115899516401095e-05,
+   1.3837396783424274e-05,
+   6.894282327582534e-06,
+   4.1496122662872884e-06,
+   2.9288049471001494e-06,
+   2.7828784805476957e-06
+  ]
+ },
+ "warnings": [
+  "Two-step derivatives differ by > 2% on directions [1, 31, 37, 40, 41, 42]: anharmonic or noisy; check those members.",
+  "17 members past the energy guard kept: their pairs' LF second differences sit inside the clean pairs' range (another inactive-orbital solution, same d manifold); see energy_flags_adjudicated.",
+  "Directions [31, 37, 40, 41, 42] kept provisionally: compute_excited_state_spin_relaxation accepts the T1 only if it moves < 5% with their +/-2Q derivatives.",
+  "T1_II at 300 K changes by +58% from modes <= 357 cm-1 to all (<= 476): check convergence in mode_cutoff_cm1."
+ ],
+ "calibration_record": {
+  "compound": "VOdmit2 ewald central_s10",
+  "metal": "V",
+  "T_K": [
+   4.5,
+   10.0,
+   20.0,
+   40.0,
+   60.0,
+   80.0,
+   100.0,
+   150.0,
+   200.0,
+   250.0,
+   293.0,
+   300.0
+  ],
+  "T1_s": [
+   1.77928653642063,
+   0.05768570171398014,
+   0.005480173821483139,
+   0.0006614862491507324,
+   0.00018798487017392031,
+   7.360734857798916e-05,
+   3.550140231765564e-05,
+   1.0273234213510673e-05,
+   4.700406293038389e-06,
+   2.696982661418587e-06,
+   1.8558600353530684e-06,
+   1.757688794307013e-06
+  ],
+  "process": "gamma_II"
+ },
+ "conventions": {
+  "gamma_II": "W_b->a = 4 pi^2 c sum_{alpha != beta} |sum_c V^a_ac V^b_cb/(E_c-E_b+w_b) + V^b_ac V^a_cb/(E_c-E_b-w_a)|^2 <Q_a^2>_0 <Q_b^2>_0 D n(w_a') (n(w_b')+1); NEVPT2 LF levels, couplings at couplings_level, ab initio SOC (times the orbital reduction k_perp, k_perp, k_par per component when 'covalency' is set; else k = 1)",
+  "sensitivity": "T1_II_casscf_s: CASSCF levels and couplings; T1_II_mixed_scheme_s: NEVPT2 levels with CASSCF couplings",
+  "T1": "1/(W_up + W_down) per direction, 1/T1 averaged over Lebedev-14; total = 1/(1/T1_I_raman + 1/T1_II)",
+  "anisotropy": "T1(B || frame z = metal axis) / T1(B perp, rate averaged over x and y)",
+  "excited_doublets": "rate with only that Kramers doublet as intermediate / without it, over the full rate (they interfere)"
+ },
+ "step_test": {
+  "directions": [
+   31,
+   37,
+   40,
+   41,
+   42
+  ],
+  "relative_T1_change": {
+   "4.5": 0.00051,
+   "10.0": 0.00018,
+   "20.0": 1e-05,
+   "40.0": 0.00032,
+   "60.0": 0.00127,
+   "80.0": 0.00254,
+   "100.0": 0.00377,
+   "150.0": 0.00579,
+   "200.0": 0.00676,
+   "250.0": 0.00726,
+   "293.0": 0.00752,
+   "300.0": 0.00755
+  },
+  "max": 0.00755,
+  "threshold": 0.05
+ }
+}

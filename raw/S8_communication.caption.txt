@@ -1,0 +1,1 @@
+Supplementary Fig. S8. Specialist activity during the search. a, Daily specialist-thread invocations attributed to the discovery agent, 16 October to 19 November 2026. The right margin gives each specialist’s total. Grey denotes zero invocations. b, Calls to seven scientific tools across all contributing agents. One invocation could include several tool calls.

@@ -1,0 +1,28 @@
+{
+ "window": "2026-10-16 (launch) to 2026-11-19 (last job); Slurm accounting (sacct -X), core-h = AllocCPUS x Elapsed",
+ "loop_session_total_core_h": 661482,
+ "of_which_variant_pipelines_core_h": 597840,
+ "variant_core_h_with_stage_assignment": 597563,
+ "by_stage_core_h": {
+  "dft_relax_rank_core_h": 196102,
+  "dft_phonons_core_h": 398445,
+  "orca_gamma2_core_h": 3015,
+  "other_core_h": 1
+ },
+ "coordinator_side_studies_core_h": 63642,
+ "coordinator_note": "seed thermal single points (linewidth track, withdrawn), memory tests, fold scan, k-mesh/FFT validation; the seed DFT 2x1x1 sampling check (~15,100 core-h) is booked under the seed row",
+ "seed_baseline_pre_launch_core_h": 11937,
+ "seed_baseline_note": "qubit_controls/calculations/periodic_dft_VOdmit2 (11,706) + t1loop_prep seed Gamma_II replicate (231), 2026-10-09..15",
+ "gpu_hours": {
+  "loop_csp_funnels_11_salts": 69.1,
+  "flat_ligand_screen_11_cations": 70.9,
+  "coordinator_uma_tests": 1.0,
+  "total": 141.0
+ },
+ "grand_total_cpu_core_h": 673419,
+ "grand_total_cpu_core_h_approx": 673419,
+ "grand_total_gpu_h": 141.0,
+ "agent_turns": 280,
+ "specialist_delegations": 403,
+ "slurm_jobs_in_session": 13712
+}

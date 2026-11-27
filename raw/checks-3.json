@@ -1,0 +1,102 @@
+[
+ {
+  "check": "R4_pCl/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+  "max_abs_diff_cm1": 6.821210263296962e-13,
+  "max_abs_dV_cm1": 1935.905682291619
+ },
+ {
+  "check": "R4_pCl|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.8737028519238446e-16,
+  "rel_total_diff": 1.1102230246251565e-16
+ },
+ {
+  "check": "R4_pCl|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.1005655474596626e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.727214446708413e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.2045728466978826e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.7174225140673e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.2213900249882655e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "R4_pCl|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.3974527050540542e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "R4_pCl|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.9090171254510373e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "R4_pCl/dense: enumerated modes identical to t1_recompute.cluster_modes",
+  "passed": true,
+  "n_modes": 3343
+ },
+ {
+  "check": "R4_pCl|dense|main|s5: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.0710362484540776e-16,
+  "rel_total_diff": 4.440892098500626e-16
+ },
+ {
+  "check": "R4_pCl/gamma/validator_cut800: stored dV vs projection of direction couplings on exported vectors",
+  "max_abs_diff_cm1": 4.547473508864641e-13,
+  "max_abs_dV_cm1": 1936.907803234964
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s2: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.876168972779065e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s3: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.1023680165897882e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s5: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.593044709983268e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s7: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.411212818089719e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s10: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.7188961068516025e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s15: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.2128516902853093e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s20: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.784162684334755e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "R4_pCl|gamma|validator_cut800|s30: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.9049982148962468e-16,
+  "rel_total_diff": 0.0
+ }
+]

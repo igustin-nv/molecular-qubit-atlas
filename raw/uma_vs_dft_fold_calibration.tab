@@ -1,0 +1,10 @@
+salt_id	UMA_max_fold_deg	DFT_max_fold_deg	source_UMA
+"R4_pCl"	22.2	14.2	"fold_screen.py on the loop funnel"
+"R4_pBr"	38.9	34.4	"fold_screen.py on the loop funnel"
+"R3_F"	34.2	32.9	"fold_screen.py on the loop funnel"
+"R3_CN"	31.9	30.0	"fold_screen.py on the loop funnel"
+"R4_mF"	40.5	36.5	"fold_screen.py on the loop funnel"
+"R2_NEt4"	44	32.5	"coordinator calibration (round-2 funnels)"
+"R2_AsPh4"	38	30.9	"coordinator calibration (round-2 funnels)"
+"R6_4CCH"	18.8	22.3	"screen hit, DFT after round 6"
+"R6_mBr"	23.2	20.9	"screen hit, DFT after round 6"

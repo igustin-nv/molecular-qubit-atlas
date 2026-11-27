@@ -1,0 +1,10 @@
+stage	tool	engine	key_settings	typical_jobs_per_salt	typical_cost_per_salt
+"1 structure (deposited)"	"fetch_experimental_crystal_structure + resolve_cif_disorder"	"-"	"COD CIFs; every ordered model within 2 kJ/mol/FU"	"-"	"-"
+"1 structure (predicted)"	"run_csp_funnel_workflow"	"CLARI (clari-h) + UMA (uma-s-1p2 omc) on GPU"	"100 samples at Z=1/2/4; UMA relax fmax 0.05 eV/A; ranking; UMA free energy 300 K; <=15 packings within 10 kJ/mol/FU to DFT"	"~300 predicted packings"	"~6 GPU-h"
+"2 DFT ranking + relaxation"	"run_periodic_dft_crystal_calculation"	"CP2K"	"PBE-D3(0) 800/60 Ry DZVP-MOLOPT-SR UKS FM no +U; k n_i=ceil(20.6 A/L_i); two-stage cell_opt -> geo_opt (1e-4 Ha/bohr); lowest packing within 3 kJ/mol/FU"	"5-180"	"2100-50000 core-h"
+"3 Gamma phonons"	"run_periodic_dft_phonons + collect_periodic_dft_phonons"	"CP2K + phonopy"	"one-sided 0.01 A displacements; same Hamiltonian; imaginary modes tested by +/-3Q single points"	"324-1344 displacements"	"2100-106000 core-h (dominant)"
+"4 embedded cluster"	"extract_molecular_cluster_from_crystal"	"-"	"[VO(dmit)2]2- anion; Ewald-fit formal charges 10/22 A; 600 charges"	"1"	"minutes"
+"5 excited-state couplings"	"export_excited_state_displacements + prepare_orca_displacement_sweep + collect_excited_state_couplings"	"ORCA 6"	"SA-CASSCF(1e;5 d orbitals;5 roots)/SC-NEVPT2 + SOC (RI-SOMF(1X)); AILFT; def2-TZVP on V/O/S; ~51 directions +/-Q (0.01 A); extension to 800 cm-1 if T1 moves >5%"	"110-290"	"100-320 core-h"
+"6 T1"	"compute_excited_state_spin_relaxation"	"python"	"300 K (100/200 K too); 0.345 T; powder average; Gaussian sigma per phonon pair"	"1"	"seconds"
+"7 independent check"	"judge_t1_loop"	"python"	"recomputes T1 from raw files; replicate band; mode-family matching; signed receipt"	"1"	"seconds"
+"8 matched sampling (analysis)"	"t1_sampling.py"	"python + phonopy"	"each salt's own force constants on a q-grid with supercell widths >= 21 A (1237-3343 modes); sigma 2-30 cm-1"	"1"	"minutes"

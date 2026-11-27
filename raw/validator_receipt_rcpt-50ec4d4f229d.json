@@ -1,0 +1,244 @@
+{
+ "artifacts": [
+  {
+   "path": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_couplings.json",
+   "sha256": "ca910893a93afc723f1e84840bb97197bb9806abd31ab8d08dfb978702e285e8"
+  },
+  {
+   "path": "calculations/orca_HOST_MOO/gamma2/excited_state_displacements_manifest.json",
+   "sha256": "0f1c3f06c9795ba315e922233a4c6b5a888e3a26232be8627d7153e517de634d"
+  },
+  {
+   "path": "calculations/periodic_dft_HOST_MOO/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "ceac606c136a9bee61046378d2e8dda7d197e2821c7a7434e850ede93ecc8ba5"
+  },
+  {
+   "path": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_couplings_step2.json",
+   "sha256": "896768fd9437856f298710cd03a5fd65175e7d8272a60a95f43edd06f6d74b36"
+  },
+  {
+   "path": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_relaxation_HOST_MOO_0.345T.json",
+   "sha256": "d145cec8551d8200ea9ae43eaba38427d4cfba10425878eac6f31bdf58238e28"
+  }
+ ],
+ "candidate": "HOST_MOO",
+ "details": {
+  "band_s": {
+   "10": [
+    1.8025645444412589e-06,
+    1.8026687796617062e-06
+   ],
+   "20": [
+    1.6667087583720955e-06,
+    1.6667825141544744e-06
+   ],
+   "5": [
+    2.4799167121867456e-06,
+    2.4801014791479234e-06
+   ]
+  },
+  "calculation_dirs": [
+   "calculations/orca_HOST_MOO",
+   "calculations/periodic_dft_HOST_MOO"
+  ],
+  "candidate": "HOST_MOO",
+  "checks": {},
+  "coupling_sets": [
+   "main",
+   "step2"
+  ],
+  "designed_modes": [
+   155,
+   156,
+   157
+  ],
+  "family": {
+   "conserved": false,
+   "delta_rate_300K_s-1": {
+    "family": 26386.6518026134,
+    "total": -14163.77153175429,
+    "unmatched": -40550.42333436769
+   },
+   "equivalent_labelings": 2,
+   "gradient_fell": true,
+   "gradient_ratio": 0.9695,
+   "kabsch_rmsd_angstrom": 0.0536,
+   "local_coupling_fell": true,
+   "mechanism_claim": false,
+   "parent": {
+    "dE_dQ": 6745.010911515502,
+    "dE_dQ_over_sqrt_p": 10316.493899567293,
+    "dSOC_dQ": 60.39929884696337,
+    "dSOC_dQ_over_sqrt_p": 92.06233571316572,
+    "first_shell_participation": [
+     0.4612,
+     0.4603,
+     0.3977,
+     0.4008
+    ],
+    "frequencies_cm1": [
+     371.35,
+     371.49,
+     381.07,
+     382.25
+    ],
+    "gradient": 1704.0825372437096,
+    "gradient_over_sqrt_p": 2608.3074059903693,
+    "modes": [
+     154,
+     155,
+     156,
+     157
+    ],
+    "rate_300K_s-1": 155904.31553893845,
+    "rate_fraction": 0.274,
+    "rate_weighted_frequency_cm1": 377.43
+   },
+   "principal_cosines": [
+    0.9811,
+    0.9329
+   ],
+   "same_motion_outside_window": [
+    [
+     115,
+     243.8
+    ],
+    [
+     139,
+     287.5
+    ],
+    [
+     149,
+     326.7
+    ],
+    [
+     150,
+     330.1
+    ],
+    [
+     152,
+     348.3
+    ],
+    [
+     154,
+     355.2
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.00466
+   },
+   "subspace_dim": 4,
+   "variant": {
+    "dE_dQ": 7588.392043124325,
+    "dE_dQ_over_sqrt_p": 8205.889125137397,
+    "dSOC_dQ": 59.93379771067224,
+    "dSOC_dQ_over_sqrt_p": 64.9138913130321,
+    "first_shell_participation": [
+     0.9401,
+     0.7675
+    ],
+    "frequencies_cm1": [
+     370.31,
+     379.9
+    ],
+    "gradient": 1652.0308143904886,
+    "gradient_over_sqrt_p": 1784.8034368580277,
+    "modes": [
+     156,
+     157
+    ],
+    "rate_300K_s-1": 182290.96734155185,
+    "rate_fraction": 0.3286,
+    "rate_weighted_frequency_cm1": 375.63
+   },
+   "variant_shell_atoms": [
+    0,
+    11,
+    12,
+    7,
+    8,
+    17
+   ],
+   "window_cm1": [
+    361.5,
+    392.2
+   ]
+  },
+  "files": {
+   "couplings": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_HOST_MOO/gamma2/excited_state_displacements_manifest.json",
+   "phonopy_params": "calculations/periodic_dft_HOST_MOO/phonons_1x1x1/phonopy_params.yaml",
+   "step2": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_couplings_step2.json",
+   "t1": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_relaxation_HOST_MOO_0.345T.json"
+  },
+  "hit": false,
+  "kind": "variant",
+  "move": "host_check",
+  "paired_ratio": {
+   "min": 0.9263,
+   "per_sigma": {
+    "10": 1.0255,
+    "20": 0.9263,
+    "5": 1.2378
+   }
+  },
+  "parent": "SEED",
+  "parent_band_s": {
+   "10": [
+    1.7444228796607285e-06,
+    1.7578235394847346e-06
+   ],
+   "20": [
+    1.790166831956353e-06,
+    1.7995403757752375e-06
+   ],
+   "5": [
+    1.9916221293213874e-06,
+    2.0037204891846524e-06
+   ]
+  },
+  "parent_snapshot": "snap-12ad61a2efeb473a",
+  "path": "total_T1_only (family not conserved: unassigned crystal/phonon-spectrum effect)",
+  "reasons": [
+   "T1 ratio 0.926 < 1.2 at some sigma {'5': 1.2378, '10': 1.0255, '20': 0.9263}"
+  ],
+  "snapshot": "snap-3672767819e08aa5",
+  "spec": {
+   "couplings": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_HOST_MOO/gamma2/excited_state_displacements_manifest.json",
+   "phonon_dir": "calculations/periodic_dft_HOST_MOO/phonons_1x1x1",
+   "replicates": [],
+   "t1": "calculations/orca_HOST_MOO/gamma2/sweep/excited_state_relaxation_HOST_MOO_0.345T.json"
+  },
+  "stale_parent": false,
+  "structure_source": "deposited",
+  "t1_s": {
+   "10": 1.8025645444412589e-06,
+   "20": 1.6667087583720955e-06,
+   "5": 2.4799167121867456e-06
+  },
+  "top_modes": [
+   157,
+   156,
+   158
+  ],
+  "verdict": "control"
+ },
+ "gate": null,
+ "id": "rcpt-50ec4d4f229d",
+ "kind": "validator_receipt",
+ "sig": "9a2efb599216316808a39c01a05b75faffc04056f25d705b0cd7d81bca8d6cd4",
+ "summary": "HOST_MOO vs SEED: control; paired T1 ratio min 0.926; family not conserved, gradient x0.9695; T1 ratio 0.926 < 1.2 at some sigma {'5': 1.2378, '10': 1.0255, '20': 0.9263}",
+ "ts": "2026-10-19T19:00:51+00:00",
+ "v": 1,
+ "validator": "t1_loop_judge",
+ "values": [
+  {
+   "kind": "T1_300K_s",
+   "tol": 0.0,
+   "value": 1.8025645444412589e-06
+  }
+ ],
+ "verdict": "fail"
+}

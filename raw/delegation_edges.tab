@@ -1,0 +1,15 @@
+caller	callee	invocations	median_minutes	total_hours	median_task_chars
+"molecular_discovery"	"periodic_dft_expert"	680	3.44	36.9	1460
+"molecular_discovery"	"computational_chemist"	293	1.43	11.7	1284
+"campaign_driver"	"molecular_discovery"	281	10.44	67.4	1325
+"computational_chemist"	"interact_with_os_and_files"	31	1.1	0.8	3006
+"computational_chemist"	"quantum_chemistry_calculation_expert"	21	0.97	0.4	1865
+"quantum_chemistry_calculation_expert"	"run_orca"	19	0.25	0.1	1083
+"molecular_discovery"	"geometry_generation"	14	1.54	1.0	1363
+"quantum_chemistry_calculation_expert"	"interact_with_os_and_files"	10	0.31	0.2	1183
+"molecular_discovery"	"quantum_physics"	5	7.38	0.6	1480
+"molecular_discovery"	"undermind_deep_research_expert"	4	4.59	0.4	1286
+"molecular_discovery"	"reaction_template_expert"	2	0.6	0.0	1533
+"molecular_discovery"	"hypothesis_generation_expert"	2	5.66	0.2	1855
+"quantum_physics"	"sympy_expert"	2	1.38	0.0	1934
+"quantum_chemistry_calculation_expert"	"input_file_service"	1	0.43	0.0	1306

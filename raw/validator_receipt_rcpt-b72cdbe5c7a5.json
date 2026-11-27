@@ -1,0 +1,258 @@
+{
+ "artifacts": [
+  {
+   "path": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_couplings.json",
+   "sha256": "901c375e49817f316da442c621925567812b4e6a647a39c0b4b7488b9093f9d1"
+  },
+  {
+   "path": "calculations/orca_R2_NEt4_cand01/gamma2/excited_state_displacements_manifest.json",
+   "sha256": "4da7b99ca217a379210bb72e265bf2be137bd6777e3c1aca830c3c01a8f45e0d"
+  },
+  {
+   "path": "calculations/periodic_dft_R2_NEt4/cand01_r0_uma0001_s000055/phonons_1x2x2/phonopy_params.yaml",
+   "sha256": "f6341bdf8f819a0e48ecc79a9036f909dc32b4c1a939bc3a75db2bae79d4c718"
+  },
+  {
+   "path": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_couplings_step2.json",
+   "sha256": "6551c2bfe22e7c183a9cd7a25cd189fdc9a523bde4cd83edcdffaf4aaca8b30d"
+  },
+  {
+   "path": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_relaxation_R2_NEt4_cand01_0.345T.json",
+   "sha256": "451c093ba726840c2ad1b6be0b08400de931a742b86c299adbac1437f6e9cf1f"
+  }
+ ],
+ "candidate": "R2_NEt4",
+ "details": {
+  "band_s": {
+   "10": [
+    1.8398537944852928e-06,
+    1.8398797652228647e-06
+   ],
+   "20": [
+    1.48579341169541e-06,
+    1.4862711851918706e-06
+   ],
+   "5": [
+    2.4441926034674036e-06,
+    2.4514899465841507e-06
+   ]
+  },
+  "calculation_dirs": [
+   "calculations/orca_R2_NEt4_cand01",
+   "calculations/periodic_dft_R2_NEt4"
+  ],
+  "candidate": "R2_NEt4",
+  "checks": {},
+  "coupling_sets": [
+   "main",
+   "step2"
+  ],
+  "designed_modes": [
+   155,
+   156,
+   157
+  ],
+  "family": {
+   "conserved": false,
+   "delta_rate_300K_s-1": {
+    "family": -76343.68782519102,
+    "total": -25407.478322689538,
+    "unmatched": 50936.209502501486
+   },
+   "equivalent_labelings": 4,
+   "gradient_fell": false,
+   "gradient_ratio": 1.0827,
+   "kabsch_rmsd_angstrom": 0.0791,
+   "local_coupling_fell": false,
+   "mechanism_claim": false,
+   "parent": {
+    "dE_dQ": 6745.010911515502,
+    "dE_dQ_over_sqrt_p": 10316.493899567293,
+    "dSOC_dQ": 60.39929884696337,
+    "dSOC_dQ_over_sqrt_p": 92.06233571316572,
+    "first_shell_participation": [
+     0.4612,
+     0.4603,
+     0.3977,
+     0.4008
+    ],
+    "frequencies_cm1": [
+     371.35,
+     371.49,
+     381.07,
+     382.25
+    ],
+    "gradient": 1704.0825372437096,
+    "gradient_over_sqrt_p": 2608.3074059903693,
+    "modes": [
+     154,
+     155,
+     156,
+     157
+    ],
+    "rate_300K_s-1": 155904.31553893845,
+    "rate_fraction": 0.274,
+    "rate_weighted_frequency_cm1": 377.43
+   },
+   "principal_cosines": [
+    0.9984,
+    0.9952,
+    0.745,
+    0.4993
+   ],
+   "same_motion_outside_window": [
+    [
+     52,
+     288.8
+    ],
+    [
+     53,
+     297.4
+    ],
+    [
+     58,
+     335.6
+    ],
+    [
+     61,
+     355.6
+    ],
+    [
+     62,
+     360.0
+    ],
+    [
+     70,
+     398.3
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.00029
+   },
+   "subspace_dim": 4,
+   "variant": {
+    "dE_dQ": 5657.70009582984,
+    "dE_dQ_over_sqrt_p": 10371.207688789513,
+    "dSOC_dQ": 59.657654164985495,
+    "dSOC_dQ_over_sqrt_p": 109.35273316774267,
+    "first_shell_participation": [
+     0.8728,
+     0.0039,
+     0.0259,
+     0.2144,
+     0.4083,
+     0.1619
+    ],
+    "frequencies_cm1": [
+     362.63,
+     368.01,
+     373.14,
+     376.78,
+     379.28,
+     381.34
+    ],
+    "gradient": 1844.9436325112106,
+    "gradient_over_sqrt_p": 3548.268588442247,
+    "modes": [
+     63,
+     64,
+     65,
+     66,
+     67,
+     68
+    ],
+    "rate_300K_s-1": 79560.62771374742,
+    "rate_fraction": 0.1464,
+    "rate_weighted_frequency_cm1": 373.34
+   },
+   "variant_shell_atoms": [
+    0,
+    12,
+    7,
+    13,
+    8,
+    17
+   ],
+   "window_cm1": [
+    361.5,
+    392.2
+   ]
+  },
+  "files": {
+   "couplings": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R2_NEt4_cand01/gamma2/excited_state_displacements_manifest.json",
+   "phonopy_params": "calculations/periodic_dft_R2_NEt4/cand01_r0_uma0001_s000055/phonons_1x2x2/phonopy_params.yaml",
+   "step2": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_couplings_step2.json",
+   "t1": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_relaxation_R2_NEt4_cand01_0.345T.json"
+  },
+  "hit": false,
+  "kind": "variant",
+  "move": "counterion_swap",
+  "paired_ratio": {
+   "min": 0.8257,
+   "per_sigma": {
+    "10": 1.0467,
+    "20": 0.8257,
+    "5": 1.2236
+   }
+  },
+  "parent": "SEED",
+  "parent_band_s": {
+   "10": [
+    1.7444228796607285e-06,
+    1.7578235394847346e-06
+   ],
+   "20": [
+    1.790166831956353e-06,
+    1.7995403757752375e-06
+   ],
+   "5": [
+    1.9916221293213874e-06,
+    2.0037204891846524e-06
+   ]
+  },
+  "parent_snapshot": "snap-12ad61a2efeb473a",
+  "path": "total_T1_only (family not conserved: unassigned crystal/phonon-spectrum effect)",
+  "reasons": [
+   "T1 ratio 0.826 < 1.2 at some sigma {'5': 1.2236, '10': 1.0467, '20': 0.8257}"
+  ],
+  "snapshot": "snap-035dd4d0d72a8905",
+  "spec": {
+   "couplings": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R2_NEt4_cand01/gamma2/excited_state_displacements_manifest.json",
+   "phonon_dir": "calculations/periodic_dft_R2_NEt4/cand01_r0_uma0001_s000055/phonons_1x2x2",
+   "replicates": [],
+   "t1": "calculations/orca_R2_NEt4_cand01/gamma2/sweep/excited_state_relaxation_R2_NEt4_cand01_0.345T.json"
+  },
+  "stale_parent": false,
+  "structure_source": "clari",
+  "t1_s": {
+   "10": 1.8398537944852928e-06,
+   "20": 1.48579341169541e-06,
+   "5": 2.4514899465841507e-06
+  },
+  "top_modes": [
+   9,
+   11,
+   7
+  ],
+  "verdict": "rejected"
+ },
+ "gate": "loop_accept",
+ "id": "rcpt-b72cdbe5c7a5",
+ "kind": "validator_receipt",
+ "sig": "3749a47fc8b77bcdd49cd014d4ddc20a1b77c9d0327ebb41e1031131fcea7507",
+ "summary": "R2_NEt4 vs SEED: rejected; paired T1 ratio min 0.826; family not conserved, gradient x1.0827; T1 ratio 0.826 < 1.2 at some sigma {'5': 1.2236, '10': 1.0467, '20': 0.8257}",
+ "ts": "2026-10-23T11:03:57+00:00",
+ "v": 1,
+ "validator": "t1_loop_judge",
+ "values": [
+  {
+   "kind": "T1_300K_s",
+   "tol": 0.0,
+   "value": 1.8398537944852928e-06
+  }
+ ],
+ "verdict": "fail"
+}

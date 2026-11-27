@@ -1,0 +1,103 @@
+{
+ "exporter_version": "1.0.0",
+ "generated": "2026-11-27",
+ "summary": "Core Extras 1-2 delivered for all five priority models; Extra 3 delivered for all five (spin-free, state-specific); Extra 4 delivered from on-disk candidate records with one unreconciled count. Items below were not delivered or are partial.",
+ "items": [
+  {
+   "id": "extra1_2_other_models",
+   "asset": "Linked modes and pair contributions for the 12 non-priority crystal models (R1_DMID_m1/m2, R1_C3S5_m1/m2, R1_C5H6S4, HOST_MOO, R2_NEt4, R2_AsPh4, R3_CN, R4_mF, R6_mBr, R6_4CCH)",
+   "status": "not_exported",
+   "reason": "Optional extension; skipped to keep the package compact (about 12 MB uncompressed per model). All inputs are deposited.",
+   "what_is_needed": "Ordinary post-processing only: python scripts/export_modes_pairs.py RELEASE OUT <salt> (minutes per 216-atom model, ~30-60 min for the 432/448-atom R6 cells). m1/m2 models must stay separate salt IDs.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra2_full_pair_matrices",
+   "asset": "Complete ordered pair-rate matrices for dense sampling (2.4-11 million pairs per condition)",
+   "status": "not_exported_by_design",
+   "reason": "Too large for browser JSON. Top-1000 ordered pairs, top-1000 Bloch-group pairs, complete per-mode marginals, heatmaps and the omitted remainder are exported; the remainder reconciles to the total.",
+   "what_is_needed": "Rerun the exporter with a larger N_TOP or save the matrix to NPZ.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra3_soc_spin_density",
+   "asset": "SOC-derived spin density (or magnetisation density) of the ground Kramers doublet",
+   "status": "unavailable",
+   "reason": "ORCA stored only SOC ground-state electron densities (reference.root.0.cas.qdsoc.p, reference.root.0.pt.qdsoc.p) and spin-free state spin densities; no SOC spin/magnetisation density exists in the retained files.",
+   "what_is_needed": "A new ORCA QDPT-SOC run with spin-density output for the ground Kramers doublet (or a custom contraction of the SOC eigenvectors with spin-free transition spin densities). Cost per salt: one more SA-CASSCF(1,5)/NEVPT2+SOC single point, the same size as the deposited reference run. Not authorised by this task.",
+   "new_calculation_required": true
+  },
+  {
+   "id": "extra3_seed_judged_reference_densities",
+   "asset": "Density container and AILFT orbital files of the judged SEED reference (gamma2/VOdmit2_ewald/orca)",
+   "status": "substituted",
+   "reason": "That folder retained only reference.gbw. The SEED cubes use the start-orbital replicate calculations/orca_seed_rep2/reference with a byte-identical input (same geometry, basis, embedding), identical final CASSCF energy (-5220.567651781 Eh) and NEVPT2 ligand-field levels within 0.6 cm-1.",
+   "what_is_needed": "Nothing for the report; regenerating the judged run's densities would need an ORCA rerun (not authorised).",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra3_other_states_and_models",
+   "asset": "Spin densities of CASSCF roots 1-4, SOC electron densities, and cubes for the 12 non-priority models",
+   "status": "not_exported",
+   "reason": "Not requested for the priority surfaces; retained .densities files contain roots 1-4 for the priority salts, and wavefunctions exist for several other models (e.g. HOST_MOO, R1_*).",
+   "what_is_needed": "scripts/export_cubes.py with the extra density names / salt folders (orca_plot post-processing only).",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra3_canonical_or_natural_orbitals",
+   "asset": "SA-CASSCF natural orbitals as separate surfaces",
+   "status": "not_exported_by_design",
+   "reason": "In SA-CASSCF(1,5) with five equally weighted roots the state-averaged active occupations are all 0.2, so state-averaged natural orbitals are not unique. The exported AILFT ligand-field orbitals are well defined; for d1, the root-0 natural orbital equals LF orbital 1 (|LF1|^2 = root-0 spin density on the grid, checked).",
+   "what_is_needed": "None.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra4_count_reconciliation",
+   "asset": "Reconciliation of the reported 6,798 CLARI packings (3,498 loop + 3,300 screen)",
+   "status": "unresolved",
+   "reason": "Candidate-level records on disk: 11 loop funnels x 300 = 3,300 and 11 screen funnels x 300 = 3,300, total 6,600 unique samples (the R6_4CCH and R6_mBr funnels are byte-identical copies of S_4CCH and S_3Br). No record of the remaining 198 loop samples was found in the campaign folder.",
+   "what_is_needed": "The authors' derivation of 3,498 (or a corrected count). No packing calculation is needed.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra4_nbu4_identity",
+   "asset": "Identity check, shortlist and DFT for the R2_NBu4 funnel",
+   "status": "unavailable",
+   "reason": "The NBu4 funnel stopped after UMA relaxation (no selection stage in its workflow_state.json). Its rows carry identity_checked = false and are ranked on UMA energy only.",
+   "what_is_needed": "Running the funnel's selection step would add the identity check (post-processing); DFT would be a new calculation.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra4_per_sample_dedup_reasons",
+   "asset": "Per-sample reason for packings inside the 10 kJ/mol/FU window that were not shortlisted",
+   "status": "partial",
+   "reason": "The funnels recorded duplicates lists that are empty in every manifest and no per-sample rejection reason; such rows say 'not_shortlisted' with that explanation.",
+   "what_is_needed": "Re-running the funnel's deduplication (pymatgen StructureMatcher, ltol 0.3, stol 0.4, angle 5) with logging.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "extra4_screen_dft",
+   "asset": "DFT energies/structures for the nine flat-ligand-screen cations that were not promoted",
+   "status": "unavailable",
+   "reason": "Those cations were screened by CSP + UMA only (status needs_approval at the DFT stage in the screen log); no DFT exists.",
+   "what_is_needed": "New periodic DFT relaxations (not authorised).",
+   "new_calculation_required": true
+  },
+  {
+   "id": "extra4_r1_ordered_models",
+   "asset": "Alternative ordered models of the disordered COD ligand-edit salts (R1_C3S5 c01-c18, R1_C5H6S4 m1-m3, R1_DMID m1/m2)",
+   "status": "not_exported",
+   "reason": "They are disorder orderings of deposited structures, not CLARI packings, so they are outside the 6,798-packing population; their DFT runs exist under calculations/periodic_dft_R1_*.",
+   "what_is_needed": "A separate ordering index (post-processing of existing DFT results) if the report needs it.",
+   "new_calculation_required": false
+  },
+  {
+   "id": "not_in_scope",
+   "asset": "T2, Ramsey, Hahn-echo, new temperature or field sweeps",
+   "status": "not_applicable",
+   "reason": "The study is a T1 study at 300 K and 0.345 T; none of these exist and none were generated.",
+   "what_is_needed": "None.",
+   "new_calculation_required": false
+  }
+ ]
+}

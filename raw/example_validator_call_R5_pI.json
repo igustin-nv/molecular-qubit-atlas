@@ -1,0 +1,18 @@
+{
+ "call_args": {
+  "action": "variant",
+  "candidate": "R5_pI",
+  "couplings_json": "calculations/orca_R5_pI_cand02_gamma2/sweep/excited_state_couplings.json",
+  "displacement_manifest": "calculations/orca_R5_pI_cand02_gamma2/excited_state_displacements_manifest.json",
+  "phonon_dir": "calculations/periodic_dft_R5_pI/cand02_r0_uma0002_s000080/phonons_2x1x1_protocolP",
+  "t1_json": "calculations/orca_R5_pI_cand02_gamma2/sweep/excited_state_relaxation_R5_pI_0.345T.json",
+  "parent_snapshot": "snap-12ad61a2efeb473a",
+  "move": "substituent",
+  "structure_source": "clari",
+  "designed_modes": "154 155 156 157",
+  "packings_json": "[]",
+  "calculation_dirs": "calculations/clari_R5_pI calculations/periodic_dft_R5_pI calculations/orca_R5_pI_cand02_gamma2"
+ },
+ "call_id": "call_d64e357422a95e39a9a90e38a6925cca",
+ "response": "{\"ok\": true, \"verdict\": \"rejected\", \"hit\": false, \"path\": \"total_T1_only (family not conserved: unassigned crystal/phonon-spectrum effect)\", \"reasons\": [\"T1 ratio 0.809 < 1.2 at some sigma {'5': 1.4628, '10': 0.9896, '20': 0.8086}\"], \"missing_checks\": [], \"paired_T1_ratio\": {\"per_sigma\": {\"5\": 1.4628, \"10\": 0.9896, \"20\": 0.8086}, \"min\": 0.8086}, \"family\": {\"window_cm1\": [361.4, 392.2], \"kabsch_rmsd_angstrom\": 0.0714, \"equivalent_labelings\": 4, \"variant_shell_atoms\": [0, 7, 12, 8, 13, 17], \"subspace_dim\": 4, \"principal_cosines\": [0.9891, 0.9791, 0.6373], \"conserved\": false, \"same_motion_outside_window\": [[71, 285.9], [79, 329.2], [88, 393.3], [89, 396.5], [90, 396.8], [91, 399.8]], \"gradient_fell\": false, \"gradient_ratio\": 1.1886, \"local_coupling_fell\": false, \"delta_rate_300K_s-1\": {\"total\": 5978.929058625014, \"family\": -38739.38594161045, \"unmatched\": 44718.31500023547}, \"mechanism_claim\": false, \"spread\": {\"parent\": 0.00554, \"variant\": 0.0029}, \"parent\": {\"modes\": [154, 155, 156, 157], \"frequencies_cm1\": [371.35, 371.49, 381.07, 382.25], \"rate_weighted_frequency_cm1\": 377.43, \"first_shell_participation\": [0.4612, 0.4603, 0.3977, 0.4008], \"gradient\": 1704.0825372437096, \"gradient_over_sqrt_p\": 2608.3074059903693, \"dE_dQ\": 6745.010911515502, \"dE_dQ_over_sqrt_p\": 10316.493899567293, \"dSOC_dQ\": 60.39929884696337, \"dSOC_dQ_over_sqrt_p\": 92.06233571316572, \"rate_300K_s-1\": 155904.31553893845, \"rate_fraction\": 0.274}, \"variant\": {\"modes\": [83, 84, 87], \"frequencies_cm1\": [364.33, 378.39, 391.21], \"rate_weighted_frequency_cm1\": 373.35, \"first_shell_participation\": [0.9399, 0.7729, 0.0129], \"gradient\": 2025.428436436015, \"gradient_over_sqrt_p\": 2802.780143527627, \"dE_dQ\": 5889.895949991171, \"dE_dQ_over_sqrt_p\": 7039.905272469532, \"dSOC_dQ\": 60.54983436133494, \"dSOC_dQ_over_sqrt_p\": 73.08105350599254, \"rate_300K_s-1\": 117164.929597328, \"rate_fraction\": 0.2038}}, \"checks\": {}, \"snapshot\": \"snap-14b3ad6a1a44afbb\", \"stale_parent\": false, \"stop\": {\"consecutive_rejections\": 11, \"rejections_limit\": true, \"incumbent_over_seed_min_sigma\": 1.0, \"gain_reached\": false, \"seed_over_vopc\": 2.0925, \"seed_too_slow\": false, \"stop\": true}, \"validator_receipt\": \"rcpt-f0670a4fa30c\", \"next\": \"when every variant of the round has a final verdict: judge_t1_loop(action='promote', ...)\"}\nGrounding unchanged since the previous tool result."
+}

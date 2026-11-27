@@ -1,0 +1,425 @@
+{
+ "source": "validator receipts (judge_t1_loop, El Agente commit 91594fcc), details.family; reported, not recomputed",
+ "definition": "Parent designed modes = SEED Gamma bands 154-157 (0-based phonopy band index), closed over near-degenerate partners within the window. First shell = V + 5 donor atoms (O + 4 S). Variant first shell mapped atom-by-atom by every same-element donor permutation whose Kabsch rmsd is within 0.1 A of the best; the labeling that best preserves the designed subspace is used ('equivalent_labelings' counts the ties). Variant family = variant Gamma modes inside [min-10, max+10] cm-1 of the parent family frequencies with >= 50% of their first-shell motion (mass-weighted) inside the parent family's first-shell subspace. Overlap = principal-angle cosines between the parent and variant first-shell subspaces (after the Kabsch rotation); 'conserved' requires the smallest of the first k cosines >= 0.7 (k = subspace_dim). Frequency proximity alone is never used.",
+ "uncertainty": "Equivalent labelings > 1 means the pseudo-symmetric VOS4 shell admits several atom mappings; principal cosines < 0.7 mean the family is NOT conserved and no one-to-one mode correspondence is claimed. 'spread' is the validator's numerical spread of the family gradient.",
+ "parent_family_mode_ids": [
+  "SEED:G111:q0.0.0:b154:re",
+  "SEED:G111:q0.0.0:b155:re",
+  "SEED:G111:q0.0.0:b156:re",
+  "SEED:G111:q0.0.0:b157:re"
+ ],
+ "salts": {
+  "R3_F": {
+   "receipt": "rcpt-d3d6401285af",
+   "signed_ts": "2026-10-25T22:17:44+00:00",
+   "parent_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "parent_frequencies_cm1": [
+    371.35,
+    371.49,
+    381.07,
+    382.25
+   ],
+   "variant_modes": [
+    79,
+    80
+   ],
+   "variant_frequencies_cm1": [
+    361.72,
+    381.36
+   ],
+   "parent_mode_ids": [
+    "SEED:G111:q0.0.0:b154:re",
+    "SEED:G111:q0.0.0:b155:re",
+    "SEED:G111:q0.0.0:b156:re",
+    "SEED:G111:q0.0.0:b157:re"
+   ],
+   "variant_mode_ids": [
+    "R3_F:G111:q0.0.0:b79:re",
+    "R3_F:G111:q0.0.0:b80:re"
+   ],
+   "principal_cosines": [
+    0.9935,
+    0.9888
+   ],
+   "subspace_dim": 4,
+   "conserved": false,
+   "window_cm1": [
+    361.4,
+    392.2
+   ],
+   "kabsch_rmsd_angstrom": 0.0709,
+   "equivalent_labelings": 4,
+   "variant_shell_atoms": [
+    0,
+    13,
+    7,
+    12,
+    8,
+    17
+   ],
+   "gradient_ratio": 1.0751,
+   "first_shell_participation_parent": [
+    0.4612,
+    0.4603,
+    0.3977,
+    0.4008
+   ],
+   "first_shell_participation_variant": [
+    0.9009,
+    0.8092
+   ],
+   "same_motion_outside_window": [
+    [
+     70,
+     285.8
+    ],
+    [
+     71,
+     286.9
+    ],
+    [
+     75,
+     328.5
+    ],
+    [
+     76,
+     332.6
+    ],
+    [
+     85,
+     395.1
+    ],
+    [
+     86,
+     400.4
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.0
+   },
+   "coupling_set": "main (= validator set)"
+  },
+  "R4_pCl": {
+   "receipt": "rcpt-88249bdecccf",
+   "signed_ts": "2026-11-06T07:11:56+00:00",
+   "parent_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "parent_frequencies_cm1": [
+    371.35,
+    371.49,
+    381.07,
+    382.25
+   ],
+   "variant_modes": [
+    330,
+    331,
+    332,
+    333,
+    334,
+    335
+   ],
+   "variant_frequencies_cm1": [
+    387.25,
+    387.53,
+    387.97,
+    388.12,
+    388.15,
+    388.38
+   ],
+   "parent_mode_ids": [
+    "SEED:G111:q0.0.0:b154:re",
+    "SEED:G111:q0.0.0:b155:re",
+    "SEED:G111:q0.0.0:b156:re",
+    "SEED:G111:q0.0.0:b157:re"
+   ],
+   "variant_mode_ids": [
+    "R4_pCl:G111:q0.0.0:b330:re",
+    "R4_pCl:G111:q0.0.0:b331:re",
+    "R4_pCl:G111:q0.0.0:b332:re",
+    "R4_pCl:G111:q0.0.0:b333:re",
+    "R4_pCl:G111:q0.0.0:b334:re",
+    "R4_pCl:G111:q0.0.0:b335:re"
+   ],
+   "principal_cosines": [
+    0.9965,
+    0.9178,
+    0.7338,
+    0.5487
+   ],
+   "subspace_dim": 4,
+   "conserved": false,
+   "window_cm1": [
+    361.4,
+    392.2
+   ],
+   "kabsch_rmsd_angstrom": 0.1465,
+   "equivalent_labelings": 2,
+   "variant_shell_atoms": [
+    0,
+    13,
+    8,
+    12,
+    7,
+    17
+   ],
+   "gradient_ratio": 0.9545,
+   "first_shell_participation_parent": [
+    0.4612,
+    0.4603,
+    0.3977,
+    0.4008
+   ],
+   "first_shell_participation_variant": [
+    0.0631,
+    0.0606,
+    0.0375,
+    0.322,
+    0.2955,
+    0.0081
+   ],
+   "same_motion_outside_window": [
+    [
+     282,
+     277.3
+    ],
+    [
+     284,
+     278.1
+    ],
+    [
+     285,
+     278.3
+    ],
+    [
+     302,
+     316.2
+    ],
+    [
+     309,
+     326.8
+    ],
+    [
+     310,
+     327.0
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 1e-05
+   },
+   "coupling_set": "validator_cut800"
+  },
+  "R4_pBr": {
+   "receipt": "rcpt-384112a32734",
+   "signed_ts": "2026-11-02T09:30:10+00:00",
+   "parent_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "parent_frequencies_cm1": [
+    371.35,
+    371.49,
+    381.07,
+    382.25
+   ],
+   "variant_modes": [
+    168,
+    169,
+    172
+   ],
+   "variant_frequencies_cm1": [
+    373.55,
+    373.98,
+    387.1
+   ],
+   "parent_mode_ids": [
+    "SEED:G111:q0.0.0:b154:re",
+    "SEED:G111:q0.0.0:b155:re",
+    "SEED:G111:q0.0.0:b156:re",
+    "SEED:G111:q0.0.0:b157:re"
+   ],
+   "variant_mode_ids": [
+    "R4_pBr:G111:q0.0.0:b168:re",
+    "R4_pBr:G111:q0.0.0:b169:re",
+    "R4_pBr:G111:q0.0.0:b172:re"
+   ],
+   "principal_cosines": [
+    0.9947,
+    0.8905,
+    0.0802
+   ],
+   "subspace_dim": 4,
+   "conserved": false,
+   "window_cm1": [
+    361.4,
+    392.2
+   ],
+   "kabsch_rmsd_angstrom": 0.0581,
+   "equivalent_labelings": 4,
+   "variant_shell_atoms": [
+    0,
+    12,
+    8,
+    13,
+    7,
+    17
+   ],
+   "gradient_ratio": 0.8161,
+   "first_shell_participation_parent": [
+    0.4612,
+    0.4603,
+    0.3977,
+    0.4008
+   ],
+   "first_shell_participation_variant": [
+    0.7607,
+    0.0004,
+    0.0129
+   ],
+   "same_motion_outside_window": [
+    [
+     141,
+     279.4
+    ],
+    [
+     143,
+     281.5
+    ],
+    [
+     144,
+     286.4
+    ],
+    [
+     145,
+     286.8
+    ],
+    [
+     147,
+     298.8
+    ],
+    [
+     158,
+     327.3
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.0046
+   },
+   "coupling_set": "validator_cut800"
+  },
+  "R5_pI": {
+   "receipt": "rcpt-f0670a4fa30c",
+   "signed_ts": "2026-11-12T02:39:18+00:00",
+   "parent_modes": [
+    154,
+    155,
+    156,
+    157
+   ],
+   "parent_frequencies_cm1": [
+    371.35,
+    371.49,
+    381.07,
+    382.25
+   ],
+   "variant_modes": [
+    83,
+    84,
+    87
+   ],
+   "variant_frequencies_cm1": [
+    364.33,
+    378.39,
+    391.21
+   ],
+   "parent_mode_ids": [
+    "SEED:G111:q0.0.0:b154:re",
+    "SEED:G111:q0.0.0:b155:re",
+    "SEED:G111:q0.0.0:b156:re",
+    "SEED:G111:q0.0.0:b157:re"
+   ],
+   "variant_mode_ids": [
+    "R5_pI:G111:q0.0.0:b83:re",
+    "R5_pI:G111:q0.0.0:b84:re",
+    "R5_pI:G111:q0.0.0:b87:re"
+   ],
+   "principal_cosines": [
+    0.9891,
+    0.9791,
+    0.6373
+   ],
+   "subspace_dim": 4,
+   "conserved": false,
+   "window_cm1": [
+    361.4,
+    392.2
+   ],
+   "kabsch_rmsd_angstrom": 0.0714,
+   "equivalent_labelings": 4,
+   "variant_shell_atoms": [
+    0,
+    7,
+    12,
+    8,
+    13,
+    17
+   ],
+   "gradient_ratio": 1.1886,
+   "first_shell_participation_parent": [
+    0.4612,
+    0.4603,
+    0.3977,
+    0.4008
+   ],
+   "first_shell_participation_variant": [
+    0.9399,
+    0.7729,
+    0.0129
+   ],
+   "same_motion_outside_window": [
+    [
+     71,
+     285.9
+    ],
+    [
+     79,
+     329.2
+    ],
+    [
+     88,
+     393.3
+    ],
+    [
+     89,
+     396.5
+    ],
+    [
+     90,
+     396.8
+    ],
+    [
+     91,
+     399.8
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.0029
+   },
+   "coupling_set": "main (= validator set)"
+  }
+ }
+}

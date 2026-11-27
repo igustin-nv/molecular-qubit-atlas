@@ -1,0 +1,66 @@
+{
+ "salt": "SEED",
+ "files": {
+  "couplings_judged": {
+   "file": "couplings_judged.json",
+   "original": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings.json",
+   "sha256": "54787d7d2cac9b2a8c2148ddb99fa8fed1616877c40e548a0825592c1d1761db"
+  },
+  "displacement_manifest_judged": {
+   "file": "displacement_manifest_judged.json",
+   "original": "gamma2/VOdmit2_ewald/excited_state_displacements_manifest.json",
+   "sha256": "32ec207a64dfc7b95be1f2428f92743143463a322afb51c31d0f94295344b46e"
+  },
+  "phonopy_params": {
+   "file": "phonopy_params.yaml",
+   "original": "calculations/periodic_dft_VOdmit2/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "ff0379d8d888b4d5955c51eaf490eabace235ec9940f93650a3630100c5f4620"
+  },
+  "couplings_judged_step2": {
+   "file": "couplings_judged_step2.json",
+   "original": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings_step2.json",
+   "sha256": "f3925940b4637b99593b945bcf87d37502949c552aeff302b41589871be6a3ae"
+  },
+  "couplings_judged_replicate1": {
+   "file": "couplings_judged_replicate1.json",
+   "original": "calculations/orca_seed_rep2/sweep/excited_state_couplings.json",
+   "sha256": "1f0af288ba7abb302c075b680c0d2e187d5a4f078d637df5a04ee95a2729a22f"
+  },
+  "reported_T1_tool_output": {
+   "file": "reported/excited_state_relaxation_VOdmit2_ewald_central_s10_0.345T.json",
+   "original": "gamma2/VOdmit2_ewald/sweep/excited_state_relaxation_VOdmit2_ewald_central_s10_0.345T.json",
+   "sha256": "a8dcf88f9c0bd215fa6bd04bce44173158c6ffb0c40e3eeeb0265163cfdb5a25"
+  },
+  "couplings_dense": {
+   "file": "couplings_judged.json",
+   "original": "gamma2/VOdmit2_ewald/sweep/excited_state_couplings.json",
+   "sha256": "54787d7d2cac9b2a8c2148ddb99fa8fed1616877c40e548a0825592c1d1761db"
+  },
+  "displacement_manifest_dense": {
+   "file": "displacement_manifest_judged.json",
+   "original": "gamma2/VOdmit2_ewald/excited_state_displacements_manifest.json",
+   "sha256": "32ec207a64dfc7b95be1f2428f92743143463a322afb51c31d0f94295344b46e"
+  },
+  "orca_embedding.pc": {
+   "file": "orca/embedding.pc",
+   "original": "gamma2/VOdmit2_ewald/orca/embedding.pc",
+   "sha256": "16289ff53e6b1373d9be05000ba282ec787213cad06af4e57316dfa773a3104e"
+  },
+  "orca_start_orbitals.inp": {
+   "file": "orca/start_orbitals.inp",
+   "original": "gamma2/VOdmit2_ewald/orca/start_orbitals.inp",
+   "sha256": "d0645d3c8a7ec25d127ac61f63b837b924131dbf7a24b93c6e38c1134148e5d4"
+  },
+  "orca_reference.inp": {
+   "file": "orca/reference.inp",
+   "original": "gamma2/VOdmit2_ewald/orca/reference.inp",
+   "sha256": "9822bc5ed2883344429a2dc8aaaed6c558247d6c88725985c6a0d4dea1292dda"
+  },
+  "orca_sweep_template.inp": {
+   "file": "orca/sweep_template.inp",
+   "original": "gamma2/VOdmit2_ewald/orca/sweep_template.inp",
+   "sha256": "2875c365591ae6e9ba1665b9a57745c1734a9d508d743a6a4e09d1c0e6af7451"
+  }
+ },
+ "validator_receipt": "rcpt-72d672d9683b"
+}

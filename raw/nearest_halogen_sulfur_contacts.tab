@@ -1,0 +1,4 @@
+salt_id	halogen	halogen_atom	sulfur_atom	sulfur_class	x_s_distance_A	c_x_s_angle_deg	contacted_s_to_nearest_v_A	shortest_any_x_to_v_bound_s_A	c_x_v_bound_s_angle_deg
+"R4_pCl"	"Cl"	425	418	"outer-ring"	3.512460	133.2480	4.979094	3.878163	74.6523
+"R4_pBr"	"Br"	214	192	"V-bound"	3.244693	176.3489	2.409675	3.244693	176.3489
+"R5_pI"	"I"	106	98	"outer-ring"	3.862439	73.5598	4.749019	4.210666	68.3003

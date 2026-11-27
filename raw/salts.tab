@@ -1,0 +1,18 @@
+salt_id	label	round	atoms_per_cell	V_anions_per_cell	fold_ligand1_deg	fold_ligand2_deg	max_fold_deg	dd1_cm1	dd2_cm1	dd3_upper_dpi_cm1	dd4_cm1
+"SEED"	"(PPh4)2[VO(dmit)2] (seed)"	0	216	2	15.4	15.3	15.4	22739	23106	24017	34365
+"R1_DMID_m1"	"dmid ligand (model 1)"	1	216	2	37.2	7.3	37.2	21592	21936	22577	33490
+"R1_DMID_m2"	"dmid ligand (model 2)"	1	216	2	37.3	7.7	37.3	21479	22003	22543	33504
+"R1_C3S5_m1"	"C3S5 isomer (model 1)"	1	216	2	35.3	11.5	35.3	22159	22391	23760	33898
+"R1_C3S5_m2"	"C3S5 isomer (model 2)"	1	216	2	35.6	12.0	35.6	22253	22312	23747	33929
+"R1_C5H6S4"	"C5H6S4 ligand"	1	268	2	23.5	22.7	23.5	22834	23549	24685	34020
+"HOST_MOO"	"V in (PPh4)2[MoO(dmit)2] host"	1	216	1	14.9	14.9	14.9	22792	22966	23963	34391
+"R2_NEt4"	"NEt4+ counterion"	2	76	1	13.8	32.5	32.5	21823	22339	22617	33846
+"R2_AsPh4"	"AsPh4+ counterion"	2	216	2	14.0	30.9	30.9	22092	22632	23320	34552
+"R3_F"	"para-F cation"	3	108	1	32.9	14.2	32.9	22160	22374	22539	33778
+"R3_CN"	"para-CN cation"	3	220	2	30.0	9.2	30.0	21611	22424	23019	34096
+"R4_mF"	"meta-F cation"	4	216	2	11.8	36.5	36.5	21504	21887	22364	33608
+"R4_pCl"	"para-Cl cation"	4	432	4	2.8	14.2	14.2	21448	21712	24542	34226
+"R4_pBr"	"para-Br cation"	4	216	2	34.4	9.2	34.4	21417	22558	23111	33683
+"R5_pI"	"para-I cation"	5	108	1	39.6	6.5	39.6	21428	21834	22142	33021
+"R6_mBr"	"meta-Br cation"	6	432	4	19.5	20.9	20.9	21912	22241	23955	34274
+"R6_4CCH"	"para-ethynyl cation"	6	448	4	16.4	22.3	22.3	21268	21388	24476	34625

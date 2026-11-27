@@ -1,0 +1,57 @@
+[
+ {
+  "check": "SEED/gamma/main: stored dV vs projection of direction couplings on exported vectors",
+  "max_abs_diff_cm1": 3.410605131648481e-13,
+  "max_abs_dV_cm1": 2355.696341776498
+ },
+ {
+  "check": "SEED|gamma|main|s2: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 3.18302736918874e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "SEED|gamma|main|s3: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.5374608111017968e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "SEED|gamma|main|s5: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.5167218915258067e-16,
+  "rel_total_diff": 4.440892098500626e-16
+ },
+ {
+  "check": "SEED|gamma|main|s7: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.4772418267157244e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "SEED|gamma|main|s10: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.3103471004685685e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "SEED|gamma|main|s15: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 3.024671247825508e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "SEED|gamma|main|s20: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 1.7986008162890553e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ },
+ {
+  "check": "SEED|gamma|main|s30: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.4843294614558237e-16,
+  "rel_total_diff": 0.0
+ },
+ {
+  "check": "SEED/dense: enumerated modes identical to t1_recompute.cluster_modes",
+  "passed": true,
+  "n_modes": 1552
+ },
+ {
+  "check": "SEED|dense|main|s5: pair matrix vs deposited gamma2_powder",
+  "max_rel_pair_diff": 2.716415990981672e-16,
+  "rel_total_diff": 2.220446049250313e-16
+ }
+]

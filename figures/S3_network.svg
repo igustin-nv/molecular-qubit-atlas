@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="238.110236pt" viewBox="0 0 510.23622 238.110236" version="1.1">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 238.110236  L 510.23622 238.110236  L 510.23622 0  L 0 0  z " fill="#ffffff" />
+  </g>
+  <g id="c · CPU core-hours in the variant pipelines, including the parent"><g id="Plot"><g>
+   <g id="patch_2">
+    <path d="M 107.716535 215.433071  L 419.527559 215.433071  L 419.527559 170.07874  L 107.716535 170.07874  z " fill="#ffffff" />
+   </g>
+   <g id="patch_3">
+    <path d="M 107.716535 173.707087  L 396.645706 173.707087  L 396.645706 181.568504  L 107.716535 181.568504  z " clip-path="url(#p6051b1f4b9)" fill="#397fa5" />
+   </g>
+   <g id="patch_4">
+    <path d="M 107.716535 188.825197  L 249.918315 188.825197  L 249.918315 196.686614  L 107.716535 196.686614  z " clip-path="url(#p6051b1f4b9)" fill="#9870bc" />
+   </g>
+   <g id="patch_5">
+    <path d="M 107.716535 203.943307  L 109.902838 203.943307  L 109.902838 211.804724  L 107.716535 211.804724  z " clip-path="url(#p6051b1f4b9)" fill="#b85f87" />
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mb45d6f1f2e" d="M 0 0  L 0 2.3  " stroke="#14263d" stroke-width="0.55" />
+      </defs>
+      <g>
+       <use xlink:href="#mb45d6f1f2e" x="107.716535" y="215.433071" fill="#14263d" stroke="#14263d" stroke-width="0.55" />
+      </g>
+     </g>
+     <g id="text_1">
+      <text x="107.716535" y="225.129852" transform="rotate(-0 107.716535 225.129852)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mb45d6f1f2e" x="180.230727" y="215.433071" fill="#14263d" stroke="#14263d" stroke-width="0.55" />
+      </g>
+     </g>
+     <g id="text_2">
+      <text x="180.230727" y="225.129852" transform="rotate(-0 180.230727 225.129852)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">100,000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mb45d6f1f2e" x="252.744919" y="215.433071" fill="#14263d" stroke="#14263d" stroke-width="0.55" />
+      </g>
+     </g>
+     <g id="text_3">
+      <text x="252.744919" y="225.129852" transform="rotate(-0 252.744919 225.129852)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">200,000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mb45d6f1f2e" x="325.25911" y="215.433071" fill="#14263d" stroke="#14263d" stroke-width="0.55" />
+      </g>
+     </g>
+     <g id="text_4">
+      <text x="325.25911" y="225.129852" transform="rotate(-0 325.25911 225.129852)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">300,000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb45d6f1f2e" x="397.773302" y="215.433071" fill="#14263d" stroke="#14263d" stroke-width="0.55" />
+      </g>
+     </g>
+     <g id="text_5">
+      <text x="397.773302" y="225.129852" transform="rotate(-0 397.773302 225.129852)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="middle">400,000</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6" />
+     <g id="text_6">
+      <text x="105.616535" y="180.286186" transform="rotate(-0 105.616535 180.286186)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">Phonons</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7" />
+     <g id="text_7">
+      <text x="105.616535" y="195.404296" transform="rotate(-0 105.616535 195.404296)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">Structures</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8" />
+     <g id="text_8">
+      <text x="105.616535" y="210.522406" transform="rotate(-0 105.616535 210.522406)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="end">Electronic response</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 107.716535 215.433071  L 419.527559 215.433071  " fill="none" stroke="#263c54" stroke-width="0.62" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="text_9">
+    <text x="399.645706" y="179.447405" transform="rotate(-0 399.645706 179.447405)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">398,445</text>
+   </g>
+   <g id="text_10">
+    <text x="252.918315" y="194.565515" transform="rotate(-0 252.918315 194.565515)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">196,102</text>
+   </g>
+   <g id="text_11">
+    <text x="112.902838" y="209.683625" transform="rotate(-0 112.902838 209.683625)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">3,015</text>
+   </g>
+  </g>
+  </g><g id="Heading"><g>
+   <text x="4.393701" y="158.497699" transform="rotate(-0 4.393701 158.497699)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">c</text>
+  </g>
+  <g>
+   <text x="18.425197" y="158.234262" transform="rotate(-0 18.425197 158.234262)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">CPU core-hours in the variant pipelines, including the parent</text>
+  </g>
+ </g></g><g id="a · The forecast preceded the first packing run"><g id="Marks and guides"><g>
+   <path d="M 17.007874 36.850394  L 266.456693 36.850394  " fill="none" stroke="#aab8bc" stroke-width="0.6" stroke-linecap="square" />
+  </g>
+  <g>
+   <path d="M 82.204724 48.188976  L 82.204724 133.228346  " fill="none" stroke="#d9b1c3" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g>
+   <path d="M 82.204724 48.188976  L 82.204724 48.188976  " fill="none" stroke="#263c54" stroke-width="0.6" stroke-linecap="square" />
+   <defs>
+    <path id="m3139e1fa02" d="M 0 1.3  C 0.344764 1.3 0.675454 1.163024 0.919239 0.919239  C 1.163024 0.675454 1.3 0.344764 1.3 0  C 1.3 -0.344764 1.163024 -0.675454 0.919239 -0.919239  C 0.675454 -1.163024 0.344764 -1.3 0 -1.3  C -0.344764 -1.3 -0.675454 -1.163024 -0.919239 -0.919239  C -1.163024 -0.675454 -1.3 -0.344764 -1.3 0  C -1.3 0.344764 -1.163024 0.675454 -0.919239 0.919239  C -0.675454 1.163024 -0.344764 1.3 0 1.3  z " stroke="#000000" stroke-opacity="0" />
+   </defs>
+   <g>
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="48.188976" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="48.188976" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+   </g>
+  </g>
+  <g>
+   <path d="M 82.204724 69.448819  L 82.204724 69.448819  " fill="none" stroke="#263c54" stroke-width="0.6" stroke-linecap="square" />
+   <g>
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="69.448819" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="69.448819" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+   </g>
+  </g>
+  <g>
+   <path d="M 82.204724 90.708661  L 82.204724 90.708661  " fill="none" stroke="#263c54" stroke-width="0.6" stroke-linecap="square" />
+   <g>
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="90.708661" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="90.708661" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+   </g>
+  </g>
+  <g>
+   <path d="M 82.204724 111.968504  L 82.204724 111.968504  " fill="none" stroke="#263c54" stroke-width="0.6" stroke-linecap="square" />
+   <g>
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="111.968504" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="111.968504" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+   </g>
+  </g>
+  <g>
+   <path d="M 82.204724 133.228346  L 82.204724 133.228346  " fill="none" stroke="#263c54" stroke-width="0.6" stroke-linecap="square" />
+   <g>
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="133.228346" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+    <use xlink:href="#m3139e1fa02" x="82.204724" y="133.228346" fill="#b85f87" stroke="#000000" stroke-opacity="0" />
+   </g>
+  </g>
+  </g><g id="Heading"><g>
+   <text x="4.393701" y="11.096125" transform="rotate(-0 4.393701 11.096125)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">a</text>
+  </g>
+  <g>
+   <text x="18.425197" y="10.832687" transform="rotate(-0 18.425197 10.832687)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">The forecast preceded the first packing run</text>
+  </g>
+  </g><g id="Labels"><g>
+   <text x="17.007874" y="30.157707" transform="rotate(-0 17.007874 30.157707)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Time (UTC)</text>
+  </g>
+  <g>
+   <text x="93.543307" y="30.156066" transform="rotate(-0 93.543307 30.156066)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Recorded action</text>
+  </g>
+  <g>
+   <text x="17.007874" y="49.998586" transform="rotate(-0 17.007874 49.998586)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">6 Nov 22:36</text>
+  </g>
+  <g>
+   <text x="93.543307" y="50.000226" transform="rotate(-0 93.543307 50.000226)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Iodine test approved at any fold</text>
+  </g>
+  <g>
+   <text x="17.007874" y="71.258428" transform="rotate(-0 17.007874 71.258428)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">6 Nov 22:40</text>
+  </g>
+  <g>
+   <text x="93.543307" y="71.260069" transform="rotate(-0 93.543307 71.260069)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Discovery agent registered forecast</text>
+  </g>
+  <g>
+   <text x="17.007874" y="92.518271" transform="rotate(-0 17.007874 92.518271)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">6 Nov 22:51</text>
+  </g>
+  <g>
+   <text x="93.543307" y="92.519911" transform="rotate(-0 93.543307 92.519911)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Clari started the packing search</text>
+  </g>
+  <g>
+   <text x="17.007874" y="113.778113" transform="rotate(-0 17.007874 113.778113)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">12 Nov 00:12</text>
+  </g>
+  <g>
+   <text x="93.543307" y="113.781941" transform="rotate(-0 93.543307 113.781941)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Discovery agent requested ORCA results</text>
+  </g>
+  <g>
+   <text x="17.007874" y="135.037956" transform="rotate(-0 17.007874 135.037956)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">12 Nov 02:39</text>
+  </g>
+  <g>
+   <text x="93.543307" y="135.039596" transform="rotate(-0 93.543307 135.039596)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Validator signed result (5.2 days later)</text>
+  </g>
+  </g></g><g id="b · Signed iodine result at the zone centre"><g id="Marks and guides"><g>
+   <path d="M 294.80315 36.850394  L 504.566929 36.850394  " fill="none" stroke="#aab8bc" stroke-width="0.6" stroke-linecap="square" />
+  </g>
+  <g>
+   <path d="M 294.80315 116.220472  L 504.566929 116.220472  " fill="none" stroke="#aab8bc" stroke-width="0.6" stroke-linecap="square" />
+  </g>
+  </g><g id="Heading"><g>
+   <text x="282.188976" y="11.096125" transform="rotate(-0 282.188976 11.096125)" fill="#14263d" font="700 10px 'Arial', 'DejaVu Sans'" text-anchor="start">b</text>
+  </g>
+  <g>
+   <text x="296.220472" y="10.832687" transform="rotate(-0 296.220472 10.832687)" fill="#14263d" font="700 9px 'Arial', 'DejaVu Sans'" text-anchor="start">Signed iodine result at the zone centre</text>
+  </g>
+  </g><g id="Labels"><g>
+   <text x="300.472441" y="52.833231" transform="rotate(-0 300.472441 52.833231)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Linewidth</text>
+  </g>
+  <g>
+   <text x="371.338583" y="52.875888" transform="rotate(-0 371.338583 52.875888)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Spin lifetime</text>
+  </g>
+  <g>
+   <text x="439.370079" y="52.875888" transform="rotate(-0 439.370079 52.875888)" fill="#14263d" font="7px 'Arial', 'DejaVu Sans'" text-anchor="start">Iodine / parent</text>
+  </g>
+  <g>
+   <text x="300.472441" y="69.944512" transform="rotate(-0 300.472441 69.944512)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="start">5 cm⁻¹</text>
+  </g>
+  <g>
+   <text x="371.338583" y="69.955496" transform="rotate(-0 371.338583 69.955496)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="start">2.931 µs</text>
+  </g>
+  <g>
+   <text x="439.370079" y="70.001559" transform="rotate(-0 439.370079 70.001559)" fill="#14263d" font="700 7.6px 'Arial', 'DejaVu Sans'" text-anchor="start">1.4628×</text>
+  </g>
+  <g>
+   <text x="300.472441" y="86.952386" transform="rotate(-0 300.472441 86.952386)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="start">10 cm⁻¹</text>
+  </g>
+  <g>
+   <text x="371.338583" y="86.96337" transform="rotate(-0 371.338583 86.96337)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="start">1.739 µs</text>
+  </g>
+  <g>
+   <text x="439.370079" y="87.009433" transform="rotate(-0 439.370079 87.009433)" fill="#14263d" font="700 7.6px 'Arial', 'DejaVu Sans'" text-anchor="start">0.9896×</text>
+  </g>
+  <g>
+   <text x="300.472441" y="103.96026" transform="rotate(-0 300.472441 103.96026)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="start">20 cm⁻¹</text>
+  </g>
+  <g>
+   <text x="371.338583" y="103.971244" transform="rotate(-0 371.338583 103.971244)" fill="#14263d" font="7.4px 'Arial', 'DejaVu Sans'" text-anchor="start">1.455 µs</text>
+  </g>
+  <g>
+   <text x="439.370079" y="104.017307" transform="rotate(-0 439.370079 104.017307)" fill="#14263d" font="700 7.6px 'Arial', 'DejaVu Sans'" text-anchor="start">0.8086×</text>
+  </g>
+  </g></g></g>
+ <defs>
+  <clipPath id="p6051b1f4b9">
+   <rect x="107.716535" y="170.07874" width="311.811024" height="45.354331" />
+  </clipPath>
+ </defs>
+</svg>

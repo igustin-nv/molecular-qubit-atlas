@@ -1,0 +1,259 @@
+{
+ "artifacts": [
+  {
+   "path": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_couplings.json",
+   "sha256": "9df3be94dcbc2e3bcae24b4c0d429a573ecfca7d9aeca1e7cf0df0a10f773065"
+  },
+  {
+   "path": "calculations/orca_R1_C3S5_m1/gamma2/excited_state_displacements_manifest.json",
+   "sha256": "d5940d00aa2be0ee50882c4e85de0fc40e5d963c89662ca22116a03db614768f"
+  },
+  {
+   "path": "calculations/periodic_dft_R1_C3S5/m1/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "cd816aa38bd6883e1a79f3d05187f0fdf00ca579c03bca9c544baf3bd07bd969"
+  },
+  {
+   "path": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_couplings_step2.json",
+   "sha256": "680147e1ed8d34f235e0000f9d542158190c740880505ce3f86092a6142b165a"
+  },
+  {
+   "path": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_relaxation_R1_C3S5_m1_0.345T.json",
+   "sha256": "a2254b5b0ab19e4bf4173aca48d5e3d10a24de44ac5fba36ac1d57538d61606b"
+  }
+ ],
+ "candidate": "R1_C3S5",
+ "details": {
+  "band_s": {
+   "10": [
+    1.4636796927033733e-06,
+    1.4850473291240141e-06
+   ],
+   "20": [
+    1.1171700041171746e-06,
+    1.1286580079390382e-06
+   ],
+   "5": [
+    2.1766235262460026e-06,
+    2.188930000102847e-06
+   ]
+  },
+  "calculation_dirs": [
+   "calculations/periodic_dft_R1_C3S5",
+   "calculations/orca_R1_C3S5_m1",
+   "calculations/orca_R1_C3S5_m2"
+  ],
+  "candidate": "R1_C3S5",
+  "checks": {},
+  "coupling_sets": [
+   "main",
+   "step2"
+  ],
+  "designed_modes": [
+   155,
+   156,
+   157
+  ],
+  "family": {
+   "conserved": false,
+   "delta_rate_300K_s-1": {
+    "family": 6829.19575985035,
+    "total": 114280.66098075139,
+    "unmatched": 107451.46522090104
+   },
+   "equivalent_labelings": 4,
+   "gradient_fell": false,
+   "gradient_ratio": 1.0252,
+   "kabsch_rmsd_angstrom": 0.0783,
+   "local_coupling_fell": false,
+   "mechanism_claim": false,
+   "parent": {
+    "dE_dQ": 6745.010911515502,
+    "dE_dQ_over_sqrt_p": 10316.493899567293,
+    "dSOC_dQ": 60.39929884696337,
+    "dSOC_dQ_over_sqrt_p": 92.06233571316572,
+    "first_shell_participation": [
+     0.4612,
+     0.4603,
+     0.3977,
+     0.4008
+    ],
+    "frequencies_cm1": [
+     371.35,
+     371.49,
+     381.07,
+     382.25
+    ],
+    "gradient": 1704.0825372437096,
+    "gradient_over_sqrt_p": 2608.3074059903693,
+    "modes": [
+     154,
+     155,
+     156,
+     157
+    ],
+    "rate_300K_s-1": 155904.31553893845,
+    "rate_fraction": 0.274,
+    "rate_weighted_frequency_cm1": 377.43
+   },
+   "principal_cosines": [
+    0.9957,
+    0.9931,
+    0.8284,
+    0.6391
+   ],
+   "same_motion_outside_window": [
+    [
+     139,
+     273.7
+    ],
+    [
+     140,
+     285.5
+    ],
+    [
+     141,
+     286.0
+    ],
+    [
+     142,
+     288.6
+    ],
+    [
+     144,
+     289.9
+    ],
+    [
+     145,
+     290.3
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.00792
+   },
+   "subspace_dim": 4,
+   "variant": {
+    "dE_dQ": 6301.628254307063,
+    "dE_dQ_over_sqrt_p": 12798.161856615645,
+    "dSOC_dQ": 52.71483304787548,
+    "dSOC_dQ_over_sqrt_p": 103.63463262018097,
+    "first_shell_participation": [
+     0.4112,
+     0.4144,
+     0.3316,
+     0.3292,
+     0.014,
+     0.0939
+    ],
+    "frequencies_cm1": [
+     374.55,
+     374.57,
+     380.56,
+     380.57,
+     385.12,
+     392.15
+    ],
+    "gradient": 1747.100029447178,
+    "gradient_over_sqrt_p": 3204.0121574108975,
+    "modes": [
+     154,
+     155,
+     156,
+     157,
+     158,
+     165
+    ],
+    "rate_300K_s-1": 162733.5112987888,
+    "rate_fraction": 0.2382,
+    "rate_weighted_frequency_cm1": 376.9
+   },
+   "variant_shell_atoms": [
+    16,
+    2,
+    3,
+    0,
+    1,
+    17
+   ],
+   "window_cm1": [
+    361.5,
+    392.2
+   ]
+  },
+  "files": {
+   "couplings": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R1_C3S5_m1/gamma2/excited_state_displacements_manifest.json",
+   "phonopy_params": "calculations/periodic_dft_R1_C3S5/m1/phonons_1x1x1/phonopy_params.yaml",
+   "step2": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_couplings_step2.json",
+   "t1": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_relaxation_R1_C3S5_m1_0.345T.json"
+  },
+  "hit": false,
+  "kind": "variant",
+  "move": "ligand_edit",
+  "paired_ratio": {
+   "min": 0.6209,
+   "per_sigma": {
+    "10": 0.8327,
+    "20": 0.6209,
+    "5": 1.0864
+   }
+  },
+  "parent": "SEED",
+  "parent_band_s": {
+   "10": [
+    1.7444228796607285e-06,
+    1.7578235394847346e-06
+   ],
+   "20": [
+    1.790166831956353e-06,
+    1.7995403757752375e-06
+   ],
+   "5": [
+    1.9916221293213874e-06,
+    2.0037204891846524e-06
+   ]
+  },
+  "parent_snapshot": "snap-12ad61a2efeb473a",
+  "path": "total_T1_only (family not conserved: unassigned crystal/phonon-spectrum effect)",
+  "reasons": [
+   "T1 ratio 0.621 < 1.2 at some sigma {'5': 1.0864, '10': 0.8327, '20': 0.6209}"
+  ],
+  "snapshot": "snap-905a73f64a0470ed",
+  "spec": {
+   "couplings": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R1_C3S5_m1/gamma2/excited_state_displacements_manifest.json",
+   "phonon_dir": "calculations/periodic_dft_R1_C3S5/m1/phonons_1x1x1",
+   "replicates": [],
+   "t1": "calculations/orca_R1_C3S5_m1/gamma2/sweep/excited_state_relaxation_R1_C3S5_m1_0.345T.json"
+  },
+  "stale_parent": false,
+  "structure_source": "deposited_disordered",
+  "t1_s": {
+   "10": 1.4636796927033733e-06,
+   "20": 1.1171700041171746e-06,
+   "5": 2.1766235262460026e-06
+  },
+  "top_modes": [
+   155,
+   154,
+   153
+  ],
+  "verdict": "rejected"
+ },
+ "gate": "loop_accept",
+ "id": "rcpt-240d905c98f9",
+ "kind": "validator_receipt",
+ "sig": "f2ca78c8b0097f3d9304785792ce3be11bbfdd40c94bf3653856d07e21f92507",
+ "summary": "R1_C3S5 vs SEED: rejected; paired T1 ratio min 0.621; family not conserved, gradient x1.0252; T1 ratio 0.621 < 1.2 at some sigma {'5': 1.0864, '10': 0.8327, '20': 0.6209}",
+ "ts": "2026-10-18T03:05:26+00:00",
+ "v": 1,
+ "validator": "t1_loop_judge",
+ "values": [
+  {
+   "kind": "T1_300K_s",
+   "tol": 0.0,
+   "value": 1.4636796927033733e-06
+  }
+ ],
+ "verdict": "fail"
+}

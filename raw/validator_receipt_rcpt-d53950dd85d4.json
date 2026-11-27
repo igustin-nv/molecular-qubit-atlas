@@ -1,0 +1,280 @@
+{
+ "artifacts": [
+  {
+   "path": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_couplings.json",
+   "sha256": "688136821823a9e93cd948a9acbd079657bf734c68e8e46b179137a8b8186d7c"
+  },
+  {
+   "path": "calculations/orca_R1_C5H6S4_m2/gamma2/excited_state_displacements_manifest.json",
+   "sha256": "4ddf7eab1a2170f7c01830d3a7d4f4e645bc6ab1fc09a0fca6e823bb92244c86"
+  },
+  {
+   "path": "calculations/periodic_dft_R1_C5H6S4/phonons_m2_1x1x1/phonopy_params.yaml",
+   "sha256": "81340ab7ec2db7865ac2c8b6257f6e401fffb27b7a353279c84d31adcbdef027"
+  },
+  {
+   "path": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_couplings_step2.json",
+   "sha256": "8c7a85463be738d0075fdba75aacd4d4830e4e8dcac4a70db75b22718d6365ae"
+  },
+  {
+   "path": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_relaxation_R1_C5H6S4_m2_0.345T.json",
+   "sha256": "12bc7503f9e2ec5115ab4a605be0698a311027219657487f37b2b6cf4ea0c2c2"
+  }
+ ],
+ "candidate": "R1_C5H6S4",
+ "details": {
+  "band_s": {
+   "10": [
+    1.4493332815509544e-06,
+    1.4618634612968669e-06
+   ],
+   "20": [
+    1.2796633559286716e-06,
+    1.2883513152074317e-06
+   ],
+   "5": [
+    1.7171238156481938e-06,
+    1.7356885100381425e-06
+   ]
+  },
+  "calculation_dirs": [
+   "calculations/periodic_dft_R1_C5H6S4",
+   "calculations/orca_R1_C5H6S4_m2"
+  ],
+  "candidate": "R1_C5H6S4",
+  "checks": {},
+  "coupling_sets": [
+   "main",
+   "step2"
+  ],
+  "designed_modes": [
+   155,
+   156,
+   157
+  ],
+  "family": {
+   "conserved": true,
+   "delta_rate_300K_s-1": {
+    "family": -82826.76614779086,
+    "total": 115129.48629449145,
+    "unmatched": 197956.2524422823
+   },
+   "equivalent_labelings": 2,
+   "gradient_fell": false,
+   "gradient_ratio": 1.1102,
+   "kabsch_rmsd_angstrom": 0.0775,
+   "local_coupling_fell": false,
+   "mechanism_claim": false,
+   "parent": {
+    "dE_dQ": 6745.010911515502,
+    "dE_dQ_over_sqrt_p": 10316.493899567293,
+    "dSOC_dQ": 60.39929884696337,
+    "dSOC_dQ_over_sqrt_p": 92.06233571316572,
+    "first_shell_participation": [
+     0.4612,
+     0.4603,
+     0.3977,
+     0.4008
+    ],
+    "frequencies_cm1": [
+     371.35,
+     371.49,
+     381.07,
+     382.25
+    ],
+    "gradient": 1704.0825372437096,
+    "gradient_over_sqrt_p": 2608.3074059903693,
+    "modes": [
+     154,
+     155,
+     156,
+     157
+    ],
+    "rate_300K_s-1": 155904.31553893845,
+    "rate_fraction": 0.274,
+    "rate_weighted_frequency_cm1": 377.43
+   },
+   "principal_cosines": [
+    0.9999,
+    0.9969,
+    0.979,
+    0.9275
+   ],
+   "same_motion_outside_window": [
+    [
+     155,
+     262.0
+    ],
+    [
+     174,
+     302.4
+    ],
+    [
+     175,
+     304.7
+    ],
+    [
+     176,
+     308.8
+    ],
+    [
+     183,
+     346.9
+    ],
+    [
+     202,
+     392.5
+    ]
+   ],
+   "spread": {
+    "parent": 0.00554,
+    "variant": 0.00432
+   },
+   "subspace_dim": 4,
+   "variant": {
+    "dE_dQ": 4025.790632174123,
+    "dE_dQ_over_sqrt_p": 16483.449367783367,
+    "dSOC_dQ": 42.511355383131374,
+    "dSOC_dQ_over_sqrt_p": 145.24973016882245,
+    "first_shell_participation": [
+     0.0281,
+     0.565,
+     0.0022,
+     0.5328,
+     0.0008,
+     0.0006,
+     0.0012,
+     0.0002,
+     0.0012,
+     0.0004,
+     0.0014,
+     0.0007,
+     0.0017
+    ],
+    "frequencies_cm1": [
+     361.7,
+     363.39,
+     368.67,
+     374.09,
+     377.98,
+     383.31,
+     384.51,
+     387.48,
+     388.06,
+     389.85,
+     390.26,
+     391.24,
+     392.12
+    ],
+    "gradient": 1891.9571714327824,
+    "gradient_over_sqrt_p": 5366.963158770899,
+    "modes": [
+     186,
+     187,
+     189,
+     190,
+     191,
+     192,
+     193,
+     194,
+     195,
+     196,
+     197,
+     198,
+     201
+    ],
+    "rate_300K_s-1": 73077.5493911476,
+    "rate_fraction": 0.1068,
+    "rate_weighted_frequency_cm1": 367.61
+   },
+   "variant_shell_atoms": [
+    0,
+    24,
+    7,
+    1,
+    2,
+    8
+   ],
+   "window_cm1": [
+    361.5,
+    392.2
+   ]
+  },
+  "files": {
+   "couplings": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R1_C5H6S4_m2/gamma2/excited_state_displacements_manifest.json",
+   "phonopy_params": "calculations/periodic_dft_R1_C5H6S4/phonons_m2_1x1x1/phonopy_params.yaml",
+   "step2": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_couplings_step2.json",
+   "t1": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_relaxation_R1_C5H6S4_m2_0.345T.json"
+  },
+  "hit": false,
+  "kind": "variant",
+  "move": "ligand_edit",
+  "paired_ratio": {
+   "min": 0.716,
+   "per_sigma": {
+    "10": 0.8317,
+    "20": 0.716,
+    "5": 0.8663
+   }
+  },
+  "parent": "SEED",
+  "parent_band_s": {
+   "10": [
+    1.7444228796607285e-06,
+    1.7578235394847346e-06
+   ],
+   "20": [
+    1.790166831956353e-06,
+    1.7995403757752375e-06
+   ],
+   "5": [
+    1.9916221293213874e-06,
+    2.0037204891846524e-06
+   ]
+  },
+  "parent_snapshot": "snap-12ad61a2efeb473a",
+  "path": "designed_family",
+  "reasons": [
+   "T1 ratio 0.716 < 1.2 at some sigma {'5': 0.8663, '10': 0.8317, '20': 0.716}",
+   "the matched family's coupling gradient did not fall (x1.1102)"
+  ],
+  "snapshot": "snap-ae0c16740b54745f",
+  "spec": {
+   "couplings": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_couplings.json",
+   "manifest": "calculations/orca_R1_C5H6S4_m2/gamma2/excited_state_displacements_manifest.json",
+   "phonon_dir": "calculations/periodic_dft_R1_C5H6S4/phonons_m2_1x1x1",
+   "replicates": [],
+   "t1": "calculations/orca_R1_C5H6S4_m2/gamma2/sweep/excited_state_relaxation_R1_C5H6S4_m2_0.345T.json"
+  },
+  "stale_parent": false,
+  "structure_source": "deposited_disordered",
+  "t1_s": {
+   "10": 1.4618634612968669e-06,
+   "20": 1.2883513152074317e-06,
+   "5": 1.7356885100381425e-06
+  },
+  "top_modes": [
+   188,
+   140,
+   187
+  ],
+  "verdict": "rejected"
+ },
+ "gate": "loop_accept",
+ "id": "rcpt-d53950dd85d4",
+ "kind": "validator_receipt",
+ "sig": "f644599b8b70b8313f4f995b570d0312ff02dd10c542fec9d729a9bcb4082b0f",
+ "summary": "R1_C5H6S4 vs SEED: rejected; paired T1 ratio min 0.716; family conserved, gradient x1.1102; T1 ratio 0.716 < 1.2 at some sigma {'5': 0.8663, '10': 0.8317, '20': 0.716}; the matched family's coupling gradient did not fall (x1.1102)",
+ "ts": "2026-10-20T23:35:40+00:00",
+ "v": 1,
+ "validator": "t1_loop_judge",
+ "values": [
+  {
+   "kind": "T1_300K_s",
+   "tol": 0.0,
+   "value": 1.4618634612968669e-06
+  }
+ ],
+ "verdict": "fail"
+}

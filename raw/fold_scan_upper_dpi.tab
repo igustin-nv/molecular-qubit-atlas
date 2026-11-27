@@ -1,0 +1,10 @@
+fold_deg	upper_dpi_level_cm1	note
+0	23755	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+5	23939	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+10	24027	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+15	24017	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+20	23927	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+25	23751	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+30	23504	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+35	23195	"seed anion, one ligand folded, seed embedding, SA-CASSCF/NEVPT2"
+15.4	24017	"seed crystal geometry (reproduced exactly)"

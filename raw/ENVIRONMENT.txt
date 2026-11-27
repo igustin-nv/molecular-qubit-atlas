@@ -1,0 +1,7 @@
+Environment in which the reference values and the tests were produced (2026-11-25):
+python 3.12.13
+numpy 2.4.6
+phonopy 4.4.0
+platform Linux-5.15.0-174-generic-x86_64-with-glibc2.35
+El Agente commit 91594fcc44c90d2cde013c743d8a60d7794e4f45 (code extracted into code/t1_gamma2_core.py)
+Requirements: numpy (gamma mode); numpy + phonopy (dense mode). Tested with the versions above.

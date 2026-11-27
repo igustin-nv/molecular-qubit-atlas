@@ -1,0 +1,56 @@
+{
+ "salt": "R3_F",
+ "files": {
+  "couplings_judged": {
+   "file": "couplings_judged.json",
+   "original": "calculations/orca_R3_F/cand00_gamma2/sweep/excited_state_couplings.json",
+   "sha256": "5d5d305db785539b858a48db0ef579ae35857a2ea48047504f1a8ac0f3f26966"
+  },
+  "displacement_manifest_judged": {
+   "file": "displacement_manifest_judged.json",
+   "original": "calculations/orca_R3_F/cand00_gamma2/excited_state_displacements_manifest.json",
+   "sha256": "309dd7159d9d1a39e63a0a078fcf29cc21b50155fdecaabc5829387fb5128a9e"
+  },
+  "phonopy_params": {
+   "file": "phonopy_params.yaml",
+   "original": "calculations/periodic_dft_R3_F/cand00_r0_uma0000_s000058/phonons_1x1x1/phonopy_params.yaml",
+   "sha256": "d4627bd3af049ab59df9f0106f4a376b7504f6724e13d88c1e2240fb84ad2a66"
+  },
+  "reported_T1_tool_output": {
+   "file": "reported/excited_state_relaxation_R3_F_0.345T.json",
+   "original": "calculations/orca_R3_F/cand00_gamma2/sweep/excited_state_relaxation_R3_F_0.345T.json",
+   "sha256": "244a2792d627f8defb0dda0a765824324fea571c08f2c7bce2a4d37c67096cc1"
+  },
+  "couplings_dense": {
+   "file": "couplings_judged.json",
+   "original": "calculations/orca_R3_F/cand00_gamma2/sweep/excited_state_couplings.json",
+   "sha256": "5d5d305db785539b858a48db0ef579ae35857a2ea48047504f1a8ac0f3f26966"
+  },
+  "displacement_manifest_dense": {
+   "file": "displacement_manifest_judged.json",
+   "original": "calculations/orca_R3_F/cand00_gamma2/excited_state_displacements_manifest.json",
+   "sha256": "309dd7159d9d1a39e63a0a078fcf29cc21b50155fdecaabc5829387fb5128a9e"
+  },
+  "orca_embedding.pc": {
+   "file": "orca/embedding.pc",
+   "original": "calculations/orca_R3_F/cand00_gamma2/orca/embedding.pc",
+   "sha256": "24ec732fe990e45b25e9c92ea9346d8402365272c64df987feadf105785c5574"
+  },
+  "orca_start_orbitals.inp": {
+   "file": "orca/start_orbitals.inp",
+   "original": "calculations/orca_R3_F/cand00_gamma2/orca/start_orbitals.inp",
+   "sha256": "5e9ee4ea3da07f5ca18e83984aff605b3d2e252da798e134baea771dbbf16302"
+  },
+  "orca_reference.inp": {
+   "file": "orca/reference.inp",
+   "original": "calculations/orca_R3_F/cand00_gamma2/orca/reference.inp",
+   "sha256": "3d6371b0705ac08dcb2eb02f769ebd3a3087c240221b2937a8ea34df9fbb14ec"
+  },
+  "orca_sweep_template.inp": {
+   "file": "orca/sweep_template.inp",
+   "original": "calculations/orca_R3_F/cand00_gamma2/orca/sweep_template.inp",
+   "sha256": "f571d96ad86a349fefaad23a14a57b44e446d8c4fa0bff9a64e4cf5a0e451429"
+  }
+ },
+ "validator_receipt": "rcpt-d3d6401285af"
+}

@@ -1,0 +1,56 @@
+# Gamma_II reference (Mariano/Lunghi 2024): SA-CASSCF(d1: 1,5) over the 5 doublets / SC-NEVPT2, AILFT
+# (actorbs dorbs), ab initio SOC (RI-SOMF(1X)); start: AVAS(Valence-D) on start_orbitals.gbw (run start_orbitals.inp first,
+# same folder). Check 'AVAS electrons/orbitals' = d count / 5; otherwise re-export with another avas_threshold.
+! def2-SVP RIJK RI-SOMF(1X) VeryTightSCF MORead AVAS(Valence-D)
+%moinp "start_orbitals.gbw"
+%basis
+  NewGTO V "def2-TZVP" end
+  NewGTO O "def2-TZVP" end
+  NewGTO S "def2-TZVP" end
+  AuxJ  "def2/J"
+  AuxJK "def2/JK"
+  AuxC  "def2-TZVP/C"
+end
+%pointcharges "embedding.pc"
+%pal nprocs 16 end
+%maxcore 3500
+%scf
+  avas
+    tol 0.5
+  end
+end
+%casscf
+  nel 1
+  norb 5
+  mult 2
+  nroots 5
+  actorbs dorbs
+  etol 1e-10
+  gtol 5e-5
+  maxiter 60
+  ptmethod sc_nevpt2
+  rel
+    dosoc true
+    gtensor true
+  end
+end
+* xyz -2 2
+V        0.0000000000      0.0000000000      0.0000000000
+C        1.6330699091      2.6141014668     -0.1208031131
+C       -1.6186719263     -2.5515337289     -1.2106331422
+C        2.6286198029      1.6670578820     -0.1434132653
+C       -2.6059911258     -1.6042378832     -1.1435003648
+C        3.8285349017      3.9236809723      0.5746235042
+C       -3.8279862056     -3.8236960573     -1.9481260917
+S        2.3485470820     -0.0093948498     -0.5586885710
+S       -2.3092513043      0.0575883612     -0.6831536947
+S       -0.0178127084      2.2981210861     -0.5953018679
+S        0.0475150058     -2.2443892551     -0.7945659071
+S        2.0969861040      4.2423154019      0.3489655585
+S       -2.0971146540     -4.1680071886     -1.7200239697
+S        4.2447336096      2.2324138782      0.2430911544
+S       -4.2296806180     -2.1451223935     -1.5365498844
+O        4.6423311519      4.7727982519      0.9365744765
+O       -4.6532280282     -4.6469890282     -2.3389818824
+O        0.0000000000      0.0000000000      1.6154334033
+*
