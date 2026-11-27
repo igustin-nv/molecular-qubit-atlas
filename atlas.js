@@ -376,7 +376,7 @@ const figData={
   '02_round_path':['campaign',{},'Follow the rounds',['rounds_overview.tab','t1_vs_sigma_paper.tab']],
   '03_campaign':['fold',{angle:35},'Explore the fold scan',['nearest_halogen_sulfur_contacts.tab','fold_scan_upper_dpi.tab']],
   '04_fold':['lifetimes',{s:'R5_pI',sampling:'gamma',sigma:20},'Iodine at the forecast linewidth',['round5_hypotheses_ORIGINAL.md','validator_receipt_rcpt-f0670a4fa30c.json','nearest_halogen_sulfur_contacts.tab']],
-  '05_linewidth_and_candidates':['lifetimes',{s:'R5_pI',sampling:'dense',sigma:3},'Compare matched-grid lifetimes',['t1_vs_sigma_paper.tab']],
+  '05_linewidth_and_candidates':['overview',{chapter:'lifetime',s:'R5_pI',sigma:3},'Explore Figure 5a',['t1_vs_sigma_paper.tab']],
   '06_pair_mechanism':['pairs',{s:'R5_pI',set:'dense|main',sigma:20},'Explore iodine vibration pairs',['pair_mismatch_decomposition.tab']],
   'S1_parent_structure':['modes',{s:'SEED',set:'gamma|main',mode:'SEED:G111:q0.0.0:b154:re'},'Play the parent vibration',['seed_rate_by_band.tab']],
   'S2_chemical_series':['structures',{s:'R5_pI',k:'cation'},'Inspect the iodinated counterion',['salts.tab']],
@@ -448,6 +448,7 @@ async function fileView(token){
  if($('source')){const txt=await chunk(f.id);if(token!==epoch)return;$('source').textContent=txt+(f.partial?'\n\nPreview ends here. The download contains the complete file.':'')}
 }
 async function route(){
+ studyChartObserver?.disconnect();
  release();const token=++epoch;const hash=location.hash.slice(1),q=hash.indexOf('?');page=(q<0?hash:hash.slice(0,q))||document.body.dataset.entry||'overview';params=new URLSearchParams(q<0?'':hash.slice(q+1));const pages={overview:studyStory,fold,structures,orbitals,modes,pairs,lifetimes,packing,figures,campaign,files,file:fileView};
  if(!pages[page])page='overview';const navPage=page==='file'?'files':page==='fold'?'structures':page;
  const keepSalt=params.get('s');const href=p=>u(p,keepSalt&&(['lifetimes','structures'].includes(p)&&modelIds.includes(keepSalt)||['modes','pairs','orbitals'].includes(p)&&priority.includes(keepSalt)||p==='files'&&allSalts.includes(keepSalt))?{s:keepSalt}:{});

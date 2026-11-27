@@ -8,21 +8,21 @@
 <title>Spin lifetimes · Matter Lab</title>
 <link rel="icon" href="brand/la-agente-reportera.svg" type="image/svg+xml">
 <link rel="stylesheet" href="atlas.css">
-<link rel="stylesheet" href="story-coverage.css">
+<link rel="stylesheet" href="story-coverage.css?v=figure5a">
 <link rel="stylesheet" href="reader.css">
 <link rel="stylesheet" href="figure-viewer.css">
-<link rel="stylesheet" href="opening-film.css?v=campaign-4k">
+<link rel="stylesheet" href="opening-film.css?v=figure5a">
 <script src="figure-viewer.js" defer></script>
-<script src="opening-film.js?v=qubit-neighbours" defer></script>
+<script src="opening-film.js?v=figure5a" defer></script>
 <script src="vendor/pako_inflate.min.js" defer></script>
 <script src="decoder.js" defer></script>
 <script src="catalog.js" defer></script>
 <script src="plates/index.js" defer></script>
 <script src="vendor/3Dmol-min.js" defer></script>
 <script src="paper-light.js" defer></script>
-<script src="story.js" defer></script>
+<script src="story.js?v=figure5a" defer></script>
 <script src="motion.js" defer></script>
-<script src="atlas.js" defer></script>
+<script src="atlas.js?v=figure5a" defer></script>
 </head>
 <body data-entry="lifetimes">
 <a href="#content" onclick="event.preventDefault();document.getElementById('content').focus()" class="skip">Skip to content</a>
@@ -44,7 +44,7 @@
       <h1>Closed-loop prediction of longer molecular qubit lifetimes</h1>
       <p class="standfirst">Can changing a neighbouring ion make a molecular qubit’s spin relax more slowly? Over five weeks, the agents tested chemical substitutions around a vanadyl qubit and used each result to choose the next one.</p>
       <p class="finding">At narrow vibrational linewidths, iodine extended the predicted room-temperature spin lifetime by <strong>22–53%</strong> and fluorine by <strong>21–34%</strong>. At broader linewidths, chlorine led the halogen series.</p>
-      <div class="source-links"><a href="movies/atlas-opening.mp4?v=qubit-neighbours" data-play-opening>Watch the 42-second campaign film</a><a href="article.html">Read the full manuscript</a><a href="supplement.html">Supplementary information</a></div>
+      <div class="source-links"><a href="movies/atlas-opening.mp4?v=qubit-neighbours" data-play-opening>Watch the 42-second campaign film</a><a href="#overview?chapter=lifetime" data-chapter="lifetime">Explore the lifetime graph</a><a href="article.html">Read the full manuscript</a><a href="supplement.html">Supplementary information</a></div>
     </div>
     <figure class="story-motion">
       <div id="storyMovie"></div>
@@ -107,14 +107,15 @@
     <div class="source-links" id="screenLinks"></div>
   </section>
   <section class="chapter" id="lifetime">
-    <p class="eyebrow">Lifetime crossover · Figure 5</p>
-    <h2>Which salt gives the longest spin relaxation time?</h2>
-    <p class="story-prose">The spin–lattice relaxation time, <i>T</i><sub>1</sub>, measures how long spin populations take to return towards thermal equilibrium. The predicted lifetime depends on the width of the vibrational lines. Select a salt, then move the linewidth marker across the eight calculated conditions. A lifetime ratio above one means the spin relaxes more slowly than in the parent crystal.</p>
+    <p class="eyebrow">Lifetime crossover · Figure 5a</p>
+    <h2 tabindex="-1">Which salt has the longest spin lifetime?</h2>
+    <p class="story-prose">Iodine leads at narrow vibrational linewidths. Chlorine takes the lead at 10 cm⁻¹. A ratio above 1× means the spin populations return to equilibrium more slowly than in the parent crystal at the same linewidth.</p>
     <div class="story-options" id="lifetimeOptions" aria-label="Highlight a salt in the lifetime comparison"></div>
     <div class="chart-layout">
-      <figure class="story-chart"><div id="lifePlot"></div><figcaption>Matched phonon grids · 300 K · 0.345 T · powder average. The dashed horizontal line marks the parent. Lines connect calculated points.</figcaption></figure>
+      <figure class="story-chart"><div id="lifePlot"></div><figcaption>Select a point or use the linewidth slider. Lines connect eight calculations at 300 K and 0.345 T, powder-averaged on matched phonon grids.</figcaption></figure>
       <div class="readout"><p class="round-label" id="readoutSalt"></p><strong class="headline-number" id="lifeRatio"></strong><p id="lifeComparison"></p><label for="studyWidth">Pair linewidth σ <output id="widthLabel"></output></label><input type="range" id="studyWidth" min="0" max="7" step="1" aria-label="Pair linewidth"><div class="range-ends"><span>2 cm⁻¹</span><span>30 cm⁻¹</span></div><a id="lifeMore">All 17 model curves →</a></div>
     </div>
+    <details class="study-note" id="lifeValues"><summary>Compare all five salts at <span id="lifeTableWidth"></span></summary><div id="lifeTable"></div><div class="source-links" id="lifeSources"></div></details>
     <details class="study-note"><summary>What changed when neighbouring cells could vibrate out of phase?</summary><p>Each candidate and the parent were recalculated on comparable phonon grids using each crystal’s own force constants. Iodine and fluorine retained their narrow-linewidth gains. Tetraethylammonium lost the apparent gain seen when only zone-centre vibrations were included.</p><div class="source-links"><a href="#figures?fig=S7_sampling">Sampling checks</a><a href="#lifetimes?s=R2_NEt4&amp;sampling=gamma&amp;sigma=3">Zone-centre lifetime</a><a href="#lifetimes?s=R2_NEt4&amp;sampling=dense&amp;sigma=3">Matched-grid lifetime</a></div></details>
   </section>
   <section class="chapter" id="mechanism">

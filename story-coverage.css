@@ -44,3 +44,16 @@
 .study-note{border-block:1px solid var(--line);padding:10px 0;margin:15px 0}
 .study-note summary{font:700 15px/1.45 Arial,sans-serif;cursor:pointer;color:var(--link)}
 .study-note p{font:17px/1.45 var(--prose);color:var(--text);margin:8px 0 4px;max-width:800px}
+#lifePlot .life-axis{fill:none;stroke:#65758a;stroke-width:1}
+#lifePlot .life-threshold{fill:none;stroke:#8792a9;stroke-width:1;stroke-dasharray:2 3}
+#lifePlot [data-label]{font-weight:600;cursor:pointer}
+#lifeTable .scroll{max-width:560px;margin:10px 0}
+#lifeTable table{width:100%;min-width:0;font-variant-numeric:tabular-nums}
+#lifeTable th,#lifeTable td{padding:5px 8px}
+#lifeTable :is(th,td):not(:first-child){text-align:right}
+#lifeTable td svg{vertical-align:middle;margin-right:2px}
+#navigation>a{white-space:normal}
+@media(max-width:480px){
+ #lifePlot text{font-size:13px}
+ #lifetimeOptions{display:grid;grid-template-columns:repeat(3,max-content);gap:4px 14px;justify-content:start}
+}

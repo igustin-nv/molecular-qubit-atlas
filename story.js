@@ -12,13 +12,15 @@ const studyMovies = {
   emit: {file:'R5_pI_D322_q1.1.0_b59_cos.xyz', label:'Iodine · emitted · 227.47 cm⁻¹', title:'Iodine pair · emitted vibration', text:'Second member of the same ordered pair. The two vibrations differ in frequency by 17.62 cm⁻¹.', set:'dense|main'}
 };
 
+let studyChartObserver;
 async function studyStory(token) {
   $('content').replaceChildren($('study-template').content.cloneNode(true));
   const rows = A.lifetime.filter(row => row.sampling === 'dense');
   const widths = [...new Set(rows.map(row => +row.sigma_cm1))].sort((a,b)=>a-b);
   const get = (salt,w) => rows.find(r=>r.salt_id===salt && +r.sigma_cm1===w);
   const initial = new URLSearchParams(params);
-  let selected = Object.hasOwn(designCases,initial.get('s')) ? initial.get('s') : 'R5_pI';
+  let selected = priority.includes(initial.get('s')) ? initial.get('s') : 'R5_pI';
+  let designSalt = selected==='SEED' ? 'R5_pI' : selected;
   let width = widths.includes(+initial.get('sigma')) ? +initial.get('sigma') : 3;
   const thresholds = [1,3,5,10,20];
   let cutoff = thresholds.includes(+initial.get('cut')) ? +initial.get('cut') : 10;
@@ -59,30 +61,38 @@ async function studyStory(token) {
   document.querySelectorAll('[data-watch]').forEach(b=>b.onclick=()=>{
     currentMovie=b.dataset.watch; jump('');movie(true);
   });
-  const buttons = () => Object.entries(designCases).map(([k,v])=>
-    '<button type="button" data-choice="'+k+'" aria-pressed="'+(k===selected)+'"><i style="background:'+seriesColor(k)+'"></i>'+h(v[0])+'</button>').join('');
+  const shapes={SEED:'<circle r="4"/>',R3_F:'<path d="M0 -5 5 4H-5Z"/>',R4_pCl:'<rect x="-4" y="-4" width="8" height="8"/>',R4_pBr:'<path d="M0 5 5 -4H-5Z"/>',R5_pI:'<path d="M0 -5 5 0 0 5 -5 0Z"/>'};
+  const saltName=s=>s==='SEED'?'Parent':designCases[s][0];
+  const swatch=s=>'<svg aria-hidden="true" viewBox="-6 -6 12 12" width="12" height="12" fill="'+seriesColor(s)+'">'+shapes[s]+'</svg>';
+  function chooseSalt(s){
+    selected=s;
+    if(s!=='SEED')designSalt=s;
+    paintChoices();paintLifetime();remember();
+  }
   for(const id of ['designOptions','lifetimeOptions']){
-    $(id).innerHTML=buttons();
+    const salts=id==='designOptions'?Object.keys(designCases):priority;
+    $(id).innerHTML=salts.map(s=>'<button type="button" data-choice="'+s+'">'+swatch(s)+saltName(s)+'</button>').join('');
     $(id).addEventListener('click',e=>{
       const b=e.target.closest('[data-choice]'); if(!b) return;
-      selected=b.dataset.choice;chapter=id==='designOptions'?'design':'lifetime';paintChoices();paintLifetime();remember();
+      chapter=id==='designOptions'?'design':'lifetime';chooseSalt(b.dataset.choice);
     });
   }
   function paintChoices() {
-    const m=A.models.find(x=>x.salt_id===selected), [name,head,copy]=designCases[selected];
-    document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.choice===selected));
+    const m=A.models.find(x=>x.salt_id===designSalt), [name,head,copy]=designCases[designSalt];
+    for(const [id,salt] of [['designOptions',designSalt],['lifetimeOptions',selected]])
+      $(id).querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.choice===salt));
     $('roundLabel').textContent='Round '+m.round+' · '+name;
     $('designTitle').textContent=head;
     $('designText').innerHTML=chem(copy);
     for (const [id,kind] of [['designCation','cation'],['designAnion','anion']]) {
-      $(id).src='plates/'+selected+'_'+kind+'.png';
+      $(id).src='plates/'+designSalt+'_'+kind+'.png';
       $(id).alt=name+' salt, '+(kind==='cation'?'substituted counterion':'vanadyl anion')+' in the manuscript orientation';
     }
-    $('cationKey').innerHTML=legend(PLATES[selected+'_cation']);
-    $('anionKey').innerHTML=legend(PLATES[selected+'_anion']);
+    $('cationKey').innerHTML=legend(PLATES[designSalt+'_cation']);
+    $('anionKey').innerHTML=legend(PLATES[designSalt+'_anion']);
     $('foldLabel').textContent=number(m.max_fold_deg,1)+'° largest fold';
-    $('designLinks').innerHTML=alink(u('structures',{s:selected,k:'crystal',view:'3d'}),'Rotate the crystal →')+
-      alink(u('orbitals',{s:selected,i:0}),'See spin density →')+alink(u('campaign'),'Campaign record →');
+    $('designLinks').innerHTML=alink(u('structures',{s:designSalt,k:'crystal',view:'3d'}),'Rotate the crystal →')+
+      alink(u('orbitals',{s:designSalt,i:0}),'See spin density →')+alink(u('campaign'),'Campaign record →');
   }
   $('studyWidth').max=widths.length-1;
   $('mechanismWidth').innerHTML=opts(widths.map(w=>[w,w+' cm⁻¹']),width);
@@ -94,40 +104,69 @@ async function studyStory(token) {
   $('studyWidth').oninput=e=>setWidth(widths[+e.target.value]);
   $('mechanismWidth').onchange=e=>setWidth(+e.target.value,'mechanism');
   $('pairCut').onchange=e=>{cutoff=+e.target.value;chapter='mechanism';paintMechanism();remember()};
-  const x=w=>49+(w-widths[0])/(widths.at(-1)-widths[0])*466;
-  const y=r=>191-(r-.25)/1.5*159;
+  const left=44,top=23,bottom=216;
+  let right=414;
+  const x=w=>left+(right-left)*(w-widths[0])/(widths.at(-1)-widths[0]);
+  const y=r=>bottom-(bottom-top)*(r-.40)/(1.61-.40);
+  const label=s=>s==='SEED'?'Parent':'<tspan font-style="italic">para</tspan>'+names[s].slice(4);
+  $('lifeSources').innerHTML=fileLink(byName['t1_vs_sigma_paper.tab'].id,'Open the deposited lifetime table')+
+    alink('article.html#fig-5','Figure 5 in the manuscript');
   function paintLifetime() {
+    right=$('lifePlot').clientWidth<440?290:414;
     const current=get(selected,width), parent=get('SEED',width);
     const w=+current.T1_over_seed, pc=100*(w-1);
-    const yTicks=[.25,.5,.75,1,1.25,1.5,1.75];
-    const curves=priority.filter(s=>s!=='SEED'&&s!==selected).concat(selected).map(s=>{
-      const is=s===selected, color=seriesColor(s);
-      return '<g opacity="'+(is?1:.48)+'"><polyline points="'+widths.map(v=>x(v)+','+y(+get(s,v).T1_over_seed)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="'+(is?3.5:1.8)+'"/>'+
-        widths.map(v=>'<circle cx="'+x(v)+'" cy="'+y(+get(s,v).T1_over_seed)+'" r="'+(is?3.7:2.4)+'" fill="'+color+'"/>').join('')+'</g>';
+    const curves=priority.filter(s=>s!==selected).concat(selected).map(s=>{
+      const points=widths.map(v=>[x(v),y(+get(s,v).T1_over_seed)]);
+      const color=seriesColor(s),dash=s==='SEED'?' stroke-dasharray="4 3"':'';
+      return '<g data-series="'+s+'" fill="'+color+'"><polyline fill="none" stroke="'+color+'" stroke-width="'+(s===selected?2.7:1.8)+'"'+dash+' points="'+points.map(p=>p.join(',')).join(' ')+'"/>'+
+        points.map(([px,py])=>'<g transform="translate('+px+' '+py+')" stroke="white" stroke-width=".6">'+shapes[s]+'</g>').join('')+'</g>';
     }).join('');
-    $('lifePlot').innerHTML='<svg class="data-svg" viewBox="0 0 545 240" role="img" aria-label="Calculated spin lifetime relative to the parent versus linewidth"><text x="49" y="15">Lifetime relative to parent</text>'+
-      yTicks.map(t=>'<path d="M49 '+y(t)+'H515" class="'+(t===1?'parent-line':'grid-line')+'"/><text text-anchor="end" x="41" y="'+(y(t)+4)+'">'+number(t,2)+'×</text>').join('')+curves+
-      '<path d="M'+x(width)+' 26 V195" class="cursor-line"/><circle cx="'+x(width)+'" cy="'+y(w)+'" r="6.5" fill="'+seriesColor(selected)+'" stroke="white" stroke-width="2"/>'+
-      widths.map(v=>'<path d="M'+x(v)+' 191v5" stroke="#65758a"/>'+('<text x="'+(x(v)+(v===2?-3:v===3?2:0))+'" y="212" text-anchor="middle">'+v+'</text>')).join('')+
-      '<text x="284" y="234" text-anchor="middle">Phonon-pair linewidth σ (cm⁻¹)</text></svg>';
+    const ticks=[.5,.75,1,1.25,1.5], xTicks=[2,5,10,15,20,30];
+    const axes='<path d="M'+left+' '+top+'V'+bottom+'H'+right+'" class="life-axis"/>'+
+      ticks.map(t=>'<path d="M'+left+' '+y(t)+'h-4" class="life-axis"/><text text-anchor="end" x="'+(left-7)+'" y="'+(y(t)+4)+'">'+t.toFixed(2)+'×</text>').join('')+
+      xTicks.map(v=>'<path d="M'+x(v)+' '+bottom+'v4" class="life-axis"/><text x="'+x(v)+'" y="235" text-anchor="middle">'+v+'</text>').join('');
+    const endpointLabels=priority.map(s=>{
+      const offset=s==='SEED'?3:s==='R4_pCl'?-2:0;
+      return '<text x="'+(right+8)+'" y="'+(y(+get(s,widths.at(-1)).T1_over_seed)+4+offset)+'" data-label="'+s+'">'+label(s)+'</text>';
+    }).join('');
+    $('lifePlot').innerHTML='<svg class="data-svg" viewBox="0 0 '+(right+69)+' 263" role="img" aria-label="Figure 5a. Spin lifetime relative to the parent versus vibrational linewidth for the parent and four halogen substitutions.">'+
+      '<text x="'+left+'" y="13">Spin lifetime relative to parent</text>'+axes+
+      '<path d="M'+left+' '+y(1.2)+'H'+right+'" class="life-threshold"/><text text-anchor="end" x="'+right+'" y="'+(y(1.2)-5)+'">20% longer</text>'+
+      '<path d="M'+x(width)+' '+top+'V'+bottom+'" class="cursor-line"/>'+curves+
+      '<circle cx="'+x(width)+'" cy="'+y(w)+'" r="7.5" fill="none" stroke="'+seriesColor(selected)+'" stroke-width="1.6"/>'+endpointLabels+
+      '<text x="'+((left+right)/2)+'" y="257" text-anchor="middle">Vibrational linewidth, σ (cm⁻¹)</text></svg>';
     $('widthLabel').textContent=width+' cm⁻¹';
-    $('studyWidth').value=widths.indexOf(width);$('studyWidth').setAttribute('aria-valuetext',width+' inverse centimetres');
+    $('studyWidth').value=widths.indexOf(width);
+    $('studyWidth').setAttribute('aria-valuetext',width+' inverse centimetres, '+saltName(selected)+', '+number(w,3)+' times the parent lifetime');
     $('mechanismWidth').value=width;
-    $('readoutSalt').textContent=designCases[selected][0]+' versus parent';
+    $('readoutSalt').textContent=selected==='SEED'?'Parent reference':saltName(selected)+' versus parent';
     $('lifeRatio').textContent=number(w,2)+'×';
-    $('lifeComparison').textContent=number(current.T1_us,2)+' µs versus '+number(parent.T1_us,2)+' µs for the parent. The calculated lifetime is '+number(Math.abs(pc),1)+'% '+(pc>=0?'longer':'shorter')+'.';
+    $('lifeComparison').textContent=selected==='SEED'?number(parent.T1_us,2)+' µs in the parent crystal at this linewidth.':number(current.T1_us,2)+' µs versus '+number(parent.T1_us,2)+' µs for the parent. The calculated lifetime is '+number(Math.abs(pc),1)+'% '+(pc>=0?'longer':'shorter')+'.';
     $('lifeMore').href=u('lifetimes',{s:selected,sampling:'dense',sigma:width});
+    $('lifeTableWidth').textContent=width+' cm⁻¹';
+    const ranked=priority.map(s=>get(s,width)).sort((a,b)=>+b.T1_us- +a.T1_us);
+    $('lifeTable').innerHTML=tbl(['Crystal','Lifetime (µs)','Relative to parent'],ranked.map(r=>[
+      swatch(r.salt_id)+' '+(r.salt_id==='SEED'?'Parent':chem(names[r.salt_id])),h(r.T1_us),h(r.T1_over_seed)+'×']));
   }
   // Translate to SVG units, including any padding from preserveAspectRatio.
   function pickPosition(e) {
+    const endpoint=e.target.closest('[data-label]');
+    if(endpoint && e.type==='click'){chapter='lifetime';chooseSalt(endpoint.dataset.label);return;}
     const svg=$('lifePlot').firstElementChild;
     const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
-    if(point.x<40 || point.x>527 || point.y<18 || point.y>207)return;
+    if(point.x<left-6 || point.x>right+6 || point.y<top-6 || point.y>bottom+6)return;
     const best=widths.reduce((a,b)=>Math.abs(point.x-x(a))<=Math.abs(point.x-x(b))?a:b);
+    if(e.type==='click'){
+      const distance=s=>Math.hypot(point.x-x(best),point.y-y(+get(s,best).T1_over_seed));
+      const nearest=priority.reduce((a,b)=>distance(a)<=distance(b)?a:b,selected);
+      if(nearest!==selected && distance(nearest)<=10){
+        width=best;chapter='lifetime';chooseSalt(nearest);paintMechanism();return;
+      }
+    }
     if(best!==width)setWidth(best);
   }
-  $('lifePlot').onpointerdown=pickPosition;
-  $('lifePlot').onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons===1)pickPosition(e)};
+  $('lifePlot').onclick=pickPosition;
+  $('lifePlot').onpointermove=e=>{if(e.pointerType==='mouse')pickPosition(e)};
   function paintMechanism() {
     if(!mismatch)return;
     const counts=['SEED','R5_pI'].map((salt,i)=>{
@@ -157,6 +196,10 @@ async function studyStory(token) {
   $('studySources').innerHTML=alink(u('figures'),'All 14 paper figures →')+alink(u('files'),'Browse 1,568 source files →')+
     alink('https://doi.org/10.5683/SP4/SG6QHU','Borealis dataset ↗');
   studyEvidence(initial,saveEvidence);paintChoices();paintLifetime();
+  studyChartObserver=new ResizeObserver(([entry])=>{
+    if(epoch===token && (entry.contentRect.width<440)!==(right===290))paintLifetime();
+  });
+  studyChartObserver.observe($('lifePlot'));
   const startMovie=movie();
   const extraPanels=[['validation_controls.tab',studyControls,'controlValues'],['flat_ligand_screen.tab',studyScreen,'screenRows']];
   const extras=extraPanels.map(async ([name,render,id])=>{
@@ -175,7 +218,11 @@ async function studyStory(token) {
     if(epoch===token)$('mechanismPlot').innerHTML='<p>The rate plot could not load. '+alink(u('figures',{fig:'06_pair_mechanism'}),'Open Figure 6')+'</p>';
   }
   await Promise.all([startMovie,...extras]);
-  if(epoch===token && reachable.includes(initial.get('chapter')))$(initial.get('chapter')).scrollIntoView({block:'start'});
+  if(epoch===token && chapter===initial.get('chapter') && reachable.includes(chapter)){
+    $(chapter).scrollIntoView({block:'start'});
+    if(chapter==='lifetime' && [document.body,$('content')].includes(document.activeElement))
+      $(chapter).querySelector('h2').focus({preventScroll:true});
+  }
 }
 
 // Each link opens the particular forecast, structure, or calculation behind a decision.
